@@ -1,0 +1,4 @@
+flet[all]
+python-dotenv
+pydantic
+pydantic-settings

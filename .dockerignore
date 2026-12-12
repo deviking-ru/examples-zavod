@@ -1,0 +1,6 @@
+nginx/certs 
+/etc/letsencrypt 
+*.log 
+.git 
+.gitignore 
+README.md

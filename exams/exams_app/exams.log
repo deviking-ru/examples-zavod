@@ -1,0 +1,14 @@
+app.py:371 #INFO     [06.29.2025 11:26:21] - flet - Assets path configured: /home/deviking/apps/doborka/exams/exams_app/assets
+app.py:292 #INFO     [06.29.2025 11:26:22] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [06.29.2025 11:26:22] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [06.29.2025 11:26:22] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [06.29.2025 11:26:22] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [06.29.2025 11:26:22] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [06.29.2025 11:26:22] - flet - App URL: http://127.0.0.1:7770
+flet_static_files.py:108 #INFO     [06.29.2025 11:27:06] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpzcunk3m5
+flet_static_files.py:112 #INFO     [06.29.2025 11:27:06] - flet_web.fastapi - Web root: /home/deviking/apps/doborka/.venv/lib/python3.12/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [06.29.2025 11:27:06] - flet_web.fastapi - Assets dir: /home/deviking/apps/doborka/exams/exams_app/assets
+flet_app_manager.py:73 #INFO     [06.29.2025 13:13:29] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:163 #INFO     [06.29.2025 13:13:29] - flet_web.fastapi - Deleting temp dir: /tmp/tmpzcunk3m5
+app.py:171 #INFO     [06.29.2025 13:13:29] - flet - Flet app has started...
+serve_fastapi_web_app.py:20 #INFO     [06.29.2025 13:13:29] - flet_web.fastapi - Closing Flet web server...

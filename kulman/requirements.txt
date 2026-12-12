@@ -1,0 +1,6 @@
+flet
+flet-web
+flet_route
+python-dotenv
+pydantic
+pydantic-settings

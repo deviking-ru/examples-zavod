@@ -1,0 +1,140 @@
+
+*** These modified files were found in JOE when it aborted on Sun Nov  9 14:39:03 2025
+*** JOE was aborted by UNIX signal 1
+
+*** These modified files were found in JOE when it aborted on Sun Nov  9 14:39:03 2025
+*** JOE was aborted by UNIX signal 1
+
+*** File '(Unnamed)'
+
+*** File '(Unnamed)'
+/home/deviking/apps/zavod/docker-compose.exams.yml
+/home/deviking/apps/zavod/docker-compose.nginx.yml
+/home/deviking/apps/zavod/docker-compose.backend.yml
+/home/deviking/apps/zavod/.env
+/home/deviking/apps/zavod/config/settings.py
+/home/deviking/apps/zavod/config/local_settings.py
+/home/deviking/apps/zavod/config/local_settings.py
+/home/deviking/apps/zavod/config/prod_settings.py
+/home/deviking/apps/zavod/flet_exams/Dockerfile
+/home/deviking/apps/zavod/.env
+/home/deviking/apps/zavod/exams/exams_app/app.py
+* Startup Log *
+* Shell 4 *
+/home/deviking/apps/zavod/docker-compose.exams.yml
+/home/deviking/apps/zavod/docker-compose.nginx.yml
+/home/deviking/apps/zavod/docker-compose.backend.yml
+/home/deviking/apps/zavod/.env
+/home/deviking/apps/zavod/config/settings.py
+/home/deviking/apps/zavod/config/local_settings.py
+/home/deviking/apps/zavod/config/local_settings.py
+/home/deviking/apps/zavod/config/prod_settings.py
+/home/deviking/apps/zavod/flet_exams/Dockerfile
+/home/deviking/apps/zavod/.env
+/home/deviking/apps/zavod/exams/exams_app/app.py
+* Startup Log *
+* Shell 4 *
+
+*** File '* Startup Log *'
+
+*** File '* Startup Log *'
+Processing '/etc/joe/joerc'...
+Processing '/etc/joe/ftyperc'...
+Finished processing /etc/joe/ftyperc
+Finished processing /etc/joe/joerc
+Processing '/etc/joe/joerc'...
+Processing '/etc/joe/ftyperc'...
+Finished processing /etc/joe/ftyperc
+Finished processing /etc/joe/joerc
+
+*** These modified files were found in JOE when it aborted on Sun Nov  9 14:39:03 2025
+*** JOE was aborted by UNIX signal 1
+
+*** File '(Unnamed)'
+SPLTMP=ispell.tmp;cat >$SPLTMP;aspell --lang=en_US.utf-8 -x -c $SPLTMP </dev/tty >/dev/tty;cat $SPLTMP;/bin/rm $SPLTMP
+SPLTMP=ispell.tmp;cat >$SPLTMP;aspell --lang=en_US.utf-8 -x -c $SPLTMP </dev/tty >/dev/tty;cat $SPLTMP;/bin/rm $SPLTMP
+SPLTMP=ispell.tmp;cat >$SPLTMP;aspell --lang=en_US.utf-8 -x -c $SPLTMP </dev/tty >/dev/tty;cat $SPLTMP;/bin/rm $SPLTMP
+
+*** File '(Unnamed)'
+
+*** File '* Build Log *'
+
+*** File '* Shell 4 *'
+[30m                                                                                                                                                           
+[37m
+[37m
+[37m
+[37m[30m[46m  Left     File     Command     Options     Right
+[37m[44m┌<─[30m[47m ~ [37m[44m─────[30m[47m[37m[44m──────[30m[47m[37m[44m──────[30m[47m[37m[44m──────────[30m[47m[37m[44m───────────────────────────────────────.[^]>┐┌<─ ~ ──────────────────────────────────────────────────────────────────.[^]>┐
+[37m[44m│[1m[33m.n               Name                [m[37m[44m│[1m[33m                 Name                [m[37m[44m ││[1m[33m.n                        Name                         [m[37m[44m│[1m[33m Size  [m[37m[44m│[1m[33mModify time [m[37m[44m│[m
+[37m[44m│[1m/..                                  [m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[30m[46m[37m[44m│                                      ││[1m/..                                                    [m[37m[44m│[1mUP--DIR[m[37m[44m│[1mJun 14  2024[m[37m[44m│[m
+[37m[44m│[1m/.cache                              [m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[37m[44m│                                      ││[1m/.cache                                                [m[37m[44m│[1m   4096[m[37m[44m│[1mJun 18 13:18[m[37m[44m│[m
+[37m[44m│[1m/.codeium                            [m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[37m[44m│                                      ││[1m/.codeium                                              [m[37m[44m│[1m   4096[m[37m[44m│[1mJun 18 13:18[m[37m[44m│[m
+[37m[44m│[1m/.config                             [m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[37m[44m│                                      ││[1m/.config                                               [m[37m[44m│[1m   4096[m[37m[44m│[1mJun 22 17:36[m[37m[44m│[m
+[37m[44m│[1m/.docker                             [m[30m[46m[1m[37m[44m[m[30m[46m[1m[37m[44m[m[37m[44m│                                      ││[1m/.docker                                               [m[37m[44m│[1m   4096[m[37m[44m│[1mAug  4 19:36[m[37m[44m│[m
+[37m[44m│[1m/.dotnet                             [m[30m[46m[1m[37m[44m[m[30m[46m[36m[44m[37m│                                      ││[1m/.dotnet                                               [m[37m[44m│[1m   4096[m[37m[44m│[1mJul 21  2024[m[37m[44m│[m
+[37m[44m│[1m/.local                              [m[30m[46m[1m[37m[44m[m[36m[44m[37m│                                      ││[1m/.local                                                [m[37m[44m│[1m   4096[m[37m[44m│[1mJun 14  2024[m[37m[44m│[m
+[37m[44m│[1m/.ssh                                [m[37m[44m[1m[m[36m[44m[37m│                                      ││[1m/.ssh                                                  [m[37m[44m│[1m   4096[m[37m[44m│[1mJan 24  2025[m[37m[44m│[m
+[37m[44m│[1m/.vscode-server                      [m[37m[44m[1m[m[36m[44m[37m│                                      ││[1m/.vscode-server                                        [m[37m[44m│[1m   4096[m[37m[44m│[1mSep 28 10:13[m[37m[44m│[m
+[37m[44m│[30m[46m/apps                                [37m[44m[1m[m[36m[44m[33m[37m│                                      ││[1m/apps                                                  [m[37m[44m│[1m   4096[m[37m[44m│[1mSep 28 06:40[m[37m[44m│[m
+[37m[44m│[1m/tmp                                 [m[37m[44m[1m[m[36m[44m[37m│                                      ││[1m/tmp                                                   [m[37m[44m│[1m   4096[m[37m[44m│[1mAug  8 17:14[m[37m[44m│[m
+[37m[44m│ .aspell.en.prepl                    [1m[m[33m[44m[37m│                                      ││ .aspell.en.prepl                                      │     24│Nov  9 14:34│[m
+[37m[44m│ .aspell.en.pws                      [1m[m[36m[44m[37m│                                      ││ .aspell.en.pws                                        │     22│Nov  9 14:34│[m
+[37m[44m│ .bash_history                       [1m[m[36m[44m[37m│                                      ││ .bash_history                                         │  58188│Nov  9 11:55│[m
+[37m[44m│ .bash_logout                        [1m[m[37m[44m│                                      ││ .bash_logout                                          │    220│Jun 14  2024│[m
+[37m[44m│ .bashrc                             [1m[m[37m[44m│                                      ││ .bashrc                                               │   3825│Aug  4 18:29│[m
+[37m[44m│[1m[30m .bashrc~                            [m[37m[44m│                                      ││[1m[30m .bashrc~                                              [m[37m[44m│[1m[30m   4910[m[37m[44m│[1m[30mAug  4 18:20[m[37m[44m│[m
+[37m[44m│ .gitconfig                          │                                      ││ .gitconfig                                            │     93│Dec  8  2024│[m
+[37m[44m│ .joe_state                          [1m[31m[m[37m[44m│                                      ││ .joe_state                                            │   3696│Aug  4 19:54│[m
+[37m[44m│ .lesshst                            │                                      ││ .lesshst                                              │     20│Nov  9 13:20│[m
+[37m[44m│ .profile                            │                                      ││ .profile                                              │    807│Jun 14  2024│[m
+[37m[44m│ .python_history                     │                                      ││ .python_history                                       │   1672│Jan  3  2025│[m
+[37m[44m│ .selected_editor                    │                                      ││ .selected_editor                                      │     72│Jan 29  2025│[m
+[37m[44m│ .sudo_as_admin_successful           [36m[37m│                                      ││ .sudo_as_admin_successful                             │      0│Jun 14  2024│[m
+[37m[44m│ .text.txt.swo                       [33m[37m│                                      ││ .text.txt.swo                                         │  12288│Jun 22 17:36│[m
+[37m[44m│ .text.txt.swp                       │                                      ││ .text.txt.swp                                         │  12288│Jun 22 17:34│[m
+[37m[44m│ .viminfo                            │                                      ││ .viminfo                                              │    556│Jun 18 15:23│[m
+[37m[44m│ .wget-hsts                          │                                      ││ .wget-hsts                                            │    183│Sep 28 06:19│[m
+[37m[44m│                                     │                                      ││                                                       │       │            │[m
+[37m[44m│                                     │                                      ││                                                       │       │            │[m
+[37m[44m│                                     │                                      ││                                                       │       │            │[m
+[37m[44m│                                     │                                      ││                                                       │       │            │[m
+[37m[44m│                                     │                                      ││                                                       │       │            │[m
+[37m[44m├────────────────────────────────────────────────────────────────────────────┤├────────────────────────────────────────────────────────────────────────────┤[m
+[37m[44m│/apps                                                    SUB-DIR drwxrwxr-x ││UP--DIR                                                                     │[m
+[37m[44m└────────────────────────────────────────────────────────── 4994M/29G (16%) ─┘└────────────────────────────────────────────────────────── 4994M/29G (16%) ─┘[m
+Hint: To use the mouse cut and paste may require holding the shift key                                                                                     
+deviking@north-stand:~$                                                                                                                                  [37m[44m[^]
+[1m[37m[40m 1[m[30m[46mHelp         [1m[37m[40m 2[m[30m[46mMenu         [1m[37m[40m 3[m[30m[46mView          [1m[37m[40m 4[m[30m[46mEdit          [1m[37m[40m 5[m[30m[46mCopy          [1m[37m[40m 6[m[30m[46mRenMov       [1m[37m[40m 7[m[30m[46mMkdir        [1m[37m[40m 8[m[30m[46mDelete        [1m[37m[40m 9[m[30m[46mPullDn        [1m[37m[40m10[m[30m[46mQuit
+*** File '(Unnamed)'
+exit
+
+*** File '(Unnamed)'
+/home/deviking/apps/zavod/docker-compose.exams.yml
+/home/deviking/apps/zavod/docker-compose.nginx.yml
+/home/deviking/apps/zavod/docker-compose.backend.yml
+/home/deviking/apps/zavod/.env
+/home/deviking/apps/zavod/config/settings.py
+/home/deviking/apps/zavod/config/local_settings.py
+/home/deviking/apps/zavod/config/local_settings.py
+/home/deviking/apps/zavod/config/prod_settings.py
+/home/deviking/apps/zavod/flet_exams/Dockerfile
+/home/deviking/apps/zavod/.env
+/home/deviking/apps/zavod/exams/exams_app/app.py
+* Startup Log *
+* Shell 4 *
+* Startup Log *
+* Shell 4 *
+* Startup Log *
+* Shell 4 *
+* Build Log *
+* Build Log *
+* Build Log *
+* Startup Log *
+* Shell 4 *
+
+*** File '* Startup Log *'
+Processing '/etc/joe/joerc'...
+Processing '/etc/joe/ftyperc'...
+Finished processing /etc/joe/ftyperc
+Finished processing /etc/joe/joerc

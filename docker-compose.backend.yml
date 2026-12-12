@@ -1,0 +1,41 @@
+networks:
+  app-network:
+    external: true
+
+services:
+  fastapi:
+    build:
+      context: .
+      dockerfile: fastapi/Dockerfile
+    extra_hosts:
+      - "host.docker.internal:host-gateway"      
+    environment:
+      - API_NAME=fastapi
+      - API_DATABASE_CONNECT=${API_DATABASE_CONNECT}
+      - DATABASE_USER=${DATABASE_USER}
+      - DATABASE_PASSWORD=${DATABASE_PASSWORD}
+      - SECRET_KEY=${SECRET_KEY}
+      - API_ENDPOINTS_URL=${API_ENDPOINTS_URL}
+    networks:
+      - app-network
+
+  django:
+    build:
+      context: .
+      dockerfile: django/Dockerfile
+    environment:
+      - DJANGO_SETTINGS_MODULE=${DJANGO_SETTINGS_MODULE}
+      - DATABASE_USER=${DATABASE_USER}
+      - DATABASE_PASSWORD=${DATABASE_PASSWORD}
+      - DATABASE_NAME=${DATABASE_NAME}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"      
+    volumes:
+      - static_volume:/app/staticfiles
+      - media_volume:/app/media
+    networks:
+      - app-network
+
+volumes:
+  static_volume:
+  media_volume:

@@ -1,0 +1,1075 @@
+main.py:13 #INFO     [11.09.2025 15:13:28] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.09.2025 15:13:28] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.09.2025 15:13:28] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.09.2025 15:13:28] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.09.2025 15:23:46] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.09.2025 15:23:47] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.09.2025 15:23:47] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.09.2025 15:23:47] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.09.2025 15:23:47] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.09.2025 15:23:47] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.09.2025 15:23:47] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.09.2025 15:41:14] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpjc8jqeil
+flet_static_files.py:112 #INFO     [11.09.2025 15:41:14] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.09.2025 15:41:14] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+main.py:13 #INFO     [11.12.2025 09:54:51] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 09:54:51] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 09:54:51] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 09:54:51] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 09:55:13] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 09:55:13] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 09:55:13] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 09:55:13] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 09:55:13] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 09:55:13] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 09:55:13] - flet - App URL: http://0.0.0.0:7770
+flet_app_manager.py:73 #INFO     [11.12.2025 09:55:13] - flet_web.fastapi - Shutting down Flet App Manager
+main.py:13 #INFO     [11.12.2025 10:00:18] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 10:00:18] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 10:00:18] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 10:00:18] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 10:01:48] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 10:01:48] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 10:01:48] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 10:01:48] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 10:01:48] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 10:01:48] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 10:01:48] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.12.2025 10:02:05] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpv2m1e_pa
+flet_static_files.py:112 #INFO     [11.12.2025 10:02:05] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.12.2025 10:02:05] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.12.2025 10:02:27] - flet_web.fastapi - New FletApp: PqEMPoXX
+flet_app_manager.py:87 #INFO     [11.12.2025 10:02:27] - flet_web.fastapi - New session created (1 total): _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 10:02:27] - flet_web.fastapi - Start session: 7BVo6WSJaK5UyMUN
+app.py:13 #INFO     [11.12.2025 10:02:27] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.12.2025 10:04:54] - flet_web.fastapi - Session disconnected: _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 10:04:54] - flet_web.fastapi - New FletApp: hU3uCs0v
+flet_app.py:219 #INFO     [11.12.2025 10:04:54] - flet_web.fastapi - Existing session requested: 7BVo6WSJaK5UyMUN
+flet_app_manager.py:92 #INFO     [11.12.2025 10:04:54] - flet_web.fastapi - Session reconnected: _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 10:04:54] - flet_web.fastapi - Disposing FletApp: PqEMPoXX
+flet_app_manager.py:102 #INFO     [11.12.2025 10:05:43] - flet_web.fastapi - Session disconnected: _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 10:05:45] - flet_web.fastapi - New FletApp: j4Jp4fBX
+flet_app.py:219 #INFO     [11.12.2025 10:05:45] - flet_web.fastapi - Existing session requested: 7BVo6WSJaK5UyMUN
+flet_app_manager.py:92 #INFO     [11.12.2025 10:05:45] - flet_web.fastapi - Session reconnected: _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 10:05:45] - flet_web.fastapi - Disposing FletApp: hU3uCs0v
+flet_app_manager.py:102 #INFO     [11.12.2025 10:07:57] - flet_web.fastapi - Session disconnected: _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 10:08:05] - flet_web.fastapi - New FletApp: 5W4cyzV7
+flet_app.py:219 #INFO     [11.12.2025 10:08:05] - flet_web.fastapi - Existing session requested: 7BVo6WSJaK5UyMUN
+flet_app_manager.py:92 #INFO     [11.12.2025 10:08:05] - flet_web.fastapi - Session reconnected: _7BVo6WSJaK5UyMUN_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 10:08:05] - flet_web.fastapi - Disposing FletApp: j4Jp4fBX
+main.py:13 #INFO     [11.12.2025 11:14:47] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 11:24:33] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 16:01:49] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 16:02:09] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 16:02:09] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 16:02:09] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 16:02:09] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 16:02:09] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 16:02:09] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 16:02:09] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.12.2025 16:02:20] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpog44cgv2
+flet_static_files.py:112 #INFO     [11.12.2025 16:02:20] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.12.2025 16:02:20] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.12.2025 16:02:22] - flet_web.fastapi - New FletApp: lGqcwf7x
+flet_app_manager.py:87 #INFO     [11.12.2025 16:02:22] - flet_web.fastapi - New session created (1 total): _sTctJTBdDIywB1g1_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 16:02:22] - flet_web.fastapi - Start session: sTctJTBdDIywB1g1
+app.py:13 #INFO     [11.12.2025 16:02:22] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.12.2025 16:02:29] - flet_web.fastapi - Session disconnected: _sTctJTBdDIywB1g1_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 16:02:52] - flet_web.fastapi - New FletApp: eZBGDaYj
+flet_app.py:219 #INFO     [11.12.2025 16:02:52] - flet_web.fastapi - Existing session requested: sTctJTBdDIywB1g1
+flet_app_manager.py:92 #INFO     [11.12.2025 16:02:52] - flet_web.fastapi - Session reconnected: _sTctJTBdDIywB1g1_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 16:02:52] - flet_web.fastapi - Disposing FletApp: lGqcwf7x
+main.py:13 #INFO     [11.12.2025 16:06:32] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 16:06:59] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 16:06:59] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 16:06:59] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 16:06:59] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 16:06:59] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 16:06:59] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 16:06:59] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.12.2025 16:07:14] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpsjtiibyu
+flet_static_files.py:112 #INFO     [11.12.2025 16:07:14] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.12.2025 16:07:14] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.12.2025 16:07:16] - flet_web.fastapi - New FletApp: qGDRVGZa
+flet_app_manager.py:87 #INFO     [11.12.2025 16:07:16] - flet_web.fastapi - New session created (1 total): _ml0CvcJuurHAlR0I_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 16:07:16] - flet_web.fastapi - Start session: ml0CvcJuurHAlR0I
+app.py:13 #INFO     [11.12.2025 16:07:16] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.12.2025 16:07:24] - flet_web.fastapi - Session disconnected: _ml0CvcJuurHAlR0I_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 16:07:26] - flet_web.fastapi - New FletApp: 7Huw691N
+flet_app.py:219 #INFO     [11.12.2025 16:07:26] - flet_web.fastapi - Existing session requested: ml0CvcJuurHAlR0I
+flet_app_manager.py:92 #INFO     [11.12.2025 16:07:26] - flet_web.fastapi - Session reconnected: _ml0CvcJuurHAlR0I_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 16:07:26] - flet_web.fastapi - Disposing FletApp: qGDRVGZa
+main.py:51 #INFO     [11.12.2025 16:10:48] - exams.exams_app.core - Found 6 active exams
+main.py:13 #INFO     [11.12.2025 16:11:37] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 16:11:44] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 16:11:44] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 16:11:44] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 16:11:44] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 16:11:44] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 16:11:44] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 16:11:44] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.12.2025 16:11:53] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpiozlpuhv
+flet_static_files.py:112 #INFO     [11.12.2025 16:11:53] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.12.2025 16:11:53] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.12.2025 16:11:56] - flet_web.fastapi - New FletApp: mJlcZmAg
+flet_app_manager.py:87 #INFO     [11.12.2025 16:11:56] - flet_web.fastapi - New session created (1 total): _AJ2U4nkENPUGNBsi_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 16:11:56] - flet_web.fastapi - Start session: AJ2U4nkENPUGNBsi
+app.py:13 #INFO     [11.12.2025 16:11:56] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.12.2025 16:12:02] - flet_web.fastapi - Session disconnected: _AJ2U4nkENPUGNBsi_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 16:12:03] - flet_web.fastapi - New FletApp: sslYBEGC
+flet_app.py:219 #INFO     [11.12.2025 16:12:03] - flet_web.fastapi - Existing session requested: AJ2U4nkENPUGNBsi
+flet_app_manager.py:92 #INFO     [11.12.2025 16:12:03] - flet_web.fastapi - Session reconnected: _AJ2U4nkENPUGNBsi_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 16:12:03] - flet_web.fastapi - Disposing FletApp: mJlcZmAg
+main.py:13 #INFO     [11.12.2025 16:14:08] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 16:14:21] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 16:14:22] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 16:14:22] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 16:14:22] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 16:14:22] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 16:14:22] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 16:14:22] - flet - App URL: http://0.0.0.0:7770
+main.py:51 #INFO     [11.12.2025 16:14:41] - exams.exams_app.core - Found 6 active exams
+flet_app.py:58 #INFO     [11.12.2025 16:14:44] - flet_web.fastapi - New FletApp: WzeVZvVa
+flet_app_manager.py:87 #INFO     [11.12.2025 16:14:44] - flet_web.fastapi - New session created (1 total): _7Rs0StCoAanvAf0K_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 16:14:44] - flet_web.fastapi - Start session: 7Rs0StCoAanvAf0K
+main.py:51 #INFO     [11.12.2025 16:14:44] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.12.2025 16:14:44] - core - Grand Line exams started
+flet_static_files.py:108 #INFO     [11.12.2025 16:14:59] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmplwh_z3fs
+flet_static_files.py:112 #INFO     [11.12.2025 16:14:59] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.12.2025 16:14:59] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app_manager.py:102 #INFO     [11.12.2025 16:15:00] - flet_web.fastapi - Session disconnected: _7Rs0StCoAanvAf0K_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 16:15:01] - flet_web.fastapi - New FletApp: qnDC9aps
+flet_app.py:219 #INFO     [11.12.2025 16:15:02] - flet_web.fastapi - Existing session requested: 7Rs0StCoAanvAf0K
+flet_app_manager.py:92 #INFO     [11.12.2025 16:15:02] - flet_web.fastapi - Session reconnected: _7Rs0StCoAanvAf0K_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 16:15:02] - flet_web.fastapi - Disposing FletApp: WzeVZvVa
+examarea.py:459 #INFO     [11.12.2025 16:15:46] - main - response: <Response [200]>
+main.py:51 #INFO     [11.12.2025 16:15:52] - exams.exams_app.core - Found 6 active exams
+main.py:13 #INFO     [11.12.2025 16:29:07] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 16:29:07] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 16:29:08] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.12.2025 16:29:08] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.12.2025 16:30:57] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.12.2025 16:30:58] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.12.2025 16:30:58] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.12.2025 16:30:58] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.12.2025 16:30:58] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.12.2025 16:30:58] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.12.2025 16:30:58] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.12.2025 16:31:07] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmp53uuvhpe
+flet_static_files.py:112 #INFO     [11.12.2025 16:31:07] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.12.2025 16:31:07] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.12.2025 16:31:10] - flet_web.fastapi - New FletApp: o2c0TBRN
+flet_app_manager.py:87 #INFO     [11.12.2025 16:31:10] - flet_web.fastapi - New session created (1 total): _D1wGZWIaCgSIiXgY_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 16:31:10] - flet_web.fastapi - Start session: D1wGZWIaCgSIiXgY
+main.py:51 #INFO     [11.12.2025 16:31:10] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.12.2025 16:31:10] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.12.2025 16:31:13] - flet_web.fastapi - Session disconnected: _D1wGZWIaCgSIiXgY_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:58 #INFO     [11.12.2025 16:31:15] - flet_web.fastapi - New FletApp: qSpa0OuN
+flet_app.py:219 #INFO     [11.12.2025 16:31:15] - flet_web.fastapi - Existing session requested: D1wGZWIaCgSIiXgY
+flet_app_manager.py:92 #INFO     [11.12.2025 16:31:15] - flet_web.fastapi - Session reconnected: _D1wGZWIaCgSIiXgY_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 16:31:15] - flet_web.fastapi - Disposing FletApp: o2c0TBRN
+flet_app.py:58 #INFO     [11.12.2025 16:32:34] - flet_web.fastapi - New FletApp: bLjHW0B5
+flet_app_manager.py:87 #INFO     [11.12.2025 16:32:34] - flet_web.fastapi - New session created (2 total): _pHptDsFB7EurQn2C_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:133 #INFO     [11.12.2025 16:32:34] - flet_web.fastapi - Start session: pHptDsFB7EurQn2C
+main.py:51 #INFO     [11.12.2025 16:32:34] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.12.2025 16:32:34] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.12.2025 16:54:18] - flet_web.fastapi - Session disconnected: _pHptDsFB7EurQn2C_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app_manager.py:102 #INFO     [11.12.2025 16:54:20] - flet_web.fastapi - Session disconnected: _D1wGZWIaCgSIiXgY_bca673086406852008c12ab12b4ea2ce6f229103
+main.py:13 #INFO     [11.12.2025 17:05:47] - exams.exams_app.core - Запускаем FastApi...
+flet_app_manager.py:112 #INFO     [11.12.2025 17:54:24] - flet_web.fastapi - Delete session (1 left): _D1wGZWIaCgSIiXgY_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 17:54:24] - flet_web.fastapi - Disposing FletApp: qSpa0OuN
+flet_app_manager.py:112 #INFO     [11.12.2025 17:54:24] - flet_web.fastapi - Delete session (0 left): _pHptDsFB7EurQn2C_bca673086406852008c12ab12b4ea2ce6f229103
+flet_app.py:429 #INFO     [11.12.2025 17:54:24] - flet_web.fastapi - Disposing FletApp: bLjHW0B5
+flet_app.py:58 #INFO     [11.13.2025 04:21:49] - flet_web.fastapi - New FletApp: coEGYDSl
+flet_app_manager.py:87 #INFO     [11.13.2025 04:21:49] - flet_web.fastapi - New session created (1 total): _QkCXHf23cLj4y3v6_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app.py:133 #INFO     [11.13.2025 04:21:49] - flet_web.fastapi - Start session: QkCXHf23cLj4y3v6
+main.py:51 #INFO     [11.13.2025 04:21:49] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.13.2025 04:21:49] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.13.2025 04:22:07] - flet_web.fastapi - Session disconnected: _QkCXHf23cLj4y3v6_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app.py:58 #INFO     [11.13.2025 04:22:08] - flet_web.fastapi - New FletApp: YhJJLPm2
+flet_app.py:219 #INFO     [11.13.2025 04:22:08] - flet_web.fastapi - Existing session requested: QkCXHf23cLj4y3v6
+flet_app_manager.py:92 #INFO     [11.13.2025 04:22:08] - flet_web.fastapi - Session reconnected: _QkCXHf23cLj4y3v6_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app.py:429 #INFO     [11.13.2025 04:22:08] - flet_web.fastapi - Disposing FletApp: coEGYDSl
+flet_app_manager.py:102 #INFO     [11.13.2025 04:22:12] - flet_web.fastapi - Session disconnected: _QkCXHf23cLj4y3v6_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app_manager.py:112 #INFO     [11.13.2025 05:22:18] - flet_web.fastapi - Delete session (0 left): _QkCXHf23cLj4y3v6_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app.py:429 #INFO     [11.13.2025 05:22:18] - flet_web.fastapi - Disposing FletApp: YhJJLPm2
+flet_app.py:58 #INFO     [11.13.2025 09:29:43] - flet_web.fastapi - New FletApp: KozdYZDP
+flet_app_manager.py:87 #INFO     [11.13.2025 09:29:43] - flet_web.fastapi - New session created (1 total): _raVenNFKkjcC2ggH_067ac84828494a338fa9eca553dffdd0811900c7
+flet_app.py:133 #INFO     [11.13.2025 09:29:43] - flet_web.fastapi - Start session: raVenNFKkjcC2ggH
+main.py:51 #INFO     [11.13.2025 09:29:43] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.13.2025 09:29:43] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.13.2025 09:30:28] - flet_web.fastapi - Session disconnected: _raVenNFKkjcC2ggH_067ac84828494a338fa9eca553dffdd0811900c7
+flet_app.py:58 #INFO     [11.13.2025 09:42:18] - flet_web.fastapi - New FletApp: oTZANm5i
+flet_app_manager.py:87 #INFO     [11.13.2025 09:42:18] - flet_web.fastapi - New session created (2 total): _X3enKUV1IuDfsOOW_13c26eabf3f627b326541610d9bd7fd129329a5a
+flet_app.py:133 #INFO     [11.13.2025 09:42:18] - flet_web.fastapi - Start session: X3enKUV1IuDfsOOW
+main.py:51 #INFO     [11.13.2025 09:42:18] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.13.2025 09:42:18] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.13.2025 09:42:36] - flet_web.fastapi - Session disconnected: _X3enKUV1IuDfsOOW_13c26eabf3f627b326541610d9bd7fd129329a5a
+flet_app_manager.py:112 #INFO     [11.13.2025 10:30:34] - flet_web.fastapi - Delete session (1 left): _raVenNFKkjcC2ggH_067ac84828494a338fa9eca553dffdd0811900c7
+flet_app.py:429 #INFO     [11.13.2025 10:30:34] - flet_web.fastapi - Disposing FletApp: KozdYZDP
+flet_app_manager.py:112 #INFO     [11.13.2025 10:42:44] - flet_web.fastapi - Delete session (0 left): _X3enKUV1IuDfsOOW_13c26eabf3f627b326541610d9bd7fd129329a5a
+flet_app.py:429 #INFO     [11.13.2025 10:42:44] - flet_web.fastapi - Disposing FletApp: oTZANm5i
+flet_app.py:58 #INFO     [11.13.2025 17:25:31] - flet_web.fastapi - New FletApp: fGzYUMLG
+flet_app_manager.py:87 #INFO     [11.13.2025 17:25:31] - flet_web.fastapi - New session created (1 total): _JHzdeELCKNkE95za_bcb92193de6be8b4d771454b247f4735977c23cd
+flet_app.py:133 #INFO     [11.13.2025 17:25:31] - flet_web.fastapi - Start session: JHzdeELCKNkE95za
+main.py:51 #INFO     [11.13.2025 17:25:31] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.13.2025 17:25:31] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.13.2025 17:28:38] - flet_web.fastapi - Session disconnected: _JHzdeELCKNkE95za_bcb92193de6be8b4d771454b247f4735977c23cd
+flet_app.py:58 #INFO     [11.13.2025 17:31:49] - flet_web.fastapi - New FletApp: E1eudJPc
+flet_app_manager.py:87 #INFO     [11.13.2025 17:31:49] - flet_web.fastapi - New session created (2 total): _qfNV8GIAojwz4Qi5_579d264621b314c99abe42193e88915a7a49f3ce
+flet_app.py:133 #INFO     [11.13.2025 17:31:49] - flet_web.fastapi - Start session: qfNV8GIAojwz4Qi5
+main.py:51 #INFO     [11.13.2025 17:31:49] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.13.2025 17:31:49] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.13.2025 17:32:11] - flet_web.fastapi - Session disconnected: _qfNV8GIAojwz4Qi5_579d264621b314c99abe42193e88915a7a49f3ce
+flet_app_manager.py:112 #INFO     [11.13.2025 18:28:47] - flet_web.fastapi - Delete session (1 left): _JHzdeELCKNkE95za_bcb92193de6be8b4d771454b247f4735977c23cd
+flet_app.py:429 #INFO     [11.13.2025 18:28:47] - flet_web.fastapi - Disposing FletApp: fGzYUMLG
+flet_app_manager.py:112 #INFO     [11.13.2025 18:32:17] - flet_web.fastapi - Delete session (0 left): _qfNV8GIAojwz4Qi5_579d264621b314c99abe42193e88915a7a49f3ce
+flet_app.py:429 #INFO     [11.13.2025 18:32:17] - flet_web.fastapi - Disposing FletApp: E1eudJPc
+flet_app.py:58 #INFO     [11.13.2025 19:07:23] - flet_web.fastapi - New FletApp: pln3f3f0
+flet_app_manager.py:87 #INFO     [11.13.2025 19:07:24] - flet_web.fastapi - New session created (1 total): _oACDARL23CfzPi2C_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app.py:133 #INFO     [11.13.2025 19:07:24] - flet_web.fastapi - Start session: oACDARL23CfzPi2C
+main.py:51 #INFO     [11.13.2025 19:07:24] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.13.2025 19:07:24] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.13.2025 19:07:32] - flet_web.fastapi - Session disconnected: _oACDARL23CfzPi2C_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app_manager.py:112 #INFO     [11.13.2025 20:07:38] - flet_web.fastapi - Delete session (0 left): _oACDARL23CfzPi2C_59c2c6b24e0f42c683e18f6e6169430784ab011d
+flet_app.py:429 #INFO     [11.13.2025 20:07:38] - flet_web.fastapi - Disposing FletApp: pln3f3f0
+flet_app.py:58 #INFO     [11.16.2025 12:03:31] - flet_web.fastapi - New FletApp: lTZdiPur
+flet_app_manager.py:87 #INFO     [11.16.2025 12:03:31] - flet_web.fastapi - New session created (1 total): _xsm4xbSdvqyD9wrO_b07c4110725b4398bf415486804bb40da77d1f1d
+flet_app.py:133 #INFO     [11.16.2025 12:03:31] - flet_web.fastapi - Start session: xsm4xbSdvqyD9wrO
+main.py:51 #INFO     [11.16.2025 12:03:31] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.16.2025 12:03:31] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.16.2025 12:03:38] - flet_web.fastapi - Session disconnected: _xsm4xbSdvqyD9wrO_b07c4110725b4398bf415486804bb40da77d1f1d
+flet_app_manager.py:112 #INFO     [11.16.2025 13:03:39] - flet_web.fastapi - Delete session (0 left): _xsm4xbSdvqyD9wrO_b07c4110725b4398bf415486804bb40da77d1f1d
+flet_app.py:429 #INFO     [11.16.2025 13:03:39] - flet_web.fastapi - Disposing FletApp: lTZdiPur
+flet_app.py:58 #INFO     [11.17.2025 07:18:06] - flet_web.fastapi - New FletApp: xIlTPW2M
+flet_app_manager.py:87 #INFO     [11.17.2025 07:18:06] - flet_web.fastapi - New session created (1 total): _En6KtsYbrUf2vYha_81828a0cd4ae64ef70de8f8d8c70084d6c73cbe8
+flet_app.py:133 #INFO     [11.17.2025 07:18:06] - flet_web.fastapi - Start session: En6KtsYbrUf2vYha
+main.py:51 #INFO     [11.17.2025 07:18:06] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.17.2025 07:18:06] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.17.2025 07:18:34] - flet_web.fastapi - Session disconnected: _En6KtsYbrUf2vYha_81828a0cd4ae64ef70de8f8d8c70084d6c73cbe8
+flet_app_manager.py:112 #INFO     [11.17.2025 08:18:35] - flet_web.fastapi - Delete session (0 left): _En6KtsYbrUf2vYha_81828a0cd4ae64ef70de8f8d8c70084d6c73cbe8
+flet_app.py:429 #INFO     [11.17.2025 08:18:35] - flet_web.fastapi - Disposing FletApp: xIlTPW2M
+flet_app.py:58 #INFO     [11.18.2025 08:38:03] - flet_web.fastapi - New FletApp: tqIPAYhN
+flet_app_manager.py:87 #INFO     [11.18.2025 08:38:03] - flet_web.fastapi - New session created (1 total): _QErHnv6pcxRqOFAE_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:133 #INFO     [11.18.2025 08:38:03] - flet_web.fastapi - Start session: QErHnv6pcxRqOFAE
+main.py:51 #INFO     [11.18.2025 08:38:03] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.18.2025 08:38:03] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.18.2025 08:38:54] - flet_web.fastapi - Session disconnected: _QErHnv6pcxRqOFAE_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app_manager.py:112 #INFO     [11.18.2025 09:39:03] - flet_web.fastapi - Delete session (0 left): _QErHnv6pcxRqOFAE_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:429 #INFO     [11.18.2025 09:39:03] - flet_web.fastapi - Disposing FletApp: tqIPAYhN
+flet_app.py:58 #INFO     [11.18.2025 10:37:09] - flet_web.fastapi - New FletApp: YzpdfgTI
+flet_app_manager.py:87 #INFO     [11.18.2025 10:37:09] - flet_web.fastapi - New session created (1 total): _74Jm70aHBvSMXWaT_f50643c57c0c2b68ed586e850c5b9598eee84d6c
+flet_app.py:133 #INFO     [11.18.2025 10:37:09] - flet_web.fastapi - Start session: 74Jm70aHBvSMXWaT
+main.py:51 #INFO     [11.18.2025 10:37:09] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.18.2025 10:37:09] - core - Grand Line exams started
+flet_app.py:58 #INFO     [11.18.2025 10:37:11] - flet_web.fastapi - New FletApp: zWOi8qIv
+flet_app_manager.py:87 #INFO     [11.18.2025 10:37:11] - flet_web.fastapi - New session created (2 total): _DPldeUGKeJb7xsaF_4b31d62ee6e3c37c7d920a5af14251fdb93fa30d
+flet_app.py:133 #INFO     [11.18.2025 10:37:11] - flet_web.fastapi - Start session: DPldeUGKeJb7xsaF
+main.py:51 #INFO     [11.18.2025 10:37:11] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.18.2025 10:37:11] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.18.2025 10:37:32] - flet_web.fastapi - Session disconnected: _74Jm70aHBvSMXWaT_f50643c57c0c2b68ed586e850c5b9598eee84d6c
+flet_app_manager.py:102 #INFO     [11.18.2025 10:37:34] - flet_web.fastapi - Session disconnected: _DPldeUGKeJb7xsaF_4b31d62ee6e3c37c7d920a5af14251fdb93fa30d
+flet_app.py:58 #INFO     [11.18.2025 11:05:36] - flet_web.fastapi - New FletApp: 9C8bNIO4
+flet_app_manager.py:87 #INFO     [11.18.2025 11:05:36] - flet_web.fastapi - New session created (3 total): _awoNf5FEwDD813ur_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:133 #INFO     [11.18.2025 11:05:36] - flet_web.fastapi - Start session: awoNf5FEwDD813ur
+main.py:51 #INFO     [11.18.2025 11:05:36] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.18.2025 11:05:36] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.18.2025 11:05:37] - flet_web.fastapi - Session disconnected: _awoNf5FEwDD813ur_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app_manager.py:112 #INFO     [11.18.2025 11:37:34] - flet_web.fastapi - Delete session (2 left): _74Jm70aHBvSMXWaT_f50643c57c0c2b68ed586e850c5b9598eee84d6c
+flet_app.py:429 #INFO     [11.18.2025 11:37:34] - flet_web.fastapi - Disposing FletApp: YzpdfgTI
+flet_app_manager.py:112 #INFO     [11.18.2025 11:37:44] - flet_web.fastapi - Delete session (1 left): _DPldeUGKeJb7xsaF_4b31d62ee6e3c37c7d920a5af14251fdb93fa30d
+flet_app.py:429 #INFO     [11.18.2025 11:37:44] - flet_web.fastapi - Disposing FletApp: zWOi8qIv
+flet_app_manager.py:112 #INFO     [11.18.2025 12:05:44] - flet_web.fastapi - Delete session (0 left): _awoNf5FEwDD813ur_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:429 #INFO     [11.18.2025 12:05:44] - flet_web.fastapi - Disposing FletApp: 9C8bNIO4
+flet_app.py:58 #INFO     [11.18.2025 22:12:47] - flet_web.fastapi - New FletApp: SWwGwdkP
+flet_app_manager.py:87 #INFO     [11.18.2025 22:12:47] - flet_web.fastapi - New session created (1 total): _yMEGao84sxeA0Tu9_851efd8156e85e08f45744dfd1d31737f59bf470
+flet_app.py:133 #INFO     [11.18.2025 22:12:47] - flet_web.fastapi - Start session: yMEGao84sxeA0Tu9
+main.py:51 #INFO     [11.18.2025 22:12:47] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.18.2025 22:12:47] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.18.2025 22:13:11] - flet_web.fastapi - Session disconnected: _yMEGao84sxeA0Tu9_851efd8156e85e08f45744dfd1d31737f59bf470
+flet_app_manager.py:112 #INFO     [11.18.2025 23:13:18] - flet_web.fastapi - Delete session (0 left): _yMEGao84sxeA0Tu9_851efd8156e85e08f45744dfd1d31737f59bf470
+flet_app.py:429 #INFO     [11.18.2025 23:13:18] - flet_web.fastapi - Disposing FletApp: SWwGwdkP
+flet_app.py:58 #INFO     [11.19.2025 08:49:36] - flet_web.fastapi - New FletApp: TopPXCfY
+flet_app_manager.py:87 #INFO     [11.19.2025 08:49:36] - flet_web.fastapi - New session created (1 total): _KQuQCUAdbEf9PybZ_f47632b1ab8d3f77cf84d31a7ae8fa9968442ab7
+flet_app.py:133 #INFO     [11.19.2025 08:49:36] - flet_web.fastapi - Start session: KQuQCUAdbEf9PybZ
+main.py:51 #INFO     [11.19.2025 08:49:36] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.19.2025 08:49:36] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.19.2025 08:54:56] - flet_web.fastapi - Session disconnected: _KQuQCUAdbEf9PybZ_f47632b1ab8d3f77cf84d31a7ae8fa9968442ab7
+flet_app.py:58 #INFO     [11.19.2025 08:57:29] - flet_web.fastapi - New FletApp: Y3rWcJV8
+flet_app.py:219 #INFO     [11.19.2025 08:57:29] - flet_web.fastapi - Existing session requested: KQuQCUAdbEf9PybZ
+flet_app_manager.py:92 #INFO     [11.19.2025 08:57:29] - flet_web.fastapi - Session reconnected: _KQuQCUAdbEf9PybZ_f47632b1ab8d3f77cf84d31a7ae8fa9968442ab7
+flet_app.py:429 #INFO     [11.19.2025 08:57:29] - flet_web.fastapi - Disposing FletApp: TopPXCfY
+flet_app_manager.py:102 #INFO     [11.19.2025 08:58:19] - flet_web.fastapi - Session disconnected: _KQuQCUAdbEf9PybZ_f47632b1ab8d3f77cf84d31a7ae8fa9968442ab7
+flet_app_manager.py:112 #INFO     [11.19.2025 09:58:21] - flet_web.fastapi - Delete session (0 left): _KQuQCUAdbEf9PybZ_f47632b1ab8d3f77cf84d31a7ae8fa9968442ab7
+flet_app.py:429 #INFO     [11.19.2025 09:58:21] - flet_web.fastapi - Disposing FletApp: Y3rWcJV8
+flet_app.py:58 #INFO     [11.19.2025 13:56:50] - flet_web.fastapi - New FletApp: 9ovzXGcy
+flet_app_manager.py:87 #INFO     [11.19.2025 13:56:50] - flet_web.fastapi - New session created (1 total): _XyrsIxDaZvLgOMGD_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:133 #INFO     [11.19.2025 13:56:50] - flet_web.fastapi - Start session: XyrsIxDaZvLgOMGD
+main.py:51 #INFO     [11.19.2025 13:56:50] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.19.2025 13:56:50] - core - Grand Line exams started
+examarea.py:459 #INFO     [11.19.2025 13:58:36] - main - response: <Response [200]>
+main.py:51 #INFO     [11.19.2025 13:59:12] - exams.exams_app.core - Found 6 active exams
+flet_app_manager.py:102 #INFO     [11.19.2025 13:59:22] - flet_web.fastapi - Session disconnected: _XyrsIxDaZvLgOMGD_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app_manager.py:112 #INFO     [11.19.2025 14:59:23] - flet_web.fastapi - Delete session (0 left): _XyrsIxDaZvLgOMGD_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:429 #INFO     [11.19.2025 14:59:23] - flet_web.fastapi - Disposing FletApp: 9ovzXGcy
+main.py:13 #INFO     [11.20.2025 16:42:22] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [11.20.2025 17:21:07] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [11.20.2025 17:42:03] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.20.2025 17:42:03] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.20.2025 17:42:04] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.20.2025 17:42:04] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.20.2025 17:42:04] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.20.2025 17:42:04] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.20.2025 17:42:04] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [11.20.2025 17:42:15] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmp8dwrl6ub
+flet_static_files.py:112 #INFO     [11.20.2025 17:42:15] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.20.2025 17:42:15] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.20.2025 17:42:17] - flet_web.fastapi - New FletApp: zqsZvwsa
+flet_app_manager.py:87 #INFO     [11.20.2025 17:42:17] - flet_web.fastapi - New session created (1 total): _jew4j2ROyrVUjLvv_523d3fd303d363f17cb007fd5b84ff9fee9faa84
+flet_app.py:133 #INFO     [11.20.2025 17:42:17] - flet_web.fastapi - Start session: jew4j2ROyrVUjLvv
+main.py:51 #INFO     [11.20.2025 17:42:17] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.20.2025 17:42:17] - core - Grand Line exams started
+flet_app.py:58 #INFO     [11.20.2025 17:47:05] - flet_web.fastapi - New FletApp: zswTQkyy
+flet_app_manager.py:87 #INFO     [11.20.2025 17:47:05] - flet_web.fastapi - New session created (2 total): _kWfiP469GnvkWdtv_523d3fd303d363f17cb007fd5b84ff9fee9faa84
+flet_app.py:133 #INFO     [11.20.2025 17:47:05] - flet_web.fastapi - Start session: kWfiP469GnvkWdtv
+main.py:51 #INFO     [11.20.2025 17:47:05] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.20.2025 17:47:05] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.20.2025 17:47:15] - flet_web.fastapi - Session disconnected: _kWfiP469GnvkWdtv_523d3fd303d363f17cb007fd5b84ff9fee9faa84
+flet_app_manager.py:102 #INFO     [11.20.2025 17:47:15] - flet_web.fastapi - Session disconnected: _jew4j2ROyrVUjLvv_523d3fd303d363f17cb007fd5b84ff9fee9faa84
+flet_app_manager.py:112 #INFO     [11.20.2025 18:47:24] - flet_web.fastapi - Delete session (1 left): _jew4j2ROyrVUjLvv_523d3fd303d363f17cb007fd5b84ff9fee9faa84
+flet_app.py:429 #INFO     [11.20.2025 18:47:24] - flet_web.fastapi - Disposing FletApp: zqsZvwsa
+flet_app_manager.py:112 #INFO     [11.20.2025 18:47:24] - flet_web.fastapi - Delete session (0 left): _kWfiP469GnvkWdtv_523d3fd303d363f17cb007fd5b84ff9fee9faa84
+flet_app.py:429 #INFO     [11.20.2025 18:47:24] - flet_web.fastapi - Disposing FletApp: zswTQkyy
+flet_app.py:58 #INFO     [11.21.2025 05:52:08] - flet_web.fastapi - New FletApp: YRTkG3DX
+flet_app_manager.py:87 #INFO     [11.21.2025 05:52:22] - flet_web.fastapi - New session created (1 total): _1oK9vDCOMeubJ2NV_0c9eb4bc55c7b07db0d8b62253a4d0a03c1dc399
+flet_app.py:133 #INFO     [11.21.2025 05:52:22] - flet_web.fastapi - Start session: 1oK9vDCOMeubJ2NV
+main.py:51 #INFO     [11.21.2025 05:52:22] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.21.2025 05:52:22] - core - Grand Line exams started
+flet_app.py:58 #INFO     [11.21.2025 05:52:29] - flet_web.fastapi - New FletApp: K1vJ2dhe
+flet_app_manager.py:87 #INFO     [11.21.2025 05:52:29] - flet_web.fastapi - New session created (2 total): _EAcUdqFtKPlsBxPp_0c9eb4bc55c7b07db0d8b62253a4d0a03c1dc399
+flet_app.py:133 #INFO     [11.21.2025 05:52:29] - flet_web.fastapi - Start session: EAcUdqFtKPlsBxPp
+main.py:51 #INFO     [11.21.2025 05:52:29] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.21.2025 05:52:29] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.21.2025 05:54:28] - flet_web.fastapi - Session disconnected: _EAcUdqFtKPlsBxPp_0c9eb4bc55c7b07db0d8b62253a4d0a03c1dc399
+flet_app_manager.py:102 #INFO     [11.21.2025 05:54:29] - flet_web.fastapi - Session disconnected: _1oK9vDCOMeubJ2NV_0c9eb4bc55c7b07db0d8b62253a4d0a03c1dc399
+flet_app_manager.py:112 #INFO     [11.21.2025 06:54:38] - flet_web.fastapi - Delete session (1 left): _1oK9vDCOMeubJ2NV_0c9eb4bc55c7b07db0d8b62253a4d0a03c1dc399
+flet_app.py:429 #INFO     [11.21.2025 06:54:38] - flet_web.fastapi - Disposing FletApp: YRTkG3DX
+flet_app_manager.py:112 #INFO     [11.21.2025 06:54:38] - flet_web.fastapi - Delete session (0 left): _EAcUdqFtKPlsBxPp_0c9eb4bc55c7b07db0d8b62253a4d0a03c1dc399
+flet_app.py:429 #INFO     [11.21.2025 06:54:38] - flet_web.fastapi - Disposing FletApp: K1vJ2dhe
+flet_app.py:58 #INFO     [11.21.2025 18:16:13] - flet_web.fastapi - New FletApp: mUuYoI8g
+flet_app_manager.py:87 #INFO     [11.21.2025 18:16:14] - flet_web.fastapi - New session created (1 total): _Vbc0hU7VZAKbWFwY_0a4f92ccfc33c7934daa14f2840dd61e8c25d592
+flet_app.py:133 #INFO     [11.21.2025 18:16:14] - flet_web.fastapi - Start session: Vbc0hU7VZAKbWFwY
+main.py:51 #INFO     [11.21.2025 18:16:14] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.21.2025 18:16:14] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.21.2025 18:16:16] - flet_web.fastapi - Session disconnected: _Vbc0hU7VZAKbWFwY_0a4f92ccfc33c7934daa14f2840dd61e8c25d592
+flet_app_manager.py:112 #INFO     [11.21.2025 19:16:22] - flet_web.fastapi - Delete session (0 left): _Vbc0hU7VZAKbWFwY_0a4f92ccfc33c7934daa14f2840dd61e8c25d592
+flet_app.py:429 #INFO     [11.21.2025 19:16:22] - flet_web.fastapi - Disposing FletApp: mUuYoI8g
+flet_app.py:58 #INFO     [11.22.2025 21:33:39] - flet_web.fastapi - New FletApp: Sshe5Xzl
+flet_app_manager.py:87 #INFO     [11.22.2025 21:33:39] - flet_web.fastapi - New session created (1 total): _JzJbM7UK8RgtrLy7_1523013b6594ed4714812b4fdf0c47d37dd70671
+flet_app.py:133 #INFO     [11.22.2025 21:33:39] - flet_web.fastapi - Start session: JzJbM7UK8RgtrLy7
+main.py:51 #INFO     [11.22.2025 21:33:39] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.22.2025 21:33:39] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.22.2025 21:34:37] - flet_web.fastapi - Session disconnected: _JzJbM7UK8RgtrLy7_1523013b6594ed4714812b4fdf0c47d37dd70671
+flet_app_manager.py:112 #INFO     [11.22.2025 22:34:40] - flet_web.fastapi - Delete session (0 left): _JzJbM7UK8RgtrLy7_1523013b6594ed4714812b4fdf0c47d37dd70671
+flet_app.py:429 #INFO     [11.22.2025 22:34:40] - flet_web.fastapi - Disposing FletApp: Sshe5Xzl
+flet_app.py:58 #INFO     [11.23.2025 09:10:06] - flet_web.fastapi - New FletApp: 8Xtu1cpS
+flet_app_manager.py:87 #INFO     [11.23.2025 09:10:07] - flet_web.fastapi - New session created (1 total): _6GCAOrETtzsoOleQ_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:133 #INFO     [11.23.2025 09:10:07] - flet_web.fastapi - Start session: 6GCAOrETtzsoOleQ
+main.py:51 #INFO     [11.23.2025 09:10:07] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.23.2025 09:10:07] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.23.2025 09:10:10] - flet_web.fastapi - Session disconnected: _6GCAOrETtzsoOleQ_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app_manager.py:112 #INFO     [11.23.2025 10:10:14] - flet_web.fastapi - Delete session (0 left): _6GCAOrETtzsoOleQ_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:429 #INFO     [11.23.2025 10:10:14] - flet_web.fastapi - Disposing FletApp: 8Xtu1cpS
+flet_app.py:58 #INFO     [11.23.2025 15:31:59] - flet_web.fastapi - New FletApp: Zw78J2rj
+flet_app_manager.py:87 #INFO     [11.23.2025 15:31:59] - flet_web.fastapi - New session created (1 total): _R94LdtYcTgoNP7jI_5bd1d308188581b14ee93713f7ef14052ddf6f11
+flet_app.py:133 #INFO     [11.23.2025 15:31:59] - flet_web.fastapi - Start session: R94LdtYcTgoNP7jI
+main.py:51 #INFO     [11.23.2025 15:31:59] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.23.2025 15:31:59] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.23.2025 15:32:10] - flet_web.fastapi - Session disconnected: _R94LdtYcTgoNP7jI_5bd1d308188581b14ee93713f7ef14052ddf6f11
+flet_app_manager.py:112 #INFO     [11.23.2025 16:32:16] - flet_web.fastapi - Delete session (0 left): _R94LdtYcTgoNP7jI_5bd1d308188581b14ee93713f7ef14052ddf6f11
+flet_app.py:429 #INFO     [11.23.2025 16:32:16] - flet_web.fastapi - Disposing FletApp: Zw78J2rj
+flet_app_manager.py:73 #INFO     [11.28.2025 09:05:22] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:163 #INFO     [11.28.2025 09:05:22] - flet_web.fastapi - Deleting temp dir: /tmp/tmp8dwrl6ub
+app.py:171 #INFO     [11.28.2025 09:05:22] - flet - Flet app has started...
+serve_fastapi_web_app.py:20 #INFO     [11.28.2025 09:05:22] - flet_web.fastapi - Closing Flet web server...
+app.py:371 #INFO     [11.28.2025 09:06:27] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [11.28.2025 09:06:28] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [11.28.2025 09:06:28] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.28.2025 09:06:28] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.28.2025 09:06:28] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.28.2025 09:06:28] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.28.2025 09:06:28] - flet - App URL: http://0.0.0.0:7770
+main.py:13 #INFO     [11.28.2025 09:07:16] - exams.exams_app.core - Запускаем FastApi...
+flet_static_files.py:108 #INFO     [11.28.2025 09:13:13] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpnch_eoq8
+flet_static_files.py:112 #INFO     [11.28.2025 09:13:13] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.28.2025 09:13:13] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [11.28.2025 09:13:14] - flet_web.fastapi - New FletApp: P4O3kO4M
+flet_app_manager.py:87 #INFO     [11.28.2025 09:13:15] - flet_web.fastapi - New session created (1 total): _4DSlFbBpFKSCcQuR_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:133 #INFO     [11.28.2025 09:13:15] - flet_web.fastapi - Start session: 4DSlFbBpFKSCcQuR
+main.py:51 #INFO     [11.28.2025 09:13:15] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 09:13:15] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.28.2025 09:13:16] - flet_web.fastapi - Session disconnected: _4DSlFbBpFKSCcQuR_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:58 #INFO     [11.28.2025 09:46:57] - flet_web.fastapi - New FletApp: rXYumOsk
+flet_app_manager.py:87 #INFO     [11.28.2025 09:46:58] - flet_web.fastapi - New session created (2 total): _N7ahJJTB2Ycv012A_cfe86b1c9491308afa9fe58e262966b76994f72a
+flet_app.py:133 #INFO     [11.28.2025 09:46:58] - flet_web.fastapi - Start session: N7ahJJTB2Ycv012A
+main.py:51 #INFO     [11.28.2025 09:46:58] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 09:46:58] - core - Grand Line exams started
+flet_app.py:58 #INFO     [11.28.2025 09:47:04] - flet_web.fastapi - New FletApp: E2tLFEyR
+flet_app_manager.py:87 #INFO     [11.28.2025 09:47:04] - flet_web.fastapi - New session created (3 total): _hz4dywLFf5Kanv9d_264b7533a269e99c8bffd72465907a4d2bf8e8c0
+flet_app.py:133 #INFO     [11.28.2025 09:47:04] - flet_web.fastapi - Start session: hz4dywLFf5Kanv9d
+main.py:51 #INFO     [11.28.2025 09:47:04] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 09:47:04] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.28.2025 09:47:12] - flet_web.fastapi - Session disconnected: _N7ahJJTB2Ycv012A_cfe86b1c9491308afa9fe58e262966b76994f72a
+flet_app_manager.py:102 #INFO     [11.28.2025 09:47:27] - flet_web.fastapi - Session disconnected: _hz4dywLFf5Kanv9d_264b7533a269e99c8bffd72465907a4d2bf8e8c0
+flet_app.py:58 #INFO     [11.28.2025 09:47:32] - flet_web.fastapi - New FletApp: LaXvYc9l
+flet_app_manager.py:87 #INFO     [11.28.2025 09:47:32] - flet_web.fastapi - New session created (4 total): _nO5epEICqShYQe15_c9ff8d2313c9661cd07158c30156cdf7305ea16c
+flet_app.py:133 #INFO     [11.28.2025 09:47:32] - flet_web.fastapi - Start session: nO5epEICqShYQe15
+main.py:51 #INFO     [11.28.2025 09:47:32] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 09:47:32] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.28.2025 09:47:34] - flet_web.fastapi - Session disconnected: _nO5epEICqShYQe15_c9ff8d2313c9661cd07158c30156cdf7305ea16c
+flet_app.py:58 #INFO     [11.28.2025 09:47:35] - flet_web.fastapi - New FletApp: rVYeP0Mm
+flet_app_manager.py:87 #INFO     [11.28.2025 09:47:35] - flet_web.fastapi - New session created (5 total): _FTftWwABYToyRxAz_2e5c4badea88ace31fe50057729adaa7997cf426
+flet_app.py:133 #INFO     [11.28.2025 09:47:35] - flet_web.fastapi - Start session: FTftWwABYToyRxAz
+main.py:51 #INFO     [11.28.2025 09:47:35] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 09:47:35] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.28.2025 09:47:40] - flet_web.fastapi - Session disconnected: _FTftWwABYToyRxAz_2e5c4badea88ace31fe50057729adaa7997cf426
+flet_app.py:58 #INFO     [11.28.2025 09:47:48] - flet_web.fastapi - New FletApp: wbkXcrDl
+flet_app_manager.py:87 #INFO     [11.28.2025 09:47:48] - flet_web.fastapi - New session created (6 total): _9JY5g911xycwGCWL_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:133 #INFO     [11.28.2025 09:47:48] - flet_web.fastapi - Start session: 9JY5g911xycwGCWL
+main.py:51 #INFO     [11.28.2025 09:47:48] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 09:47:48] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.28.2025 09:47:50] - flet_web.fastapi - Session disconnected: _9JY5g911xycwGCWL_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:58 #INFO     [11.28.2025 10:00:38] - flet_web.fastapi - New FletApp: rxgYxIVJ
+flet_app_manager.py:87 #INFO     [11.28.2025 10:00:38] - flet_web.fastapi - New session created (7 total): _ds8wjLCcdSBEcvoF_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:133 #INFO     [11.28.2025 10:00:38] - flet_web.fastapi - Start session: ds8wjLCcdSBEcvoF
+main.py:51 #INFO     [11.28.2025 10:00:38] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [11.28.2025 10:00:38] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [11.28.2025 10:00:51] - flet_web.fastapi - Session disconnected: _ds8wjLCcdSBEcvoF_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app_manager.py:112 #INFO     [11.28.2025 10:13:18] - flet_web.fastapi - Delete session (6 left): _4DSlFbBpFKSCcQuR_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:429 #INFO     [11.28.2025 10:13:18] - flet_web.fastapi - Disposing FletApp: P4O3kO4M
+flet_app_manager.py:112 #INFO     [11.28.2025 10:47:18] - flet_web.fastapi - Delete session (5 left): _N7ahJJTB2Ycv012A_cfe86b1c9491308afa9fe58e262966b76994f72a
+flet_app.py:429 #INFO     [11.28.2025 10:47:18] - flet_web.fastapi - Disposing FletApp: rXYumOsk
+flet_app_manager.py:112 #INFO     [11.28.2025 10:47:28] - flet_web.fastapi - Delete session (4 left): _hz4dywLFf5Kanv9d_264b7533a269e99c8bffd72465907a4d2bf8e8c0
+flet_app.py:429 #INFO     [11.28.2025 10:47:28] - flet_web.fastapi - Disposing FletApp: E2tLFEyR
+flet_app_manager.py:112 #INFO     [11.28.2025 10:47:38] - flet_web.fastapi - Delete session (3 left): _nO5epEICqShYQe15_c9ff8d2313c9661cd07158c30156cdf7305ea16c
+flet_app.py:429 #INFO     [11.28.2025 10:47:38] - flet_web.fastapi - Disposing FletApp: LaXvYc9l
+flet_app_manager.py:112 #INFO     [11.28.2025 10:47:48] - flet_web.fastapi - Delete session (2 left): _FTftWwABYToyRxAz_2e5c4badea88ace31fe50057729adaa7997cf426
+flet_app.py:429 #INFO     [11.28.2025 10:47:48] - flet_web.fastapi - Disposing FletApp: rVYeP0Mm
+flet_app_manager.py:112 #INFO     [11.28.2025 10:47:58] - flet_web.fastapi - Delete session (1 left): _9JY5g911xycwGCWL_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:429 #INFO     [11.28.2025 10:47:58] - flet_web.fastapi - Disposing FletApp: wbkXcrDl
+flet_app_manager.py:112 #INFO     [11.28.2025 11:00:59] - flet_web.fastapi - Delete session (0 left): _ds8wjLCcdSBEcvoF_15a17bc10339ed48e18f1b5fd7a00747f3e25281
+flet_app.py:429 #INFO     [11.28.2025 11:00:59] - flet_web.fastapi - Disposing FletApp: rxgYxIVJ
+flet_app.py:58 #INFO     [12.01.2025 09:45:12] - flet_web.fastapi - New FletApp: zePcAbd0
+flet_app_manager.py:87 #INFO     [12.01.2025 09:45:13] - flet_web.fastapi - New session created (1 total): _mzBfDYCoydRzowlv_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:133 #INFO     [12.01.2025 09:45:13] - flet_web.fastapi - Start session: mzBfDYCoydRzowlv
+main.py:51 #INFO     [12.01.2025 09:45:13] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.01.2025 09:45:13] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.01.2025 09:45:18] - flet_web.fastapi - Session disconnected: _mzBfDYCoydRzowlv_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app_manager.py:112 #INFO     [12.01.2025 10:45:22] - flet_web.fastapi - Delete session (0 left): _mzBfDYCoydRzowlv_1e9b7751c3ea34bc0546f95d71a430ca587e7030
+flet_app.py:429 #INFO     [12.01.2025 10:45:22] - flet_web.fastapi - Disposing FletApp: zePcAbd0
+flet_app.py:58 #INFO     [12.01.2025 18:03:13] - flet_web.fastapi - New FletApp: QropCXVn
+flet_app_manager.py:87 #INFO     [12.01.2025 18:03:14] - flet_web.fastapi - New session created (1 total): _rC2aaTWitDjmafYO_bda2548767cf4c5661ff41e73b956df3ee5c362b
+flet_app.py:133 #INFO     [12.01.2025 18:03:14] - flet_web.fastapi - Start session: rC2aaTWitDjmafYO
+main.py:51 #INFO     [12.01.2025 18:03:14] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.01.2025 18:03:14] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.01.2025 18:03:21] - flet_web.fastapi - Session disconnected: _rC2aaTWitDjmafYO_bda2548767cf4c5661ff41e73b956df3ee5c362b
+flet_app_manager.py:112 #INFO     [12.01.2025 19:03:25] - flet_web.fastapi - Delete session (0 left): _rC2aaTWitDjmafYO_bda2548767cf4c5661ff41e73b956df3ee5c362b
+flet_app.py:429 #INFO     [12.01.2025 19:03:25] - flet_web.fastapi - Disposing FletApp: QropCXVn
+main.py:13 #INFO     [12.02.2025 11:43:59] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:25:36] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:25:41] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:25:47] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:25:52] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:25:58] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:26:03] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:26:08] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:26:14] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:26:19] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.02.2025 17:26:25] - exams.exams_app.core - Запускаем FastApi...
+flet_app.py:58 #INFO     [12.02.2025 17:29:57] - flet_web.fastapi - New FletApp: fMK6RIPx
+flet_app_manager.py:87 #INFO     [12.02.2025 17:29:57] - flet_web.fastapi - New session created (1 total): _usLmMTygMgvgjZOv_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:133 #INFO     [12.02.2025 17:29:57] - flet_web.fastapi - Start session: usLmMTygMgvgjZOv
+main.py:51 #INFO     [12.02.2025 17:29:57] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.02.2025 17:29:57] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.02.2025 17:30:22] - flet_web.fastapi - Session disconnected: _usLmMTygMgvgjZOv_0e1bcb550ae0debbe6b462834e10c36e52b52423
+main.py:13 #INFO     [12.02.2025 17:35:10] - exams.exams_app.core - Запускаем FastApi...
+flet_app_manager.py:112 #INFO     [12.02.2025 18:30:22] - flet_web.fastapi - Delete session (0 left): _usLmMTygMgvgjZOv_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:429 #INFO     [12.02.2025 18:30:22] - flet_web.fastapi - Disposing FletApp: fMK6RIPx
+flet_app.py:58 #INFO     [12.05.2025 10:22:55] - flet_web.fastapi - New FletApp: w2OLuy0O
+flet_app_manager.py:87 #INFO     [12.05.2025 10:22:55] - flet_web.fastapi - New session created (1 total): _rt6O4vTbIRsy79ku_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:133 #INFO     [12.05.2025 10:22:55] - flet_web.fastapi - Start session: rt6O4vTbIRsy79ku
+main.py:51 #INFO     [12.05.2025 10:22:56] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.05.2025 10:22:56] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.05.2025 10:22:59] - flet_web.fastapi - Session disconnected: _rt6O4vTbIRsy79ku_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app_manager.py:112 #INFO     [12.05.2025 11:23:03] - flet_web.fastapi - Delete session (0 left): _rt6O4vTbIRsy79ku_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:429 #INFO     [12.05.2025 11:23:03] - flet_web.fastapi - Disposing FletApp: w2OLuy0O
+main.py:13 #INFO     [12.06.2025 08:53:59] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.06.2025 08:54:04] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.06.2025 09:58:19] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.06.2025 09:58:24] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.06.2025 09:58:29] - exams.exams_app.core - Запускаем FastApi...
+flet_app.py:58 #INFO     [12.07.2025 10:03:38] - flet_web.fastapi - New FletApp: zRfJtwMN
+flet_app_manager.py:87 #INFO     [12.07.2025 10:03:38] - flet_web.fastapi - New session created (1 total): _MTUviiIu3FMWsbZJ_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:133 #INFO     [12.07.2025 10:03:38] - flet_web.fastapi - Start session: MTUviiIu3FMWsbZJ
+main.py:51 #INFO     [12.07.2025 10:03:38] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.07.2025 10:03:38] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.07.2025 10:03:40] - flet_web.fastapi - Session disconnected: _MTUviiIu3FMWsbZJ_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:58 #INFO     [12.07.2025 10:05:28] - flet_web.fastapi - New FletApp: X5hNK4KI
+flet_app_manager.py:87 #INFO     [12.07.2025 10:05:29] - flet_web.fastapi - New session created (2 total): _eXFQZZ4ESBUuKNjd_458a2829b9c62c3237ca8f29f3f80626e92ded99
+flet_app.py:133 #INFO     [12.07.2025 10:05:29] - flet_web.fastapi - Start session: eXFQZZ4ESBUuKNjd
+main.py:51 #INFO     [12.07.2025 10:05:29] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.07.2025 10:05:29] - core - Grand Line exams started
+examarea.py:459 #INFO     [12.07.2025 10:07:48] - main - response: <Response [200]>
+flet_app_manager.py:102 #INFO     [12.07.2025 10:08:38] - flet_web.fastapi - Session disconnected: _eXFQZZ4ESBUuKNjd_458a2829b9c62c3237ca8f29f3f80626e92ded99
+flet_app_manager.py:112 #INFO     [12.07.2025 11:03:49] - flet_web.fastapi - Delete session (1 left): _MTUviiIu3FMWsbZJ_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:429 #INFO     [12.07.2025 11:03:49] - flet_web.fastapi - Disposing FletApp: zRfJtwMN
+flet_app_manager.py:112 #INFO     [12.07.2025 11:08:39] - flet_web.fastapi - Delete session (0 left): _eXFQZZ4ESBUuKNjd_458a2829b9c62c3237ca8f29f3f80626e92ded99
+flet_app.py:429 #INFO     [12.07.2025 11:08:39] - flet_web.fastapi - Disposing FletApp: X5hNK4KI
+main.py:13 #INFO     [12.07.2025 11:32:17] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.07.2025 11:32:22] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.07.2025 11:32:27] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.07.2025 11:32:32] - exams.exams_app.core - Запускаем FastApi...
+flet_app.py:58 #INFO     [12.08.2025 05:43:12] - flet_web.fastapi - New FletApp: RiueefdX
+flet_app_manager.py:87 #INFO     [12.08.2025 05:43:12] - flet_web.fastapi - New session created (1 total): _BoRmGJeUBumklSoc_60476355ae327562321119141fc75bba1de29273
+flet_app.py:133 #INFO     [12.08.2025 05:43:12] - flet_web.fastapi - Start session: BoRmGJeUBumklSoc
+main.py:51 #INFO     [12.08.2025 05:43:12] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.08.2025 05:43:12] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.08.2025 05:43:49] - flet_web.fastapi - Session disconnected: _BoRmGJeUBumklSoc_60476355ae327562321119141fc75bba1de29273
+flet_app_manager.py:112 #INFO     [12.08.2025 06:43:55] - flet_web.fastapi - Delete session (0 left): _BoRmGJeUBumklSoc_60476355ae327562321119141fc75bba1de29273
+flet_app.py:429 #INFO     [12.08.2025 06:43:55] - flet_web.fastapi - Disposing FletApp: RiueefdX
+flet_app.py:58 #INFO     [12.10.2025 14:12:49] - flet_web.fastapi - New FletApp: rbFOXkVw
+flet_app_manager.py:87 #INFO     [12.10.2025 14:12:49] - flet_web.fastapi - New session created (1 total): _1oGrIPnsd7Ln0LIX_6fcfc1817f5968bb8b7647a6f00baa13e21de389
+flet_app.py:133 #INFO     [12.10.2025 14:12:49] - flet_web.fastapi - Start session: 1oGrIPnsd7Ln0LIX
+main.py:51 #INFO     [12.10.2025 14:12:49] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.10.2025 14:12:49] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.10.2025 14:12:58] - flet_web.fastapi - Session disconnected: _1oGrIPnsd7Ln0LIX_6fcfc1817f5968bb8b7647a6f00baa13e21de389
+flet_app_manager.py:112 #INFO     [12.10.2025 15:13:04] - flet_web.fastapi - Delete session (0 left): _1oGrIPnsd7Ln0LIX_6fcfc1817f5968bb8b7647a6f00baa13e21de389
+flet_app.py:429 #INFO     [12.10.2025 15:13:04] - flet_web.fastapi - Disposing FletApp: rbFOXkVw
+flet_app.py:58 #INFO     [12.10.2025 18:49:40] - flet_web.fastapi - New FletApp: 0uiBQELx
+flet_app_manager.py:87 #INFO     [12.10.2025 18:49:41] - flet_web.fastapi - New session created (1 total): _RyFh48HMgLqVeMtX_faf4561e211d481a2b387255edf95bd6ece35869
+flet_app.py:133 #INFO     [12.10.2025 18:49:41] - flet_web.fastapi - Start session: RyFh48HMgLqVeMtX
+main.py:51 #INFO     [12.10.2025 18:49:41] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.10.2025 18:49:41] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.10.2025 18:50:23] - flet_web.fastapi - Session disconnected: _RyFh48HMgLqVeMtX_faf4561e211d481a2b387255edf95bd6ece35869
+flet_app_manager.py:112 #INFO     [12.10.2025 19:50:25] - flet_web.fastapi - Delete session (0 left): _RyFh48HMgLqVeMtX_faf4561e211d481a2b387255edf95bd6ece35869
+flet_app.py:429 #INFO     [12.10.2025 19:50:25] - flet_web.fastapi - Disposing FletApp: 0uiBQELx
+flet_app.py:58 #INFO     [12.11.2025 07:20:50] - flet_web.fastapi - New FletApp: xxrWxAk9
+flet_app_manager.py:87 #INFO     [12.11.2025 07:20:50] - flet_web.fastapi - New session created (1 total): _uAgFwlwwtwXYBj9n_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:133 #INFO     [12.11.2025 07:20:50] - flet_web.fastapi - Start session: uAgFwlwwtwXYBj9n
+main.py:51 #INFO     [12.11.2025 07:20:50] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.11.2025 07:20:50] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.11.2025 07:21:04] - flet_web.fastapi - Session disconnected: _uAgFwlwwtwXYBj9n_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app_manager.py:112 #INFO     [12.11.2025 08:21:04] - flet_web.fastapi - Delete session (0 left): _uAgFwlwwtwXYBj9n_0e1bcb550ae0debbe6b462834e10c36e52b52423
+flet_app.py:429 #INFO     [12.11.2025 08:21:04] - flet_web.fastapi - Disposing FletApp: xxrWxAk9
+flet_app.py:58 #INFO     [12.16.2025 11:41:02] - flet_web.fastapi - New FletApp: Z2GfKski
+flet_app_manager.py:87 #INFO     [12.16.2025 11:41:02] - flet_web.fastapi - New session created (1 total): _zaTKfL0OXXvwHVSn_2b96d1df521ba81f71dce0168e898b99fabdd16f
+flet_app.py:133 #INFO     [12.16.2025 11:41:02] - flet_web.fastapi - Start session: zaTKfL0OXXvwHVSn
+main.py:51 #INFO     [12.16.2025 11:41:02] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.16.2025 11:41:03] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.16.2025 11:41:05] - flet_web.fastapi - Session disconnected: _zaTKfL0OXXvwHVSn_2b96d1df521ba81f71dce0168e898b99fabdd16f
+flet_app_manager.py:112 #INFO     [12.16.2025 12:41:13] - flet_web.fastapi - Delete session (0 left): _zaTKfL0OXXvwHVSn_2b96d1df521ba81f71dce0168e898b99fabdd16f
+flet_app.py:429 #INFO     [12.16.2025 12:41:13] - flet_web.fastapi - Disposing FletApp: Z2GfKski
+flet_app.py:58 #INFO     [12.16.2025 16:22:34] - flet_web.fastapi - New FletApp: oLNKOSo6
+flet_app_manager.py:87 #INFO     [12.16.2025 16:22:34] - flet_web.fastapi - New session created (1 total): _icJsKcMNfcEtXZPT_2b96d1df521ba81f71dce0168e898b99fabdd16f
+flet_app.py:133 #INFO     [12.16.2025 16:22:34] - flet_web.fastapi - Start session: icJsKcMNfcEtXZPT
+main.py:51 #INFO     [12.16.2025 16:22:34] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.16.2025 16:22:34] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.16.2025 16:25:46] - flet_web.fastapi - Session disconnected: _icJsKcMNfcEtXZPT_2b96d1df521ba81f71dce0168e898b99fabdd16f
+flet_app_manager.py:112 #INFO     [12.16.2025 17:25:55] - flet_web.fastapi - Delete session (0 left): _icJsKcMNfcEtXZPT_2b96d1df521ba81f71dce0168e898b99fabdd16f
+flet_app.py:429 #INFO     [12.16.2025 17:25:55] - flet_web.fastapi - Disposing FletApp: oLNKOSo6
+flet_app.py:58 #INFO     [12.17.2025 09:33:16] - flet_web.fastapi - New FletApp: WaeqMTmZ
+flet_app_manager.py:87 #INFO     [12.17.2025 09:33:16] - flet_web.fastapi - New session created (1 total): _ZPGU2Z7dNzZHx2ww_35a8d52feb762cc28058a2bc7585a66ba47c1cbd
+flet_app.py:133 #INFO     [12.17.2025 09:33:16] - flet_web.fastapi - Start session: ZPGU2Z7dNzZHx2ww
+main.py:51 #INFO     [12.17.2025 09:33:16] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.17.2025 09:33:16] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.17.2025 09:33:56] - flet_web.fastapi - Session disconnected: _ZPGU2Z7dNzZHx2ww_35a8d52feb762cc28058a2bc7585a66ba47c1cbd
+flet_app_manager.py:112 #INFO     [12.17.2025 10:34:03] - flet_web.fastapi - Delete session (0 left): _ZPGU2Z7dNzZHx2ww_35a8d52feb762cc28058a2bc7585a66ba47c1cbd
+flet_app.py:429 #INFO     [12.17.2025 10:34:03] - flet_web.fastapi - Disposing FletApp: WaeqMTmZ
+flet_app.py:58 #INFO     [12.18.2025 15:18:10] - flet_web.fastapi - New FletApp: GWdhWReN
+flet_app_manager.py:87 #INFO     [12.18.2025 15:18:11] - flet_web.fastapi - New session created (1 total): _3iF1n2QixM3CQSFv_cd239a2f15ed8fd62f62632461f3f84727b3b495
+flet_app.py:133 #INFO     [12.18.2025 15:18:11] - flet_web.fastapi - Start session: 3iF1n2QixM3CQSFv
+main.py:51 #INFO     [12.18.2025 15:18:11] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.18.2025 15:18:11] - core - Grand Line exams started
+examarea.py:459 #INFO     [12.18.2025 15:19:52] - main - response: <Response [200]>
+flet_app_manager.py:102 #INFO     [12.18.2025 15:20:19] - flet_web.fastapi - Session disconnected: _3iF1n2QixM3CQSFv_cd239a2f15ed8fd62f62632461f3f84727b3b495
+flet_app_manager.py:112 #INFO     [12.18.2025 16:20:23] - flet_web.fastapi - Delete session (0 left): _3iF1n2QixM3CQSFv_cd239a2f15ed8fd62f62632461f3f84727b3b495
+flet_app.py:429 #INFO     [12.18.2025 16:20:23] - flet_web.fastapi - Disposing FletApp: GWdhWReN
+flet_app.py:58 #INFO     [12.24.2025 09:42:17] - flet_web.fastapi - New FletApp: ySkbdGwp
+flet_app_manager.py:87 #INFO     [12.24.2025 09:42:17] - flet_web.fastapi - New session created (1 total): _D3BY97Yn8fonyUL1_feda40294a569f8b0f22a5c1e52cd62aed32610d
+flet_app.py:133 #INFO     [12.24.2025 09:42:17] - flet_web.fastapi - Start session: D3BY97Yn8fonyUL1
+main.py:51 #INFO     [12.24.2025 09:42:17] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.24.2025 09:42:17] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.24.2025 09:57:36] - flet_web.fastapi - Session disconnected: _D3BY97Yn8fonyUL1_feda40294a569f8b0f22a5c1e52cd62aed32610d
+flet_app_manager.py:112 #INFO     [12.24.2025 10:57:43] - flet_web.fastapi - Delete session (0 left): _D3BY97Yn8fonyUL1_feda40294a569f8b0f22a5c1e52cd62aed32610d
+flet_app.py:429 #INFO     [12.24.2025 10:57:43] - flet_web.fastapi - Disposing FletApp: ySkbdGwp
+flet_app.py:58 #INFO     [01.11.2026 11:09:04] - flet_web.fastapi - New FletApp: XJfuOG6i
+flet_app_manager.py:87 #INFO     [01.11.2026 11:09:04] - flet_web.fastapi - New session created (1 total): _ErqFPPBDxKWorgdU_79cd8b6efc57d3792389230452df3b83c7e1ea48
+flet_app.py:133 #INFO     [01.11.2026 11:09:04] - flet_web.fastapi - Start session: ErqFPPBDxKWorgdU
+main.py:51 #INFO     [01.11.2026 11:09:04] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.11.2026 11:09:04] - core - Grand Line exams started
+examarea.py:459 #INFO     [01.11.2026 11:09:43] - main - response: <Response [200]>
+flet_app_manager.py:102 #INFO     [01.11.2026 11:09:52] - flet_web.fastapi - Session disconnected: _ErqFPPBDxKWorgdU_79cd8b6efc57d3792389230452df3b83c7e1ea48
+flet_app_manager.py:112 #INFO     [01.11.2026 12:09:56] - flet_web.fastapi - Delete session (0 left): _ErqFPPBDxKWorgdU_79cd8b6efc57d3792389230452df3b83c7e1ea48
+flet_app.py:429 #INFO     [01.11.2026 12:09:56] - flet_web.fastapi - Disposing FletApp: XJfuOG6i
+flet_app.py:58 #INFO     [01.14.2026 08:20:44] - flet_web.fastapi - New FletApp: vk5JqwpH
+flet_app_manager.py:87 #INFO     [01.14.2026 08:20:44] - flet_web.fastapi - New session created (1 total): _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:133 #INFO     [01.14.2026 08:20:44] - flet_web.fastapi - Start session: twLm51dQWgCtDfon
+main.py:51 #INFO     [01.14.2026 08:20:44] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.14.2026 08:20:44] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.14.2026 09:12:22] - flet_web.fastapi - Session disconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:58 #INFO     [01.14.2026 09:13:01] - flet_web.fastapi - New FletApp: PrDTTbsn
+flet_app.py:219 #INFO     [01.14.2026 09:13:04] - flet_web.fastapi - Existing session requested: twLm51dQWgCtDfon
+flet_app_manager.py:92 #INFO     [01.14.2026 09:13:04] - flet_web.fastapi - Session reconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:429 #INFO     [01.14.2026 09:13:04] - flet_web.fastapi - Disposing FletApp: vk5JqwpH
+flet_app_manager.py:102 #INFO     [01.14.2026 09:38:45] - flet_web.fastapi - Session disconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:58 #INFO     [01.14.2026 09:38:53] - flet_web.fastapi - New FletApp: ZxBGC0Xq
+flet_app.py:219 #INFO     [01.14.2026 09:38:53] - flet_web.fastapi - Existing session requested: twLm51dQWgCtDfon
+flet_app_manager.py:92 #INFO     [01.14.2026 09:38:53] - flet_web.fastapi - Session reconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:429 #INFO     [01.14.2026 09:38:53] - flet_web.fastapi - Disposing FletApp: PrDTTbsn
+flet_app_manager.py:102 #INFO     [01.14.2026 09:40:55] - flet_web.fastapi - Session disconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:58 #INFO     [01.14.2026 09:41:14] - flet_web.fastapi - New FletApp: h8qhmbhi
+flet_app.py:219 #INFO     [01.14.2026 09:41:16] - flet_web.fastapi - Existing session requested: twLm51dQWgCtDfon
+flet_app_manager.py:92 #INFO     [01.14.2026 09:41:16] - flet_web.fastapi - Session reconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:429 #INFO     [01.14.2026 09:41:16] - flet_web.fastapi - Disposing FletApp: ZxBGC0Xq
+flet_app_manager.py:102 #INFO     [01.14.2026 09:41:54] - flet_web.fastapi - Session disconnected: _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app_manager.py:112 #INFO     [01.14.2026 10:41:59] - flet_web.fastapi - Delete session (0 left): _twLm51dQWgCtDfon_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:429 #INFO     [01.14.2026 10:41:59] - flet_web.fastapi - Disposing FletApp: h8qhmbhi
+flet_app.py:58 #INFO     [01.23.2026 04:19:04] - flet_web.fastapi - New FletApp: HLt6SJNa
+flet_app_manager.py:87 #INFO     [01.23.2026 04:19:05] - flet_web.fastapi - New session created (1 total): _zd2ogUocMLvj6J9M_8482e941e4b655b5b901f7e7126f2baafcca676d
+flet_app.py:133 #INFO     [01.23.2026 04:19:05] - flet_web.fastapi - Start session: zd2ogUocMLvj6J9M
+main.py:51 #INFO     [01.23.2026 04:19:05] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.23.2026 04:19:05] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.23.2026 04:19:30] - flet_web.fastapi - Session disconnected: _zd2ogUocMLvj6J9M_8482e941e4b655b5b901f7e7126f2baafcca676d
+flet_app_manager.py:112 #INFO     [01.23.2026 05:19:34] - flet_web.fastapi - Delete session (0 left): _zd2ogUocMLvj6J9M_8482e941e4b655b5b901f7e7126f2baafcca676d
+flet_app.py:429 #INFO     [01.23.2026 05:19:34] - flet_web.fastapi - Disposing FletApp: HLt6SJNa
+flet_app.py:58 #INFO     [01.23.2026 07:01:24] - flet_web.fastapi - New FletApp: A0ILFDy4
+flet_app_manager.py:87 #INFO     [01.23.2026 07:01:25] - flet_web.fastapi - New session created (1 total): _p1cg1jjtXxM7Upx7_a9c7cbbfa65ebcab4173c7e4ce7eeb668367ea56
+flet_app.py:133 #INFO     [01.23.2026 07:01:25] - flet_web.fastapi - Start session: p1cg1jjtXxM7Upx7
+main.py:51 #INFO     [01.23.2026 07:01:25] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.23.2026 07:01:25] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.23.2026 07:01:27] - flet_web.fastapi - Session disconnected: _p1cg1jjtXxM7Upx7_a9c7cbbfa65ebcab4173c7e4ce7eeb668367ea56
+flet_app_manager.py:112 #INFO     [01.23.2026 08:01:34] - flet_web.fastapi - Delete session (0 left): _p1cg1jjtXxM7Upx7_a9c7cbbfa65ebcab4173c7e4ce7eeb668367ea56
+flet_app.py:429 #INFO     [01.23.2026 08:01:34] - flet_web.fastapi - Disposing FletApp: A0ILFDy4
+flet_app.py:58 #INFO     [01.24.2026 05:41:17] - flet_web.fastapi - New FletApp: 7SHnbqU1
+flet_app_manager.py:87 #INFO     [01.24.2026 05:41:17] - flet_web.fastapi - New session created (1 total): _lqvojhLonKW2yRd5_a9c7cbbfa65ebcab4173c7e4ce7eeb668367ea56
+flet_app.py:133 #INFO     [01.24.2026 05:41:17] - flet_web.fastapi - Start session: lqvojhLonKW2yRd5
+main.py:51 #INFO     [01.24.2026 05:41:17] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.24.2026 05:41:17] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.24.2026 05:41:31] - flet_web.fastapi - Session disconnected: _lqvojhLonKW2yRd5_a9c7cbbfa65ebcab4173c7e4ce7eeb668367ea56
+flet_app_manager.py:112 #INFO     [01.24.2026 06:41:38] - flet_web.fastapi - Delete session (0 left): _lqvojhLonKW2yRd5_a9c7cbbfa65ebcab4173c7e4ce7eeb668367ea56
+flet_app.py:429 #INFO     [01.24.2026 06:41:38] - flet_web.fastapi - Disposing FletApp: 7SHnbqU1
+flet_app.py:58 #INFO     [01.24.2026 10:59:57] - flet_web.fastapi - New FletApp: I91fK5b4
+flet_app_manager.py:87 #INFO     [01.24.2026 10:59:57] - flet_web.fastapi - New session created (1 total): _eUBdC8E3amFVLKJZ_6c75508117a9e1aea09d138181df19d6a81bc612
+flet_app.py:133 #INFO     [01.24.2026 10:59:57] - flet_web.fastapi - Start session: eUBdC8E3amFVLKJZ
+main.py:51 #INFO     [01.24.2026 10:59:57] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.24.2026 10:59:57] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.24.2026 10:59:58] - flet_web.fastapi - Session disconnected: _eUBdC8E3amFVLKJZ_6c75508117a9e1aea09d138181df19d6a81bc612
+flet_app_manager.py:112 #INFO     [01.24.2026 11:59:59] - flet_web.fastapi - Delete session (0 left): _eUBdC8E3amFVLKJZ_6c75508117a9e1aea09d138181df19d6a81bc612
+flet_app.py:429 #INFO     [01.24.2026 11:59:59] - flet_web.fastapi - Disposing FletApp: I91fK5b4
+flet_app.py:58 #INFO     [01.24.2026 18:39:38] - flet_web.fastapi - New FletApp: M9ktHgg5
+flet_app_manager.py:87 #INFO     [01.24.2026 18:39:38] - flet_web.fastapi - New session created (1 total): _kZXWnF9t7II8iksp_6c75508117a9e1aea09d138181df19d6a81bc612
+flet_app.py:133 #INFO     [01.24.2026 18:39:38] - flet_web.fastapi - Start session: kZXWnF9t7II8iksp
+main.py:51 #INFO     [01.24.2026 18:39:38] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.24.2026 18:39:38] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.24.2026 18:39:39] - flet_web.fastapi - Session disconnected: _kZXWnF9t7II8iksp_6c75508117a9e1aea09d138181df19d6a81bc612
+flet_app_manager.py:112 #INFO     [01.24.2026 19:39:42] - flet_web.fastapi - Delete session (0 left): _kZXWnF9t7II8iksp_6c75508117a9e1aea09d138181df19d6a81bc612
+flet_app.py:429 #INFO     [01.24.2026 19:39:42] - flet_web.fastapi - Disposing FletApp: M9ktHgg5
+flet_app.py:58 #INFO     [01.29.2026 08:17:26] - flet_web.fastapi - New FletApp: u5vm4eDI
+flet_app_manager.py:87 #INFO     [01.29.2026 08:17:26] - flet_web.fastapi - New session created (1 total): _rK800vda6zJ8MxNw_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app.py:133 #INFO     [01.29.2026 08:17:26] - flet_web.fastapi - Start session: rK800vda6zJ8MxNw
+main.py:51 #INFO     [01.29.2026 08:17:26] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.29.2026 08:17:26] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.29.2026 08:17:28] - flet_web.fastapi - Session disconnected: _rK800vda6zJ8MxNw_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app_manager.py:112 #INFO     [01.29.2026 09:17:38] - flet_web.fastapi - Delete session (0 left): _rK800vda6zJ8MxNw_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app.py:429 #INFO     [01.29.2026 09:17:38] - flet_web.fastapi - Disposing FletApp: u5vm4eDI
+flet_app.py:58 #INFO     [01.29.2026 17:13:01] - flet_web.fastapi - New FletApp: ImKEyOel
+flet_app_manager.py:87 #INFO     [01.29.2026 17:13:01] - flet_web.fastapi - New session created (1 total): _9ec9LaBOalDUoFRz_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app.py:133 #INFO     [01.29.2026 17:13:01] - flet_web.fastapi - Start session: 9ec9LaBOalDUoFRz
+main.py:51 #INFO     [01.29.2026 17:13:01] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.29.2026 17:13:01] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.29.2026 17:13:03] - flet_web.fastapi - Session disconnected: _9ec9LaBOalDUoFRz_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app_manager.py:112 #INFO     [01.29.2026 18:13:11] - flet_web.fastapi - Delete session (0 left): _9ec9LaBOalDUoFRz_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app.py:429 #INFO     [01.29.2026 18:13:11] - flet_web.fastapi - Disposing FletApp: ImKEyOel
+flet_app.py:58 #INFO     [01.30.2026 17:42:36] - flet_web.fastapi - New FletApp: LSm9sWIX
+flet_app_manager.py:87 #INFO     [01.30.2026 17:42:36] - flet_web.fastapi - New session created (1 total): _V8xQ3fUWUCHAHxmW_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app.py:133 #INFO     [01.30.2026 17:42:36] - flet_web.fastapi - Start session: V8xQ3fUWUCHAHxmW
+main.py:51 #INFO     [01.30.2026 17:42:36] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [01.30.2026 17:42:36] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [01.30.2026 17:42:39] - flet_web.fastapi - Session disconnected: _V8xQ3fUWUCHAHxmW_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app_manager.py:112 #INFO     [01.30.2026 18:42:43] - flet_web.fastapi - Delete session (0 left): _V8xQ3fUWUCHAHxmW_32a2ecec2d70afcf9e87e15025e3daa03ec8a387
+flet_app.py:429 #INFO     [01.30.2026 18:42:43] - flet_web.fastapi - Disposing FletApp: LSm9sWIX
+main.py:13 #INFO     [02.12.2026 17:23:06] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [02.12.2026 17:23:38] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [02.12.2026 17:23:39] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [02.12.2026 17:23:39] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [02.12.2026 17:23:39] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [02.12.2026 17:23:39] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [02.12.2026 17:23:39] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [02.12.2026 17:23:39] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [02.12.2026 17:24:03] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpse_ap1xt
+flet_static_files.py:112 #INFO     [02.12.2026 17:24:03] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [02.12.2026 17:24:03] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [02.12.2026 17:24:05] - flet_web.fastapi - New FletApp: FsaSHPyM
+flet_app_manager.py:87 #INFO     [02.12.2026 17:24:05] - flet_web.fastapi - New session created (1 total): _T57bs3uX7wIaWcPu_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:133 #INFO     [02.12.2026 17:24:05] - flet_web.fastapi - Start session: T57bs3uX7wIaWcPu
+main.py:51 #INFO     [02.12.2026 17:24:05] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [02.12.2026 17:24:05] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [02.12.2026 17:24:19] - flet_web.fastapi - Session disconnected: _T57bs3uX7wIaWcPu_40be32da9102a59979ab539ce29527507d218762
+flet_app_manager.py:112 #INFO     [02.12.2026 18:24:19] - flet_web.fastapi - Delete session (0 left): _T57bs3uX7wIaWcPu_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:429 #INFO     [02.12.2026 18:24:19] - flet_web.fastapi - Disposing FletApp: FsaSHPyM
+flet_app.py:58 #INFO     [02.19.2026 09:02:39] - flet_web.fastapi - New FletApp: 0bvYpBJz
+flet_app_manager.py:87 #INFO     [02.19.2026 09:02:39] - flet_web.fastapi - New session created (1 total): _Lf9KGxZV33jdbGAs_aca55f7ad248b950b6c48053931b4a241458550a
+flet_app.py:133 #INFO     [02.19.2026 09:02:39] - flet_web.fastapi - Start session: Lf9KGxZV33jdbGAs
+main.py:51 #INFO     [02.19.2026 09:02:39] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [02.19.2026 09:02:39] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [02.19.2026 09:03:32] - flet_web.fastapi - Session disconnected: _Lf9KGxZV33jdbGAs_aca55f7ad248b950b6c48053931b4a241458550a
+flet_app_manager.py:112 #INFO     [02.19.2026 10:03:32] - flet_web.fastapi - Delete session (0 left): _Lf9KGxZV33jdbGAs_aca55f7ad248b950b6c48053931b4a241458550a
+flet_app.py:429 #INFO     [02.19.2026 10:03:32] - flet_web.fastapi - Disposing FletApp: 0bvYpBJz
+flet_app.py:58 #INFO     [02.22.2026 18:59:34] - flet_web.fastapi - New FletApp: m3hQM1g7
+flet_app_manager.py:87 #INFO     [02.22.2026 18:59:36] - flet_web.fastapi - New session created (1 total): _3mcqKocmL4xTkSPz_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:133 #INFO     [02.22.2026 18:59:36] - flet_web.fastapi - Start session: 3mcqKocmL4xTkSPz
+main.py:51 #INFO     [02.22.2026 18:59:36] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [02.22.2026 18:59:36] - core - Grand Line exams started
+examarea.py:459 #INFO     [02.22.2026 19:01:18] - main - response: <Response [200]>
+main.py:51 #INFO     [02.22.2026 19:01:35] - exams.exams_app.core - Found 6 active exams
+flet_app_manager.py:102 #INFO     [02.22.2026 19:01:43] - flet_web.fastapi - Session disconnected: _3mcqKocmL4xTkSPz_40be32da9102a59979ab539ce29527507d218762
+flet_app_manager.py:112 #INFO     [02.22.2026 20:01:48] - flet_web.fastapi - Delete session (0 left): _3mcqKocmL4xTkSPz_40be32da9102a59979ab539ce29527507d218762
+flet_app.py:429 #INFO     [02.22.2026 20:01:48] - flet_web.fastapi - Disposing FletApp: m3hQM1g7
+main.py:13 #INFO     [03.01.2026 16:06:43] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [03.01.2026 16:09:12] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [03.01.2026 16:09:12] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [03.01.2026 16:09:12] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [03.01.2026 16:09:12] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [03.01.2026 16:09:12] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [03.01.2026 16:09:12] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [03.01.2026 16:09:12] - flet - App URL: http://0.0.0.0:7770
+main.py:13 #INFO     [03.01.2026 16:22:07] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [03.01.2026 16:22:12] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [03.01.2026 16:22:16] - exams.exams_app.core - Запускаем FastApi...
+flet_static_files.py:108 #INFO     [03.01.2026 16:24:49] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpu0i1sama
+flet_static_files.py:112 #INFO     [03.01.2026 16:24:49] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [03.01.2026 16:24:49] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [03.01.2026 16:24:50] - flet_web.fastapi - New FletApp: VtIvWlWF
+flet_app_manager.py:87 #INFO     [03.01.2026 16:24:50] - flet_web.fastapi - New session created (1 total): _vmWROyF95P3xSgGS_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:133 #INFO     [03.01.2026 16:24:50] - flet_web.fastapi - Start session: vmWROyF95P3xSgGS
+main.py:51 #INFO     [03.01.2026 16:24:50] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.01.2026 16:24:50] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.01.2026 16:24:55] - flet_web.fastapi - Session disconnected: _vmWROyF95P3xSgGS_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:58 #INFO     [03.01.2026 16:26:14] - flet_web.fastapi - New FletApp: C2Vv9co4
+flet_app_manager.py:87 #INFO     [03.01.2026 16:26:14] - flet_web.fastapi - New session created (2 total): _7NZENUOv88LvBdW1_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:133 #INFO     [03.01.2026 16:26:14] - flet_web.fastapi - Start session: 7NZENUOv88LvBdW1
+main.py:51 #INFO     [03.01.2026 16:26:14] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.01.2026 16:26:14] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.01.2026 16:27:04] - flet_web.fastapi - Session disconnected: _7NZENUOv88LvBdW1_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+main.py:13 #INFO     [03.01.2026 16:31:29] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [03.01.2026 16:31:34] - exams.exams_app.core - Запускаем FastApi...
+flet_app.py:58 #INFO     [03.01.2026 16:36:00] - flet_web.fastapi - New FletApp: 53F7I7OT
+flet_app_manager.py:87 #INFO     [03.01.2026 16:36:00] - flet_web.fastapi - New session created (3 total): _So0CTcR5pnZDhJHZ_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:133 #INFO     [03.01.2026 16:36:00] - flet_web.fastapi - Start session: So0CTcR5pnZDhJHZ
+main.py:51 #INFO     [03.01.2026 16:36:00] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.01.2026 16:36:00] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.01.2026 16:36:12] - flet_web.fastapi - Session disconnected: _So0CTcR5pnZDhJHZ_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:58 #INFO     [03.01.2026 16:43:52] - flet_web.fastapi - New FletApp: YqWvHchz
+flet_app_manager.py:112 #INFO     [03.01.2026 17:25:02] - flet_web.fastapi - Delete session (2 left): _vmWROyF95P3xSgGS_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:429 #INFO     [03.01.2026 17:25:02] - flet_web.fastapi - Disposing FletApp: VtIvWlWF
+flet_app_manager.py:112 #INFO     [03.01.2026 17:27:12] - flet_web.fastapi - Delete session (1 left): _7NZENUOv88LvBdW1_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:429 #INFO     [03.01.2026 17:27:12] - flet_web.fastapi - Disposing FletApp: C2Vv9co4
+flet_app_manager.py:112 #INFO     [03.01.2026 17:36:13] - flet_web.fastapi - Delete session (0 left): _So0CTcR5pnZDhJHZ_a4d1a0de299d5f029c6e1c8466a6bd498da702f5
+flet_app.py:429 #INFO     [03.01.2026 17:36:13] - flet_web.fastapi - Disposing FletApp: 53F7I7OT
+flet_app.py:58 #INFO     [03.05.2026 06:47:43] - flet_web.fastapi - New FletApp: Y2PcFhMA
+flet_app_manager.py:87 #INFO     [03.05.2026 06:47:43] - flet_web.fastapi - New session created (1 total): _hcA9UT8OhLQlyFaA_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app.py:133 #INFO     [03.05.2026 06:47:43] - flet_web.fastapi - Start session: hcA9UT8OhLQlyFaA
+main.py:51 #INFO     [03.05.2026 06:47:43] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.05.2026 06:47:43] - core - Grand Line exams started
+flet_app.py:58 #INFO     [03.05.2026 06:47:43] - flet_web.fastapi - New FletApp: EVZNGNwE
+flet_app_manager.py:87 #INFO     [03.05.2026 06:47:44] - flet_web.fastapi - New session created (2 total): _UJplNspmD1r4KhwY_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app.py:133 #INFO     [03.05.2026 06:47:44] - flet_web.fastapi - Start session: UJplNspmD1r4KhwY
+main.py:51 #INFO     [03.05.2026 06:47:44] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.05.2026 06:47:44] - core - Grand Line exams started
+flet_app.py:58 #INFO     [03.05.2026 06:48:07] - flet_web.fastapi - New FletApp: HOxa5V16
+flet_app_manager.py:87 #INFO     [03.05.2026 06:48:07] - flet_web.fastapi - New session created (3 total): _Wovwh2iZQ6KasgNs_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app.py:133 #INFO     [03.05.2026 06:48:07] - flet_web.fastapi - Start session: Wovwh2iZQ6KasgNs
+main.py:51 #INFO     [03.05.2026 06:48:07] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.05.2026 06:48:07] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.05.2026 06:48:14] - flet_web.fastapi - Session disconnected: _Wovwh2iZQ6KasgNs_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app_manager.py:102 #INFO     [03.05.2026 06:48:14] - flet_web.fastapi - Session disconnected: _UJplNspmD1r4KhwY_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app_manager.py:102 #INFO     [03.05.2026 06:48:14] - flet_web.fastapi - Session disconnected: _hcA9UT8OhLQlyFaA_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app_manager.py:112 #INFO     [03.05.2026 07:48:20] - flet_web.fastapi - Delete session (2 left): _hcA9UT8OhLQlyFaA_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app.py:429 #INFO     [03.05.2026 07:48:20] - flet_web.fastapi - Disposing FletApp: Y2PcFhMA
+flet_app_manager.py:112 #INFO     [03.05.2026 07:48:20] - flet_web.fastapi - Delete session (1 left): _UJplNspmD1r4KhwY_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app.py:429 #INFO     [03.05.2026 07:48:20] - flet_web.fastapi - Disposing FletApp: EVZNGNwE
+flet_app_manager.py:112 #INFO     [03.05.2026 07:48:20] - flet_web.fastapi - Delete session (0 left): _Wovwh2iZQ6KasgNs_92987274cb2785a1ebe89f6ae4f62b68052226cc
+flet_app.py:429 #INFO     [03.05.2026 07:48:20] - flet_web.fastapi - Disposing FletApp: HOxa5V16
+flet_app.py:58 #INFO     [03.13.2026 18:44:12] - flet_web.fastapi - New FletApp: fLguyZCB
+flet_app_manager.py:87 #INFO     [03.13.2026 18:44:12] - flet_web.fastapi - New session created (1 total): _nr1HrZFDn3luXnfR_f0028cde5a939eed897d196ae0fdf3b1d26ba543
+flet_app.py:133 #INFO     [03.13.2026 18:44:12] - flet_web.fastapi - Start session: nr1HrZFDn3luXnfR
+main.py:51 #INFO     [03.13.2026 18:44:12] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.13.2026 18:44:12] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.13.2026 18:44:16] - flet_web.fastapi - Session disconnected: _nr1HrZFDn3luXnfR_f0028cde5a939eed897d196ae0fdf3b1d26ba543
+flet_app_manager.py:112 #INFO     [03.13.2026 19:44:17] - flet_web.fastapi - Delete session (0 left): _nr1HrZFDn3luXnfR_f0028cde5a939eed897d196ae0fdf3b1d26ba543
+flet_app.py:429 #INFO     [03.13.2026 19:44:17] - flet_web.fastapi - Disposing FletApp: fLguyZCB
+flet_app.py:58 #INFO     [03.14.2026 10:28:04] - flet_web.fastapi - New FletApp: cJDKA8u4
+flet_app_manager.py:87 #INFO     [03.14.2026 10:28:04] - flet_web.fastapi - New session created (1 total): _XZPGvjROGynAWXCE_be6b027c1bf854464376345f946fb45670709876
+flet_app.py:133 #INFO     [03.14.2026 10:28:04] - flet_web.fastapi - Start session: XZPGvjROGynAWXCE
+main.py:51 #INFO     [03.14.2026 10:28:04] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.14.2026 10:28:04] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.14.2026 10:28:16] - flet_web.fastapi - Session disconnected: _XZPGvjROGynAWXCE_be6b027c1bf854464376345f946fb45670709876
+flet_app_manager.py:112 #INFO     [03.14.2026 11:28:22] - flet_web.fastapi - Delete session (0 left): _XZPGvjROGynAWXCE_be6b027c1bf854464376345f946fb45670709876
+flet_app.py:429 #INFO     [03.14.2026 11:28:22] - flet_web.fastapi - Disposing FletApp: cJDKA8u4
+flet_app.py:58 #INFO     [03.22.2026 03:28:00] - flet_web.fastapi - New FletApp: aD4T3ET5
+flet_app_manager.py:87 #INFO     [03.22.2026 03:28:01] - flet_web.fastapi - New session created (1 total): _HK094ScsXOV0P419_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:133 #INFO     [03.22.2026 03:28:01] - flet_web.fastapi - Start session: HK094ScsXOV0P419
+main.py:51 #INFO     [03.22.2026 03:28:01] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.22.2026 03:28:01] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [03.22.2026 04:02:53] - flet_web.fastapi - Session disconnected: _HK094ScsXOV0P419_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 04:03:07] - flet_web.fastapi - New FletApp: 8EXD4xfO
+flet_app_manager.py:87 #INFO     [03.22.2026 04:03:08] - flet_web.fastapi - New session created (2 total): _mVGbIulz9PbrhUaz_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:133 #INFO     [03.22.2026 04:03:08] - flet_web.fastapi - Start session: mVGbIulz9PbrhUaz
+main.py:51 #INFO     [03.22.2026 04:03:08] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.22.2026 04:03:08] - core - Grand Line exams started
+examarea.py:459 #INFO     [03.22.2026 04:18:23] - main - response: <Response [200]>
+main.py:51 #INFO     [03.22.2026 04:19:23] - exams.exams_app.core - Found 6 active exams
+examarea.py:459 #INFO     [03.22.2026 04:22:23] - main - response: <Response [200]>
+flet_app_manager.py:102 #INFO     [03.22.2026 04:24:27] - flet_web.fastapi - Session disconnected: _mVGbIulz9PbrhUaz_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app_manager.py:112 #INFO     [03.22.2026 05:02:59] - flet_web.fastapi - Delete session (1 left): _HK094ScsXOV0P419_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 05:02:59] - flet_web.fastapi - Disposing FletApp: aD4T3ET5
+flet_app_manager.py:112 #INFO     [03.22.2026 05:24:29] - flet_web.fastapi - Delete session (0 left): _mVGbIulz9PbrhUaz_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 05:24:29] - flet_web.fastapi - Disposing FletApp: 8EXD4xfO
+flet_app.py:58 #INFO     [03.22.2026 17:50:28] - flet_web.fastapi - New FletApp: atici6zC
+flet_app_manager.py:87 #INFO     [03.22.2026 17:50:28] - flet_web.fastapi - New session created (1 total): _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:133 #INFO     [03.22.2026 17:50:28] - flet_web.fastapi - Start session: J5waqEUURUubQ1wW
+main.py:51 #INFO     [03.22.2026 17:50:28] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [03.22.2026 17:50:28] - core - Grand Line exams started
+flet_app.py:58 #INFO     [03.22.2026 17:51:40] - flet_web.fastapi - New FletApp: dJHsR9G4
+flet_app.py:219 #INFO     [03.22.2026 17:51:40] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 17:51:40] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 17:51:40] - flet_web.fastapi - Disposing FletApp: atici6zC
+flet_app_manager.py:102 #INFO     [03.22.2026 17:54:28] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:01:08] - flet_web.fastapi - New FletApp: XOdjVlqe
+flet_app.py:219 #INFO     [03.22.2026 18:01:08] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:01:09] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:01:09] - flet_web.fastapi - Disposing FletApp: dJHsR9G4
+flet_app_manager.py:102 #INFO     [03.22.2026 18:01:55] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:02:27] - flet_web.fastapi - New FletApp: TReZNP7G
+flet_app.py:219 #INFO     [03.22.2026 18:02:27] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:02:27] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:02:27] - flet_web.fastapi - Disposing FletApp: XOdjVlqe
+flet_app_manager.py:102 #INFO     [03.22.2026 18:02:40] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:03:11] - flet_web.fastapi - New FletApp: rh1yrZug
+flet_app.py:219 #INFO     [03.22.2026 18:03:11] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:03:11] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:03:11] - flet_web.fastapi - Disposing FletApp: TReZNP7G
+flet_app_manager.py:102 #INFO     [03.22.2026 18:03:44] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:05:50] - flet_web.fastapi - New FletApp: hkuPLank
+flet_app.py:219 #INFO     [03.22.2026 18:05:50] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:05:50] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:05:50] - flet_web.fastapi - Disposing FletApp: rh1yrZug
+flet_app_manager.py:102 #INFO     [03.22.2026 18:06:06] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:06:13] - flet_web.fastapi - New FletApp: QV2SntRy
+flet_app.py:219 #INFO     [03.22.2026 18:06:13] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:06:13] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:06:13] - flet_web.fastapi - Disposing FletApp: hkuPLank
+flet_app_manager.py:102 #INFO     [03.22.2026 18:07:08] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:09:06] - flet_web.fastapi - New FletApp: pt4toxkk
+flet_app.py:219 #INFO     [03.22.2026 18:09:06] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:09:06] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:09:06] - flet_web.fastapi - Disposing FletApp: QV2SntRy
+flet_app_manager.py:102 #INFO     [03.22.2026 18:09:24] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:10:44] - flet_web.fastapi - New FletApp: XuBxTJyy
+flet_app.py:219 #INFO     [03.22.2026 18:10:44] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:10:44] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:10:44] - flet_web.fastapi - Disposing FletApp: pt4toxkk
+flet_app_manager.py:102 #INFO     [03.22.2026 18:11:02] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:11:37] - flet_web.fastapi - New FletApp: LcrGJe0d
+flet_app.py:219 #INFO     [03.22.2026 18:11:37] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:11:37] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:11:37] - flet_web.fastapi - Disposing FletApp: XuBxTJyy
+flet_app_manager.py:102 #INFO     [03.22.2026 18:11:54] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:14:11] - flet_web.fastapi - New FletApp: fOFEJQuP
+flet_app.py:219 #INFO     [03.22.2026 18:14:11] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:14:11] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:14:11] - flet_web.fastapi - Disposing FletApp: LcrGJe0d
+flet_app_manager.py:102 #INFO     [03.22.2026 18:14:24] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:15:31] - flet_web.fastapi - New FletApp: tugkDSaW
+flet_app.py:219 #INFO     [03.22.2026 18:15:31] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:15:31] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:15:31] - flet_web.fastapi - Disposing FletApp: fOFEJQuP
+flet_app_manager.py:102 #INFO     [03.22.2026 18:17:48] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:17:59] - flet_web.fastapi - New FletApp: meYMR8zU
+flet_app.py:219 #INFO     [03.22.2026 18:17:59] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:17:59] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:17:59] - flet_web.fastapi - Disposing FletApp: tugkDSaW
+flet_app_manager.py:102 #INFO     [03.22.2026 18:20:02] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:20:09] - flet_web.fastapi - New FletApp: 8RVBpZfv
+flet_app.py:219 #INFO     [03.22.2026 18:20:09] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:20:09] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:20:09] - flet_web.fastapi - Disposing FletApp: meYMR8zU
+flet_app_manager.py:102 #INFO     [03.22.2026 18:22:48] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:22:50] - flet_web.fastapi - New FletApp: YYSmUIvP
+flet_app.py:219 #INFO     [03.22.2026 18:22:51] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:22:51] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:22:51] - flet_web.fastapi - Disposing FletApp: 8RVBpZfv
+flet_app_manager.py:102 #INFO     [03.22.2026 18:24:32] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:24:40] - flet_web.fastapi - New FletApp: WV9lPEfC
+flet_app.py:219 #INFO     [03.22.2026 18:24:40] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:24:40] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:24:40] - flet_web.fastapi - Disposing FletApp: YYSmUIvP
+flet_app_manager.py:102 #INFO     [03.22.2026 18:25:09] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:25:19] - flet_web.fastapi - New FletApp: 8TqOiObD
+flet_app.py:219 #INFO     [03.22.2026 18:25:20] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:25:20] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:25:20] - flet_web.fastapi - Disposing FletApp: WV9lPEfC
+examarea.py:459 #INFO     [03.22.2026 18:26:22] - main - response: <Response [200]>
+main.py:51 #INFO     [03.22.2026 18:26:38] - exams.exams_app.core - Found 6 active exams
+flet_app_manager.py:102 #INFO     [03.22.2026 18:27:04] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 18:27:06] - flet_web.fastapi - New FletApp: YJ439vcW
+flet_app.py:219 #INFO     [03.22.2026 18:27:06] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 18:27:06] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 18:27:06] - flet_web.fastapi - Disposing FletApp: 8TqOiObD
+examarea.py:459 #INFO     [03.22.2026 18:28:25] - main - response: <Response [200]>
+flet_app_manager.py:102 #INFO     [03.22.2026 18:30:23] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:58 #INFO     [03.22.2026 19:14:03] - flet_web.fastapi - New FletApp: vw6M2lgz
+flet_app.py:219 #INFO     [03.22.2026 19:14:04] - flet_web.fastapi - Existing session requested: J5waqEUURUubQ1wW
+flet_app_manager.py:92 #INFO     [03.22.2026 19:14:04] - flet_web.fastapi - Session reconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 19:14:04] - flet_web.fastapi - Disposing FletApp: YJ439vcW
+flet_app_manager.py:102 #INFO     [03.22.2026 19:14:13] - flet_web.fastapi - Session disconnected: _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app_manager.py:112 #INFO     [03.22.2026 20:14:14] - flet_web.fastapi - Delete session (0 left): _J5waqEUURUubQ1wW_8f946e2dae6db9cdc0a6b824ac5c27ae8b8103ea
+flet_app.py:429 #INFO     [03.22.2026 20:14:14] - flet_web.fastapi - Disposing FletApp: vw6M2lgz
+main.py:13 #INFO     [04.21.2026 14:50:59] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [04.21.2026 14:53:32] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [04.21.2026 14:53:32] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [04.21.2026 14:53:32] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [04.21.2026 14:53:32] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [04.21.2026 14:53:32] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [04.21.2026 14:53:32] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [04.21.2026 14:53:32] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [04.21.2026 14:55:13] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmp44bxp8w2
+flet_static_files.py:112 #INFO     [04.21.2026 14:55:13] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [04.21.2026 14:55:13] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [04.21.2026 14:55:14] - flet_web.fastapi - New FletApp: kmzIJRcA
+flet_app_manager.py:87 #INFO     [04.21.2026 14:55:15] - flet_web.fastapi - New session created (1 total): _BGxhP0bkEucxHMNi_979cc9f52f12569ac082b37ee5b1aad051272238
+flet_app.py:133 #INFO     [04.21.2026 14:55:15] - flet_web.fastapi - Start session: BGxhP0bkEucxHMNi
+main.py:51 #INFO     [04.21.2026 14:55:15] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [04.21.2026 14:55:15] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [04.21.2026 14:55:26] - flet_web.fastapi - Session disconnected: _BGxhP0bkEucxHMNi_979cc9f52f12569ac082b37ee5b1aad051272238
+flet_app_manager.py:112 #INFO     [04.21.2026 15:55:32] - flet_web.fastapi - Delete session (0 left): _BGxhP0bkEucxHMNi_979cc9f52f12569ac082b37ee5b1aad051272238
+flet_app.py:429 #INFO     [04.21.2026 15:55:32] - flet_web.fastapi - Disposing FletApp: kmzIJRcA
+flet_app.py:58 #INFO     [05.06.2026 14:49:20] - flet_web.fastapi - New FletApp: R9ueRtWn
+flet_app_manager.py:87 #INFO     [05.06.2026 14:49:20] - flet_web.fastapi - New session created (1 total): _n96MqgnQP3A1eqqk_32764c85d899e6a37ab420b960166c457b5253ea
+flet_app.py:133 #INFO     [05.06.2026 14:49:20] - flet_web.fastapi - Start session: n96MqgnQP3A1eqqk
+main.py:51 #INFO     [05.06.2026 14:49:20] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [05.06.2026 14:49:20] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [05.06.2026 14:49:24] - flet_web.fastapi - Session disconnected: _n96MqgnQP3A1eqqk_32764c85d899e6a37ab420b960166c457b5253ea
+flet_app_manager.py:112 #INFO     [05.06.2026 15:49:28] - flet_web.fastapi - Delete session (0 left): _n96MqgnQP3A1eqqk_32764c85d899e6a37ab420b960166c457b5253ea
+flet_app.py:429 #INFO     [05.06.2026 15:49:28] - flet_web.fastapi - Disposing FletApp: R9ueRtWn
+flet_app.py:58 #INFO     [05.10.2026 08:17:24] - flet_web.fastapi - New FletApp: MrxWBULr
+flet_app_manager.py:87 #INFO     [05.10.2026 08:17:24] - flet_web.fastapi - New session created (1 total): _cyGbP9Ax9UFH8PlY_1d353d054482757960abd5e99bf0979d783b95b6
+flet_app.py:133 #INFO     [05.10.2026 08:17:24] - flet_web.fastapi - Start session: cyGbP9Ax9UFH8PlY
+main.py:51 #INFO     [05.10.2026 08:17:24] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [05.10.2026 08:17:24] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [05.10.2026 08:20:49] - flet_web.fastapi - Session disconnected: _cyGbP9Ax9UFH8PlY_1d353d054482757960abd5e99bf0979d783b95b6
+flet_app_manager.py:112 #INFO     [05.10.2026 09:20:54] - flet_web.fastapi - Delete session (0 left): _cyGbP9Ax9UFH8PlY_1d353d054482757960abd5e99bf0979d783b95b6
+flet_app.py:429 #INFO     [05.10.2026 09:20:54] - flet_web.fastapi - Disposing FletApp: MrxWBULr
+flet_app.py:58 #INFO     [05.30.2026 13:17:41] - flet_web.fastapi - New FletApp: VXITYSBe
+flet_app_manager.py:87 #INFO     [05.30.2026 13:17:42] - flet_web.fastapi - New session created (1 total): _ZGkod8V2wmc1tXgb_850230bb09395a936d77dcf72c19d11f900064a0
+flet_app.py:133 #INFO     [05.30.2026 13:17:42] - flet_web.fastapi - Start session: ZGkod8V2wmc1tXgb
+main.py:51 #INFO     [05.30.2026 13:17:42] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [05.30.2026 13:17:42] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [05.30.2026 13:17:58] - flet_web.fastapi - Session disconnected: _ZGkod8V2wmc1tXgb_850230bb09395a936d77dcf72c19d11f900064a0
+flet_app_manager.py:112 #INFO     [05.30.2026 14:17:58] - flet_web.fastapi - Delete session (0 left): _ZGkod8V2wmc1tXgb_850230bb09395a936d77dcf72c19d11f900064a0
+flet_app.py:429 #INFO     [05.30.2026 14:17:58] - flet_web.fastapi - Disposing FletApp: VXITYSBe
+flet_app.py:58 #INFO     [06.06.2026 04:36:20] - flet_web.fastapi - New FletApp: eBtEPbeX
+flet_app_manager.py:87 #INFO     [06.06.2026 04:36:20] - flet_web.fastapi - New session created (1 total): _7j0n3fWltPa1xzn4_a310c872f88e6ed64c0416b5b249d14b804f8d83
+flet_app.py:133 #INFO     [06.06.2026 04:36:20] - flet_web.fastapi - Start session: 7j0n3fWltPa1xzn4
+main.py:51 #INFO     [06.06.2026 04:36:20] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [06.06.2026 04:36:20] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [06.06.2026 04:36:21] - flet_web.fastapi - Session disconnected: _7j0n3fWltPa1xzn4_a310c872f88e6ed64c0416b5b249d14b804f8d83
+flet_app_manager.py:112 #INFO     [06.06.2026 05:36:24] - flet_web.fastapi - Delete session (0 left): _7j0n3fWltPa1xzn4_a310c872f88e6ed64c0416b5b249d14b804f8d83
+flet_app.py:429 #INFO     [06.06.2026 05:36:24] - flet_web.fastapi - Disposing FletApp: eBtEPbeX
+flet_app.py:58 #INFO     [07.05.2026 04:33:49] - flet_web.fastapi - New FletApp: YO8B42lT
+flet_app_manager.py:87 #INFO     [07.05.2026 04:33:49] - flet_web.fastapi - New session created (1 total): _to8UC1Z9k6ia5rOg_5c6dd919e370069ab3ba04b1f31b43151199a055
+flet_app.py:133 #INFO     [07.05.2026 04:33:49] - flet_web.fastapi - Start session: to8UC1Z9k6ia5rOg
+main.py:51 #INFO     [07.05.2026 04:33:49] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [07.05.2026 04:33:50] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [07.05.2026 04:33:51] - flet_web.fastapi - Session disconnected: _to8UC1Z9k6ia5rOg_5c6dd919e370069ab3ba04b1f31b43151199a055
+flet_app_manager.py:112 #INFO     [07.05.2026 05:33:59] - flet_web.fastapi - Delete session (0 left): _to8UC1Z9k6ia5rOg_5c6dd919e370069ab3ba04b1f31b43151199a055
+flet_app.py:429 #INFO     [07.05.2026 05:33:59] - flet_web.fastapi - Disposing FletApp: YO8B42lT
+flet_app.py:58 #INFO     [07.14.2026 08:35:53] - flet_web.fastapi - New FletApp: SDmlOt4p
+flet_app_manager.py:87 #INFO     [07.14.2026 08:35:54] - flet_web.fastapi - New session created (1 total): _UYRiHzB6DxF7uev5_96ceb4ffa4dfdb1df7b7c2dd4cefb51d10247b13
+flet_app.py:133 #INFO     [07.14.2026 08:35:54] - flet_web.fastapi - Start session: UYRiHzB6DxF7uev5
+main.py:51 #INFO     [07.14.2026 08:35:54] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [07.14.2026 08:35:54] - core - Grand Line exams started
+examarea.py:459 #INFO     [07.14.2026 08:44:50] - main - response: <Response [200]>
+flet_app_manager.py:102 #INFO     [07.14.2026 08:45:26] - flet_web.fastapi - Session disconnected: _UYRiHzB6DxF7uev5_96ceb4ffa4dfdb1df7b7c2dd4cefb51d10247b13
+flet_app_manager.py:112 #INFO     [07.14.2026 09:45:30] - flet_web.fastapi - Delete session (0 left): _UYRiHzB6DxF7uev5_96ceb4ffa4dfdb1df7b7c2dd4cefb51d10247b13
+flet_app.py:429 #INFO     [07.14.2026 09:45:30] - flet_web.fastapi - Disposing FletApp: SDmlOt4p
+flet_app.py:58 #INFO     [09.26.2026 05:38:34] - flet_web.fastapi - New FletApp: K4NdaB3a
+flet_app_manager.py:87 #INFO     [09.26.2026 05:38:35] - flet_web.fastapi - New session created (1 total): _LYmfmjEEOkAXWiuP_1740845de049141fac1ff6c0f57451a8ac0fa9a5
+flet_app.py:133 #INFO     [09.26.2026 05:38:35] - flet_web.fastapi - Start session: LYmfmjEEOkAXWiuP
+main.py:51 #INFO     [09.26.2026 05:38:35] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [09.26.2026 05:38:35] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [09.26.2026 05:38:51] - flet_web.fastapi - Session disconnected: _LYmfmjEEOkAXWiuP_1740845de049141fac1ff6c0f57451a8ac0fa9a5
+flet_app_manager.py:112 #INFO     [09.26.2026 06:39:01] - flet_web.fastapi - Delete session (0 left): _LYmfmjEEOkAXWiuP_1740845de049141fac1ff6c0f57451a8ac0fa9a5
+flet_app.py:429 #INFO     [09.26.2026 06:39:01] - flet_web.fastapi - Disposing FletApp: K4NdaB3a
+flet_app.py:58 #INFO     [10.02.2026 17:21:32] - flet_web.fastapi - New FletApp: sO5FlzUe
+flet_app_manager.py:87 #INFO     [10.02.2026 17:21:32] - flet_web.fastapi - New session created (1 total): _2zQhjR3AppeS3P2P_e96fb38795b0e55c2eee27345d6d7a7a4953b820
+flet_app.py:133 #INFO     [10.02.2026 17:21:32] - flet_web.fastapi - Start session: 2zQhjR3AppeS3P2P
+main.py:51 #INFO     [10.02.2026 17:21:32] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [10.02.2026 17:21:32] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [10.02.2026 17:31:10] - flet_web.fastapi - Session disconnected: _2zQhjR3AppeS3P2P_e96fb38795b0e55c2eee27345d6d7a7a4953b820
+flet_app_manager.py:112 #INFO     [10.02.2026 18:31:18] - flet_web.fastapi - Delete session (0 left): _2zQhjR3AppeS3P2P_e96fb38795b0e55c2eee27345d6d7a7a4953b820
+flet_app.py:429 #INFO     [10.02.2026 18:31:18] - flet_web.fastapi - Disposing FletApp: sO5FlzUe
+flet_app.py:58 #INFO     [10.12.2026 05:35:38] - flet_web.fastapi - New FletApp: 9wDIq5nA
+app.py:371 #INFO     [12.08.2026 12:41:37] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [12.08.2026 12:41:37] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [12.08.2026 12:41:37] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [12.08.2026 12:41:37] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [12.08.2026 12:41:37] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [12.08.2026 12:41:37] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [12.08.2026 12:41:37] - flet - App URL: http://0.0.0.0:7770
+flet_app_manager.py:73 #INFO     [12.08.2026 12:41:37] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:73 #INFO     [12.08.2026 13:12:31] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:163 #INFO     [12.08.2026 13:12:31] - flet_web.fastapi - Deleting temp dir: /tmp/tmp44bxp8w2
+app.py:171 #INFO     [12.08.2026 13:12:31] - flet - Flet app has started...
+serve_fastapi_web_app.py:20 #INFO     [12.08.2026 13:12:31] - flet_web.fastapi - Closing Flet web server...
+main.py:13 #INFO     [12.08.2026 14:06:55] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.08.2026 14:09:13] - exams.exams_app.core - Запускаем FastApi...
+main.py:13 #INFO     [12.08.2026 14:11:48] - exams.exams_app.core - Запускаем FastApi...
+app.py:371 #INFO     [12.08.2026 14:13:04] - flet - Assets path configured: /home/deviking/apps/zavod/exams/exams_app/assets
+app.py:292 #INFO     [12.08.2026 14:13:04] - flet - Starting Flet web server on port 7770...
+flet_static_files.py:73 #INFO     [12.08.2026 14:13:04] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [12.08.2026 14:13:04] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [12.08.2026 14:13:04] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [12.08.2026 14:13:04] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [12.08.2026 14:13:04] - flet - App URL: http://0.0.0.0:7770
+flet_static_files.py:108 #INFO     [12.08.2026 14:13:28] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmpc_zv7j_z
+flet_static_files.py:112 #INFO     [12.08.2026 14:13:28] - flet_web.fastapi - Web root: /home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [12.08.2026 14:13:28] - flet_web.fastapi - Assets dir: /home/deviking/apps/zavod/exams/exams_app/assets
+flet_app.py:58 #INFO     [12.08.2026 14:13:31] - flet_web.fastapi - New FletApp: kVYzFwg2
+flet_app_manager.py:87 #INFO     [12.08.2026 14:13:31] - flet_web.fastapi - New session created (1 total): _Kz3riQRlh64EZkPW_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:133 #INFO     [12.08.2026 14:13:31] - flet_web.fastapi - Start session: Kz3riQRlh64EZkPW
+main.py:51 #INFO     [12.08.2026 14:13:31] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.08.2026 14:13:31] - core - Grand Line exams started
+examarea.py:459 #INFO     [12.08.2026 14:14:25] - main - response: <Response [200]>
+main.py:51 #INFO     [12.08.2026 14:14:33] - exams.exams_app.core - Found 6 active exams
+flet_app_manager.py:102 #INFO     [12.08.2026 14:14:37] - flet_web.fastapi - Session disconnected: _Kz3riQRlh64EZkPW_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:58 #INFO     [12.08.2026 14:47:13] - flet_web.fastapi - New FletApp: QFRnEHPM
+flet_app_manager.py:87 #INFO     [12.08.2026 14:47:13] - flet_web.fastapi - New session created (2 total): _gMV3r3uc2OBCuZrq_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:133 #INFO     [12.08.2026 14:47:13] - flet_web.fastapi - Start session: gMV3r3uc2OBCuZrq
+main.py:51 #INFO     [12.08.2026 14:47:13] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.08.2026 14:47:13] - core - Grand Line exams started
+flet_app_manager.py:102 #INFO     [12.08.2026 14:47:16] - flet_web.fastapi - Session disconnected: _gMV3r3uc2OBCuZrq_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app_manager.py:112 #INFO     [12.08.2026 15:14:45] - flet_web.fastapi - Delete session (1 left): _Kz3riQRlh64EZkPW_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:429 #INFO     [12.08.2026 15:14:45] - flet_web.fastapi - Disposing FletApp: kVYzFwg2
+flet_app_manager.py:112 #INFO     [12.08.2026 15:47:25] - flet_web.fastapi - Delete session (0 left): _gMV3r3uc2OBCuZrq_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:429 #INFO     [12.08.2026 15:47:25] - flet_web.fastapi - Disposing FletApp: QFRnEHPM
+flet_app.py:58 #INFO     [12.08.2026 16:23:40] - flet_web.fastapi - New FletApp: xuF5Aqdv
+flet_app_manager.py:87 #INFO     [12.08.2026 16:23:40] - flet_web.fastapi - New session created (1 total): _pgmczmTsZCfTnjJG_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:133 #INFO     [12.08.2026 16:23:40] - flet_web.fastapi - Start session: pgmczmTsZCfTnjJG
+main.py:51 #INFO     [12.08.2026 16:23:40] - exams.exams_app.core - Found 6 active exams
+app.py:13 #INFO     [12.08.2026 16:23:40] - core - Grand Line exams started
+examarea.py:459 #INFO     [12.08.2026 16:25:33] - main - response: <Response [200]>
+main.py:51 #INFO     [12.08.2026 16:26:00] - exams.exams_app.core - Found 6 active exams
+flet_app_manager.py:102 #INFO     [12.08.2026 16:26:06] - flet_web.fastapi - Session disconnected: _pgmczmTsZCfTnjJG_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app_manager.py:112 #INFO     [12.08.2026 17:26:15] - flet_web.fastapi - Delete session (0 left): _pgmczmTsZCfTnjJG_37b60bc8e7b2a0878607e49dddd318358af1f75d
+flet_app.py:429 #INFO     [12.08.2026 17:26:15] - flet_web.fastapi - Disposing FletApp: xuF5Aqdv

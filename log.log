@@ -1,0 +1,31 @@
+2025-11-12 17:59:28,971 - ERROR - log - log.py - Internal Server Error: /admin/exams/exam/
+Traceback (most recent call last):
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/django/urls/base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+KeyError: 'users'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/debug_toolbar/middleware.py", line 145, in __call__
+    return self._postprocess(request, response, toolbar)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/debug_toolbar/middleware.py", line 182, in _postprocess
+    panel.generate_stats(request, response)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/debug_toolbar/panels/settings.py", line 29, in generate_stats
+    "settings": {
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/debug_toolbar/panels/settings.py", line 30, in <dictcomp>
+    key: force_str(value)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/debug_toolbar/sanitize.py", line 10, in force_str
+    return force_string(s, *args, **kwargs)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/django/utils/encoding.py", line 69, in force_str
+    s = str(s)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/django/utils/functional.py", line 119, in __str__
+    return str(self.__cast())
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/django/utils/functional.py", line 110, in __cast
+    return func(*self._args, **self._kw)
+  File "/home/deviking/apps/zavod/.venv/lib/python3.10/site-packages/django/urls/base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'users' is not a registered namespace
+2025-11-12 18:29:26,746 - WARNING - log - log.py - Not Found: /favicon.ico

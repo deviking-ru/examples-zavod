@@ -1,0 +1,11 @@
+nicegui
+requests
+numpy
+pyzbar
+python-barcode
+Pillow
+fastapi
+python-multipart
+uvicorn
+pandas
+openpyxl

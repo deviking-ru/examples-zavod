@@ -1,0 +1,1236 @@
+app.py:371 #INFO     [09.27.2025 20:32:40] - flet - Assets path configured: /home/deviking/develop/zavod/kulman/assets
+app.py:292 #INFO     [09.27.2025 20:32:40] - flet - Starting Flet web server on port 8550...
+flet_static_files.py:73 #INFO     [09.27.2025 20:32:40] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [09.27.2025 20:32:40] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [09.27.2025 20:32:40] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [09.27.2025 20:32:40] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [09.27.2025 20:32:40] - flet - App URL: http://127.0.0.1:8550
+flet_static_files.py:108 #INFO     [09.27.2025 20:38:35] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmp7m9n_jfi
+flet_static_files.py:112 #INFO     [09.27.2025 20:38:35] - flet_web.fastapi - Web root: /home/deviking/develop/zavod/.venv/lib/python3.12/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [09.27.2025 20:38:35] - flet_web.fastapi - Assets dir: /home/deviking/develop/zavod/kulman/assets
+flet_app.py:58 #INFO     [09.27.2025 20:38:47] - flet_web.fastapi - New FletApp: ieqC8dkm
+flet_app_manager.py:87 #INFO     [09.27.2025 20:38:47] - flet_web.fastapi - New session created (1 total): _TzkNkTXAwxsd5lMh_818ac6e6fcbdc1dc8386190c4617922776e0594b
+flet_app.py:133 #INFO     [09.27.2025 20:38:47] - flet_web.fastapi - Start session: TzkNkTXAwxsd5lMh
+monitoring.py:30 #INFO     [09.27.2025 20:38:47] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: TzkNkTXAwxsd5lMh.
+monitoring.py:48 #INFO     [09.27.2025 20:38:47] - utils.monitoring - Размер окна изменился: 1142.857177734375.
+monitoring.py:51 #INFO     [09.27.2025 20:38:47] - utils.monitoring - narrow_screen: False
+flet_app.py:58 #INFO     [09.27.2025 20:45:37] - flet_web.fastapi - New FletApp: lUkbXgTI
+flet_app_manager.py:87 #INFO     [09.27.2025 20:45:37] - flet_web.fastapi - New session created (2 total): _QcpwPJL1SpN41Gd3_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+flet_app.py:133 #INFO     [09.27.2025 20:45:37] - flet_web.fastapi - Start session: QcpwPJL1SpN41Gd3
+monitoring.py:30 #INFO     [09.27.2025 20:45:37] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: QcpwPJL1SpN41Gd3.
+monitoring.py:48 #INFO     [09.27.2025 20:45:37] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 20:45:37] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 20:45:42] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 20:45:42] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 20:45:42] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 20:45:42] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.27.2025 20:45:42] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 20:45:42] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 20:45:42] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 20:45:42] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:45:42] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 20:45:42] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 20:45:42] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 20:45:42] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 20:45:42] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 20:45:42] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.27.2025 20:45:42] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 20:45:42] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 20:45:42] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 20:45:42] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 20:46:13] - flet_web.fastapi - Session disconnected: _QcpwPJL1SpN41Gd3_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+monitoring.py:17 #INFO     [09.27.2025 20:46:13] - utils.monitoring - Остановка мониторинга для session_id: QcpwPJL1SpN41Gd3
+kulman.py:205 #INFO     [09.27.2025 20:46:13] - views.kulman - Session disconnected: QcpwPJL1SpN41Gd3
+monitoring.py:38 #INFO     [09.27.2025 20:46:13] - utils.monitoring - Мониторинг прекращён для session_id: QcpwPJL1SpN41Gd3.
+flet_app.py:58 #INFO     [09.27.2025 20:51:22] - flet_web.fastapi - New FletApp: F2kC0IRh
+flet_app_manager.py:87 #INFO     [09.27.2025 20:51:22] - flet_web.fastapi - New session created (3 total): _diegcNdS2DTfuXC2_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+flet_app.py:133 #INFO     [09.27.2025 20:51:22] - flet_web.fastapi - Start session: diegcNdS2DTfuXC2
+monitoring.py:30 #INFO     [09.27.2025 20:51:22] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: diegcNdS2DTfuXC2.
+monitoring.py:48 #INFO     [09.27.2025 20:51:22] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 20:51:22] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 20:51:22] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 20:51:22] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 20:51:22] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 20:51:22] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.27.2025 20:51:22] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 20:51:22] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 20:51:22] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 20:51:22] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:51:22] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 20:51:22] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 20:51:22] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 20:51:22] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 20:51:22] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 20:51:22] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.27.2025 20:51:22] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 20:51:22] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 20:51:22] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 20:51:22] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 20:56:28] - flet_web.fastapi - Session disconnected: _diegcNdS2DTfuXC2_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+monitoring.py:17 #INFO     [09.27.2025 20:56:28] - utils.monitoring - Остановка мониторинга для session_id: diegcNdS2DTfuXC2
+kulman.py:205 #INFO     [09.27.2025 20:56:28] - views.kulman - Session disconnected: diegcNdS2DTfuXC2
+monitoring.py:38 #INFO     [09.27.2025 20:56:28] - utils.monitoring - Мониторинг прекращён для session_id: diegcNdS2DTfuXC2.
+flet_app.py:58 #INFO     [09.27.2025 20:56:43] - flet_web.fastapi - New FletApp: lexlfuLe
+flet_app_manager.py:87 #INFO     [09.27.2025 20:56:43] - flet_web.fastapi - New session created (4 total): _3O2OaDkX8X1Q1jEI_529d46cea7e076198dd29d38203e85977109e697
+flet_app.py:133 #INFO     [09.27.2025 20:56:43] - flet_web.fastapi - Start session: 3O2OaDkX8X1Q1jEI
+monitoring.py:30 #INFO     [09.27.2025 20:56:43] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: 3O2OaDkX8X1Q1jEI.
+monitoring.py:48 #INFO     [09.27.2025 20:56:43] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 20:56:43] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 20:56:44] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 20:56:44] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 20:56:44] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 20:56:44] - core.detal - Размеры холста: 340.0x574.0
+detal.py:1180 #INFO     [09.27.2025 20:56:44] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 20:56:44] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 20:56:44] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 20:56:44] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:56:44] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 20:56:44] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 20:56:44] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 20:56:44] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 20:56:44] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 20:56:44] - core.detal - Смещения для центрирования: x=-423.230901546901, y=107.54765323252087
+detal.py:1239 #INFO     [09.27.2025 20:56:44] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 20:56:44] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 20:56:44] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 20:56:44] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 20:57:10] - flet_web.fastapi - Session disconnected: _3O2OaDkX8X1Q1jEI_529d46cea7e076198dd29d38203e85977109e697
+monitoring.py:17 #INFO     [09.27.2025 20:57:10] - utils.monitoring - Остановка мониторинга для session_id: 3O2OaDkX8X1Q1jEI
+kulman.py:205 #INFO     [09.27.2025 20:57:10] - views.kulman - Session disconnected: 3O2OaDkX8X1Q1jEI
+monitoring.py:38 #INFO     [09.27.2025 20:57:10] - utils.monitoring - Мониторинг прекращён для session_id: 3O2OaDkX8X1Q1jEI.
+flet_app.py:58 #INFO     [09.27.2025 20:58:13] - flet_web.fastapi - New FletApp: NoyA2yok
+flet_app_manager.py:87 #INFO     [09.27.2025 20:58:13] - flet_web.fastapi - New session created (5 total): _KyhjfAz5mQ8AotUh_529d46cea7e076198dd29d38203e85977109e697
+flet_app.py:133 #INFO     [09.27.2025 20:58:13] - flet_web.fastapi - Start session: KyhjfAz5mQ8AotUh
+monitoring.py:30 #INFO     [09.27.2025 20:58:13] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: KyhjfAz5mQ8AotUh.
+monitoring.py:48 #INFO     [09.27.2025 20:58:13] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 20:58:13] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 20:58:13] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 20:58:13] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 20:58:13] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 20:58:13] - core.detal - Размеры холста: 340.0x574.0
+detal.py:1180 #INFO     [09.27.2025 20:58:13] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 20:58:13] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 20:58:13] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 20:58:13] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:58:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 20:58:13] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 20:58:13] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 20:58:13] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 20:58:13] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 20:58:13] - core.detal - Смещения для центрирования: x=-423.230901546901, y=107.54765323252087
+detal.py:1239 #INFO     [09.27.2025 20:58:13] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 20:58:13] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 20:58:13] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 20:58:13] - core.detal - Перерисована деталь после всех преобразований.
+flet_app.py:58 #INFO     [09.27.2025 20:58:25] - flet_web.fastapi - New FletApp: 5Gw9GBk6
+flet_app_manager.py:87 #INFO     [09.27.2025 20:58:25] - flet_web.fastapi - New session created (6 total): _gPUjJ9AnQHr8hBa0_075df8eb59d17bccffa0701dac365168cf2633b4
+flet_app.py:133 #INFO     [09.27.2025 20:58:25] - flet_web.fastapi - Start session: gPUjJ9AnQHr8hBa0
+monitoring.py:30 #INFO     [09.27.2025 20:58:25] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: gPUjJ9AnQHr8hBa0.
+monitoring.py:48 #INFO     [09.27.2025 20:58:25] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 20:58:25] - utils.monitoring - narrow_screen: True
+flet_app_manager.py:102 #INFO     [09.27.2025 20:58:25] - flet_web.fastapi - Session disconnected: _gPUjJ9AnQHr8hBa0_075df8eb59d17bccffa0701dac365168cf2633b4
+monitoring.py:17 #INFO     [09.27.2025 20:58:25] - utils.monitoring - Остановка мониторинга для session_id: gPUjJ9AnQHr8hBa0
+kulman.py:205 #INFO     [09.27.2025 20:58:25] - views.kulman - Session disconnected: gPUjJ9AnQHr8hBa0
+monitoring.py:38 #INFO     [09.27.2025 20:58:25] - utils.monitoring - Мониторинг прекращён для session_id: gPUjJ9AnQHr8hBa0.
+flet_app_manager.py:102 #INFO     [09.27.2025 20:58:53] - flet_web.fastapi - Session disconnected: _KyhjfAz5mQ8AotUh_529d46cea7e076198dd29d38203e85977109e697
+monitoring.py:17 #INFO     [09.27.2025 20:58:53] - utils.monitoring - Остановка мониторинга для session_id: KyhjfAz5mQ8AotUh
+kulman.py:205 #INFO     [09.27.2025 20:58:53] - views.kulman - Session disconnected: KyhjfAz5mQ8AotUh
+monitoring.py:38 #INFO     [09.27.2025 20:58:53] - utils.monitoring - Мониторинг прекращён для session_id: KyhjfAz5mQ8AotUh.
+flet_app.py:58 #INFO     [09.27.2025 20:59:01] - flet_web.fastapi - New FletApp: YNnwh17h
+flet_app_manager.py:87 #INFO     [09.27.2025 20:59:01] - flet_web.fastapi - New session created (7 total): _2cDO0TSVvX4UNNPZ_075df8eb59d17bccffa0701dac365168cf2633b4
+flet_app.py:133 #INFO     [09.27.2025 20:59:01] - flet_web.fastapi - Start session: 2cDO0TSVvX4UNNPZ
+monitoring.py:30 #INFO     [09.27.2025 20:59:01] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: 2cDO0TSVvX4UNNPZ.
+monitoring.py:48 #INFO     [09.27.2025 20:59:01] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 20:59:01] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 20:59:01] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 20:59:01] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 20:59:01] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 20:59:01] - core.detal - Размеры холста: 340.0x574.0
+detal.py:1180 #INFO     [09.27.2025 20:59:01] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 20:59:01] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 20:59:01] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 20:59:01] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 20:59:01] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 20:59:01] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 20:59:01] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 20:59:01] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 20:59:01] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 20:59:01] - core.detal - Смещения для центрирования: x=-423.230901546901, y=107.54765323252087
+detal.py:1239 #INFO     [09.27.2025 20:59:01] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 20:59:01] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 20:59:01] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 20:59:01] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 20:59:19] - flet_web.fastapi - Session disconnected: _2cDO0TSVvX4UNNPZ_075df8eb59d17bccffa0701dac365168cf2633b4
+monitoring.py:17 #INFO     [09.27.2025 20:59:19] - utils.monitoring - Остановка мониторинга для session_id: 2cDO0TSVvX4UNNPZ
+kulman.py:205 #INFO     [09.27.2025 20:59:19] - views.kulman - Session disconnected: 2cDO0TSVvX4UNNPZ
+monitoring.py:38 #INFO     [09.27.2025 20:59:19] - utils.monitoring - Мониторинг прекращён для session_id: 2cDO0TSVvX4UNNPZ.
+flet_app.py:58 #INFO     [09.27.2025 21:01:29] - flet_web.fastapi - New FletApp: NgDllSH5
+flet_app.py:219 #INFO     [09.27.2025 21:01:29] - flet_web.fastapi - Existing session requested: diegcNdS2DTfuXC2
+flet_app_manager.py:92 #INFO     [09.27.2025 21:01:29] - flet_web.fastapi - Session reconnected: _diegcNdS2DTfuXC2_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+flet_app.py:429 #INFO     [09.27.2025 21:01:29] - flet_web.fastapi - Disposing FletApp: F2kC0IRh
+flet_app_manager.py:102 #INFO     [09.27.2025 21:01:49] - flet_web.fastapi - Session disconnected: _diegcNdS2DTfuXC2_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+monitoring.py:17 #INFO     [09.27.2025 21:01:49] - utils.monitoring - Остановка мониторинга для session_id: diegcNdS2DTfuXC2
+kulman.py:205 #INFO     [09.27.2025 21:01:49] - views.kulman - Session disconnected: diegcNdS2DTfuXC2
+flet_app_manager.py:102 #INFO     [09.27.2025 21:07:57] - flet_web.fastapi - Session disconnected: _TzkNkTXAwxsd5lMh_818ac6e6fcbdc1dc8386190c4617922776e0594b
+monitoring.py:17 #INFO     [09.27.2025 21:07:57] - utils.monitoring - Остановка мониторинга для session_id: TzkNkTXAwxsd5lMh
+kulman.py:205 #INFO     [09.27.2025 21:07:57] - views.kulman - Session disconnected: TzkNkTXAwxsd5lMh
+monitoring.py:38 #INFO     [09.27.2025 21:07:57] - utils.monitoring - Мониторинг прекращён для session_id: TzkNkTXAwxsd5lMh.
+flet_app.py:58 #INFO     [09.27.2025 21:26:06] - flet_web.fastapi - New FletApp: 3TDuQbxx
+flet_app_manager.py:87 #INFO     [09.27.2025 21:26:06] - flet_web.fastapi - New session created (8 total): _0cFebhUllhassh6v_137a7bced84ee903313c58cc315f56033069b204
+flet_app.py:133 #INFO     [09.27.2025 21:26:06] - flet_web.fastapi - Start session: 0cFebhUllhassh6v
+monitoring.py:30 #INFO     [09.27.2025 21:26:06] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: 0cFebhUllhassh6v.
+monitoring.py:48 #INFO     [09.27.2025 21:26:06] - utils.monitoring - Размер окна изменился: 430.0.
+monitoring.py:51 #INFO     [09.27.2025 21:26:06] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 21:26:13] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 21:26:13] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 21:26:13] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 21:26:13] - core.detal - Размеры холста: 410.0x599.0
+detal.py:1180 #INFO     [09.27.2025 21:26:13] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 21:26:13] - core.detal - Конечный коэффициент масштабирования после поправок: 1.2518916437361856
+detal.py:1151 #INFO     [09.27.2025 21:26:13] - core.detal - Рассчитанный коэффициент масштабирования: 1.2518916437361856
+detal.py:1196 #INFO     [09.27.2025 21:26:13] - core.detal - Применяем коэффициент масштабирования 1.2518916437361856 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабировали точку: После x=551.3666753947923, y=265.04266408573267
+detal.py:1198 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабировали точку: После x=595.5668492057133, y=205.6792124223549
+detal.py:1198 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабировали точку: После x=845.628059712401, y=234.9228940101595
+detal.py:1198 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабировали точку: После x=879.3666753947923, y=167.75417223583466
+detal.py:1204 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.2518916437361856.
+detal.py:1204 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.2518916437361856.
+detal.py:1204 #INFO     [09.27.2025 21:26:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.2518916437361856.
+detal.py:1211 #INFO     [09.27.2025 21:26:13] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 21:26:13] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 21:26:13] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 21:26:13] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 21:26:13] - core.detal - Смещения для центрирования: x=-510.3666753947923, y=83.10158183921635
+detal.py:1239 #INFO     [09.27.2025 21:26:13] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 21:26:13] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 21:26:13] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 21:26:13] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 21:26:19] - flet_web.fastapi - Session disconnected: _0cFebhUllhassh6v_137a7bced84ee903313c58cc315f56033069b204
+monitoring.py:17 #INFO     [09.27.2025 21:26:19] - utils.monitoring - Остановка мониторинга для session_id: 0cFebhUllhassh6v
+kulman.py:205 #INFO     [09.27.2025 21:26:19] - views.kulman - Session disconnected: 0cFebhUllhassh6v
+monitoring.py:38 #INFO     [09.27.2025 21:26:19] - utils.monitoring - Мониторинг прекращён для session_id: 0cFebhUllhassh6v.
+flet_app_manager.py:112 #INFO     [09.27.2025 21:46:20] - flet_web.fastapi - Delete session (7 left): _QcpwPJL1SpN41Gd3_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+flet_app.py:429 #INFO     [09.27.2025 21:46:20] - flet_web.fastapi - Disposing FletApp: lUkbXgTI
+flet_app_manager.py:112 #INFO     [09.27.2025 21:57:10] - flet_web.fastapi - Delete session (6 left): _3O2OaDkX8X1Q1jEI_529d46cea7e076198dd29d38203e85977109e697
+flet_app.py:429 #INFO     [09.27.2025 21:57:10] - flet_web.fastapi - Disposing FletApp: lexlfuLe
+flet_app.py:58 #INFO     [09.27.2025 21:57:27] - flet_web.fastapi - New FletApp: iqPAkgfH
+flet_app_manager.py:87 #INFO     [09.27.2025 21:57:28] - flet_web.fastapi - New session created (7 total): _D8uYL2eJ03h0dLjW_e6688f0d3d3fc0b91f99cbafa2dbe774550aa55b
+flet_app.py:133 #INFO     [09.27.2025 21:57:28] - flet_web.fastapi - Start session: D8uYL2eJ03h0dLjW
+monitoring.py:30 #INFO     [09.27.2025 21:57:28] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: D8uYL2eJ03h0dLjW.
+monitoring.py:48 #INFO     [09.27.2025 21:57:28] - utils.monitoring - Размер окна изменился: 392.7272644042969.
+monitoring.py:51 #INFO     [09.27.2025 21:57:28] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 21:57:33] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 21:57:33] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 21:57:33] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 21:57:33] - core.detal - Размеры холста: 372.7272644042969x605.272705078125
+detal.py:1180 #INFO     [09.27.2025 21:57:33] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 21:57:33] - core.detal - Конечный коэффициент масштабирования после поправок: 1.1380832870741147
+detal.py:1151 #INFO     [09.27.2025 21:57:33] - core.detal - Рассчитанный коэффициент масштабирования: 1.1380832870741147
+detal.py:1196 #INFO     [09.27.2025 21:57:33] - core.detal - Применяем коэффициент масштабирования 1.1380832870741147 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабировали точку: После x=501.24242098437287, y=240.94787106122467
+detal.py:1198 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабировали точку: После x=541.4243962788582, y=186.9810980268649
+detal.py:1198 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабировали точку: После x=768.7527643905283, y=213.56626251304223
+detal.py:1198 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабировали точку: После x=799.4242325078103, y=152.50378953626804
+detal.py:1204 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.1380832870741147.
+detal.py:1204 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.1380832870741147.
+detal.py:1204 #INFO     [09.27.2025 21:57:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.1380832870741147.
+detal.py:1211 #INFO     [09.27.2025 21:57:33] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 21:57:33] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 21:57:33] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 21:57:33] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 21:57:33] - core.detal - Смещения для центрирования: x=-463.9696945439432, y=105.91052224031614
+detal.py:1239 #INFO     [09.27.2025 21:57:33] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 21:57:33] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 21:57:33] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 21:57:33] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 21:57:42] - flet_web.fastapi - Session disconnected: _D8uYL2eJ03h0dLjW_e6688f0d3d3fc0b91f99cbafa2dbe774550aa55b
+monitoring.py:17 #INFO     [09.27.2025 21:57:42] - utils.monitoring - Остановка мониторинга для session_id: D8uYL2eJ03h0dLjW
+kulman.py:205 #INFO     [09.27.2025 21:57:42] - views.kulman - Session disconnected: D8uYL2eJ03h0dLjW
+monitoring.py:38 #INFO     [09.27.2025 21:57:42] - utils.monitoring - Мониторинг прекращён для session_id: D8uYL2eJ03h0dLjW.
+flet_app_manager.py:112 #INFO     [09.27.2025 21:58:30] - flet_web.fastapi - Delete session (6 left): _gPUjJ9AnQHr8hBa0_075df8eb59d17bccffa0701dac365168cf2633b4
+flet_app.py:429 #INFO     [09.27.2025 21:58:30] - flet_web.fastapi - Disposing FletApp: 5Gw9GBk6
+flet_app_manager.py:112 #INFO     [09.27.2025 21:59:00] - flet_web.fastapi - Delete session (5 left): _KyhjfAz5mQ8AotUh_529d46cea7e076198dd29d38203e85977109e697
+flet_app.py:429 #INFO     [09.27.2025 21:59:00] - flet_web.fastapi - Disposing FletApp: NoyA2yok
+flet_app_manager.py:112 #INFO     [09.27.2025 21:59:20] - flet_web.fastapi - Delete session (4 left): _2cDO0TSVvX4UNNPZ_075df8eb59d17bccffa0701dac365168cf2633b4
+flet_app.py:429 #INFO     [09.27.2025 21:59:20] - flet_web.fastapi - Disposing FletApp: YNnwh17h
+flet_app_manager.py:112 #INFO     [09.27.2025 22:01:50] - flet_web.fastapi - Delete session (3 left): _diegcNdS2DTfuXC2_b43a32c456a0644ca96c38caef1753c9d33d8ce8
+flet_app.py:429 #INFO     [09.27.2025 22:01:50] - flet_web.fastapi - Disposing FletApp: NgDllSH5
+flet_app_manager.py:112 #INFO     [09.27.2025 22:08:00] - flet_web.fastapi - Delete session (2 left): _TzkNkTXAwxsd5lMh_818ac6e6fcbdc1dc8386190c4617922776e0594b
+flet_app.py:429 #INFO     [09.27.2025 22:08:00] - flet_web.fastapi - Disposing FletApp: ieqC8dkm
+flet_app_manager.py:112 #INFO     [09.27.2025 22:26:20] - flet_web.fastapi - Delete session (1 left): _0cFebhUllhassh6v_137a7bced84ee903313c58cc315f56033069b204
+flet_app.py:429 #INFO     [09.27.2025 22:26:21] - flet_web.fastapi - Disposing FletApp: 3TDuQbxx
+flet_app.py:58 #INFO     [09.27.2025 22:50:39] - flet_web.fastapi - New FletApp: DAyNwur4
+flet_app_manager.py:87 #INFO     [09.27.2025 22:50:39] - flet_web.fastapi - New session created (2 total): _Wkz8HRVJQdGdNGll_457fdcdcecf7adf83d6b9f37d41cce742a13eb0c
+flet_app.py:133 #INFO     [09.27.2025 22:50:39] - flet_web.fastapi - Start session: Wkz8HRVJQdGdNGll
+monitoring.py:30 #INFO     [09.27.2025 22:50:39] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: Wkz8HRVJQdGdNGll.
+monitoring.py:48 #INFO     [09.27.2025 22:50:39] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 22:50:39] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 22:50:39] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 22:50:39] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 22:50:39] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 22:50:39] - core.detal - Размеры холста: 340.0x574.0
+detal.py:1180 #INFO     [09.27.2025 22:50:39] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 22:50:39] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 22:50:39] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 22:50:39] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 22:50:39] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 22:50:39] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 22:50:39] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 22:50:39] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 22:50:39] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 22:50:39] - core.detal - Смещения для центрирования: x=-423.230901546901, y=107.54765323252087
+detal.py:1239 #INFO     [09.27.2025 22:50:39] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 22:50:39] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 22:50:39] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 22:50:39] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.27.2025 22:50:49] - flet_web.fastapi - Session disconnected: _Wkz8HRVJQdGdNGll_457fdcdcecf7adf83d6b9f37d41cce742a13eb0c
+monitoring.py:17 #INFO     [09.27.2025 22:50:49] - utils.monitoring - Остановка мониторинга для session_id: Wkz8HRVJQdGdNGll
+kulman.py:205 #INFO     [09.27.2025 22:50:49] - views.kulman - Session disconnected: Wkz8HRVJQdGdNGll
+monitoring.py:38 #INFO     [09.27.2025 22:50:49] - utils.monitoring - Мониторинг прекращён для session_id: Wkz8HRVJQdGdNGll.
+flet_app.py:58 #INFO     [09.27.2025 22:51:17] - flet_web.fastapi - New FletApp: y55HghQR
+flet_app_manager.py:87 #INFO     [09.27.2025 22:51:17] - flet_web.fastapi - New session created (3 total): _xjEEyu9fjxmUcLOO_c6d4802d4400a04c4412a55540f2b87cf301c874
+flet_app.py:133 #INFO     [09.27.2025 22:51:17] - flet_web.fastapi - Start session: xjEEyu9fjxmUcLOO
+monitoring.py:30 #INFO     [09.27.2025 22:51:17] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: xjEEyu9fjxmUcLOO.
+monitoring.py:48 #INFO     [09.27.2025 22:51:17] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.27.2025 22:51:17] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.27.2025 22:51:18] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 22:51:18] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 22:51:18] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 22:51:18] - core.detal - Размеры холста: 340.0x518.0
+detal.py:1180 #INFO     [09.27.2025 22:51:18] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 22:51:18] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 22:51:18] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 22:51:18] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 22:51:18] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 22:51:18] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 22:51:18] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 22:51:18] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 22:51:18] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 22:51:18] - core.detal - Смещения для центрирования: x=-423.230901546901, y=79.54765323252087
+detal.py:1239 #INFO     [09.27.2025 22:51:18] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 22:51:18] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 22:51:18] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 22:51:18] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.27.2025 22:51:33] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.27.2025 22:51:33] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.27.2025 22:51:33] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.27.2025 22:51:33] - core.detal - Размеры холста: 340.0x518.0
+detal.py:1180 #INFO     [09.27.2025 22:51:33] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.27.2025 22:51:33] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.27.2025 22:51:33] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.27.2025 22:51:33] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.27.2025 22:51:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.27.2025 22:51:33] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.27.2025 22:51:33] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.27.2025 22:51:33] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.27.2025 22:51:33] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.27.2025 22:51:33] - core.detal - Смещения для центрирования: x=-423.230901546901, y=79.54765323252087
+detal.py:1239 #INFO     [09.27.2025 22:51:33] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.27.2025 22:51:33] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.27.2025 22:51:33] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.27.2025 22:51:33] - core.detal - Перерисована деталь после всех преобразований.
+base_events.py:1821 #ERROR    [09.27.2025 22:51:52] - asyncio - Future exception was never retrieved
+future: <Future finished exception=AssertionError('Canvas Control must be added to the page first')>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deviking/develop/zavod/.venv/lib/python3.12/site-packages/flet/core/page.py", line 906, in wrapper
+    handler(*args)
+  File "/home/deviking/develop/zavod/kulman/app.py", line 77, in route_change
+    kulman_instance = Kulman(page, initial_detal=loaded_detal) # ИЗМЕНЕНИЕ: передаём деталь
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deviking/develop/zavod/kulman/views/kulman.py", line 40, in __init__
+    self.container.canvas.center_content()
+  File "/home/deviking/develop/zavod/kulman/views/grid_canvas.py", line 117, in center_content
+    self.canvas.update()
+  File "/home/deviking/develop/zavod/.venv/lib/python3.12/site-packages/flet/core/control.py", line 326, in update
+    self.__page
+AssertionError: Canvas Control must be added to the page first
+flet_app_manager.py:112 #INFO     [09.27.2025 22:57:51] - flet_web.fastapi - Delete session (2 left): _D8uYL2eJ03h0dLjW_e6688f0d3d3fc0b91f99cbafa2dbe774550aa55b
+flet_app.py:429 #INFO     [09.27.2025 22:57:51] - flet_web.fastapi - Disposing FletApp: iqPAkgfH
+flet_app_manager.py:112 #INFO     [09.27.2025 23:50:51] - flet_web.fastapi - Delete session (1 left): _Wkz8HRVJQdGdNGll_457fdcdcecf7adf83d6b9f37d41cce742a13eb0c
+flet_app.py:429 #INFO     [09.27.2025 23:50:51] - flet_web.fastapi - Disposing FletApp: DAyNwur4
+flet_app_manager.py:102 #INFO     [09.28.2025 00:29:51] - flet_web.fastapi - Session disconnected: _xjEEyu9fjxmUcLOO_c6d4802d4400a04c4412a55540f2b87cf301c874
+monitoring.py:17 #INFO     [09.28.2025 00:29:51] - utils.monitoring - Остановка мониторинга для session_id: xjEEyu9fjxmUcLOO
+kulman.py:205 #INFO     [09.28.2025 00:29:51] - views.kulman - Session disconnected: xjEEyu9fjxmUcLOO
+monitoring.py:38 #INFO     [09.28.2025 00:29:51] - utils.monitoring - Мониторинг прекращён для session_id: xjEEyu9fjxmUcLOO.
+flet_app_manager.py:112 #INFO     [09.28.2025 01:29:51] - flet_web.fastapi - Delete session (0 left): _xjEEyu9fjxmUcLOO_c6d4802d4400a04c4412a55540f2b87cf301c874
+flet_app.py:429 #INFO     [09.28.2025 01:29:51] - flet_web.fastapi - Disposing FletApp: y55HghQR
+flet_app.py:58 #INFO     [09.28.2025 06:59:25] - flet_web.fastapi - New FletApp: xJL0ineI
+flet_app_manager.py:87 #INFO     [09.28.2025 06:59:25] - flet_web.fastapi - New session created (1 total): _ogLJOFVeWaAD3Bov_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+flet_app.py:133 #INFO     [09.28.2025 06:59:25] - flet_web.fastapi - Start session: ogLJOFVeWaAD3Bov
+monitoring.py:30 #INFO     [09.28.2025 06:59:25] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: ogLJOFVeWaAD3Bov.
+monitoring.py:48 #INFO     [09.28.2025 06:59:25] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.28.2025 06:59:25] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.28.2025 06:59:26] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 06:59:26] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 06:59:26] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 06:59:26] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 06:59:26] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 06:59:26] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 06:59:26] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 06:59:26] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 06:59:26] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 06:59:26] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 06:59:26] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 06:59:26] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 06:59:26] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 06:59:26] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 06:59:26] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 06:59:26] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 06:59:26] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 06:59:26] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.28.2025 07:00:47] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:00:47] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:00:47] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:00:47] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:00:47] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:00:47] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:00:47] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:00:47] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:00:47] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:00:47] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:00:47] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:00:47] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:00:47] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:00:47] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:00:47] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:00:47] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:00:47] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:00:47] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.28.2025 07:04:41] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:04:41] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:04:41] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:04:41] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:04:41] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:04:41] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:04:41] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:04:41] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:41] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:04:41] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:04:41] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:04:41] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:04:41] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:04:41] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:04:41] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:04:41] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:04:41] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:04:41] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.28.2025 07:04:42] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:04:42] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:04:42] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:04:42] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:04:42] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:04:42] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:04:42] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:04:42] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:42] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:04:42] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:04:42] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:04:42] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:04:42] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:04:42] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:04:42] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:04:42] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:04:42] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:04:42] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.28.2025 07:04:44] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:04:44] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:04:44] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:04:44] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:04:44] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:04:44] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:04:44] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:04:44] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:44] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:04:44] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:04:44] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:04:44] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:04:44] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:04:44] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:04:44] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:04:44] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:04:44] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:04:44] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.28.2025 07:04:45] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:04:45] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:04:45] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:04:45] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:04:45] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:04:45] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:04:45] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:04:45] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:45] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:04:45] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:04:45] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:04:45] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:04:45] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:04:45] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:04:45] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:04:45] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:04:45] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:04:45] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.28.2025 07:04:54] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:04:54] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:04:54] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:04:54] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:04:54] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:04:54] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:04:54] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:04:54] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:04:54] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:04:54] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:04:54] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:04:54] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:04:54] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:04:54] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:04:54] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:04:54] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:04:54] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:04:54] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.28.2025 07:10:54] - flet_web.fastapi - Session disconnected: _ogLJOFVeWaAD3Bov_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+monitoring.py:17 #INFO     [09.28.2025 07:10:54] - utils.monitoring - Остановка мониторинга для session_id: ogLJOFVeWaAD3Bov
+kulman.py:205 #INFO     [09.28.2025 07:10:54] - views.kulman - Session disconnected: ogLJOFVeWaAD3Bov
+monitoring.py:38 #INFO     [09.28.2025 07:10:55] - utils.monitoring - Мониторинг прекращён для session_id: ogLJOFVeWaAD3Bov.
+flet_app.py:58 #INFO     [09.28.2025 07:11:15] - flet_web.fastapi - New FletApp: tfmycdsd
+flet_app_manager.py:87 #INFO     [09.28.2025 07:11:15] - flet_web.fastapi - New session created (2 total): _WNlvlzJx2jutnKSx_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+flet_app.py:133 #INFO     [09.28.2025 07:11:15] - flet_web.fastapi - Start session: WNlvlzJx2jutnKSx
+monitoring.py:30 #INFO     [09.28.2025 07:11:15] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: WNlvlzJx2jutnKSx.
+monitoring.py:48 #INFO     [09.28.2025 07:11:15] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.28.2025 07:11:15] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.28.2025 07:11:15] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.28.2025 07:11:15] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.28.2025 07:11:15] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.28.2025 07:11:15] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.28.2025 07:11:15] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.28.2025 07:11:15] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.28.2025 07:11:15] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.28.2025 07:11:15] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.28.2025 07:11:15] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.28.2025 07:11:15] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.28.2025 07:11:15] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.28.2025 07:11:15] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.28.2025 07:11:15] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.28.2025 07:11:15] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.28.2025 07:11:15] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.28.2025 07:11:15] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.28.2025 07:11:15] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.28.2025 07:11:15] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.28.2025 07:11:25] - flet_web.fastapi - Session disconnected: _WNlvlzJx2jutnKSx_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+monitoring.py:17 #INFO     [09.28.2025 07:11:25] - utils.monitoring - Остановка мониторинга для session_id: WNlvlzJx2jutnKSx
+kulman.py:205 #INFO     [09.28.2025 07:11:25] - views.kulman - Session disconnected: WNlvlzJx2jutnKSx
+monitoring.py:38 #INFO     [09.28.2025 07:11:25] - utils.monitoring - Мониторинг прекращён для session_id: WNlvlzJx2jutnKSx.
+flet_app_manager.py:112 #INFO     [09.28.2025 08:11:04] - flet_web.fastapi - Delete session (1 left): _ogLJOFVeWaAD3Bov_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+flet_app.py:429 #INFO     [09.28.2025 08:11:04] - flet_web.fastapi - Disposing FletApp: xJL0ineI
+flet_app_manager.py:112 #INFO     [09.28.2025 08:11:34] - flet_web.fastapi - Delete session (0 left): _WNlvlzJx2jutnKSx_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+flet_app.py:429 #INFO     [09.28.2025 08:11:34] - flet_web.fastapi - Disposing FletApp: tfmycdsd
+flet_app.py:58 #INFO     [09.28.2025 18:50:55] - flet_web.fastapi - New FletApp: TVRFl6Es
+flet_app_manager.py:87 #INFO     [09.28.2025 18:50:56] - flet_web.fastapi - New session created (1 total): _DgSJJ9v322trCXAh_3726daace178d62a0e617b79595bd6d157299446
+flet_app.py:133 #INFO     [09.28.2025 18:50:56] - flet_web.fastapi - Start session: DgSJJ9v322trCXAh
+monitoring.py:30 #INFO     [09.28.2025 18:50:56] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: DgSJJ9v322trCXAh.
+monitoring.py:48 #INFO     [09.28.2025 18:50:56] - utils.monitoring - Размер окна изменился: 1280.0.
+monitoring.py:51 #INFO     [09.28.2025 18:50:56] - utils.monitoring - narrow_screen: False
+flet_app_manager.py:102 #INFO     [09.28.2025 18:51:37] - flet_web.fastapi - Session disconnected: _DgSJJ9v322trCXAh_3726daace178d62a0e617b79595bd6d157299446
+monitoring.py:17 #INFO     [09.28.2025 18:51:37] - utils.monitoring - Остановка мониторинга для session_id: DgSJJ9v322trCXAh
+kulman.py:205 #INFO     [09.28.2025 18:51:37] - views.kulman - Session disconnected: DgSJJ9v322trCXAh
+monitoring.py:38 #INFO     [09.28.2025 18:51:37] - utils.monitoring - Мониторинг прекращён для session_id: DgSJJ9v322trCXAh.
+flet_app_manager.py:112 #INFO     [09.28.2025 19:51:37] - flet_web.fastapi - Delete session (0 left): _DgSJJ9v322trCXAh_3726daace178d62a0e617b79595bd6d157299446
+flet_app.py:429 #INFO     [09.28.2025 19:51:37] - flet_web.fastapi - Disposing FletApp: TVRFl6Es
+flet_app.py:58 #INFO     [09.29.2025 09:06:19] - flet_web.fastapi - New FletApp: w4BPs5gV
+flet_app_manager.py:87 #INFO     [09.29.2025 09:06:20] - flet_web.fastapi - New session created (1 total): _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+flet_app.py:133 #INFO     [09.29.2025 09:06:20] - flet_web.fastapi - Start session: W2hLRXD87d37tBim
+monitoring.py:30 #INFO     [09.29.2025 09:06:20] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: W2hLRXD87d37tBim.
+monitoring.py:48 #INFO     [09.29.2025 09:06:20] - utils.monitoring - Размер окна изменился: 1266.0.
+monitoring.py:51 #INFO     [09.29.2025 09:06:20] - utils.monitoring - narrow_screen: False
+flet_app.py:58 #INFO     [09.29.2025 10:19:18] - flet_web.fastapi - New FletApp: pfMdUlre
+flet_app_manager.py:87 #INFO     [09.29.2025 10:19:18] - flet_web.fastapi - New session created (2 total): _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:133 #INFO     [09.29.2025 10:19:18] - flet_web.fastapi - Start session: iZ5C5PpHodvdmk9w
+monitoring.py:30 #INFO     [09.29.2025 10:19:18] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: iZ5C5PpHodvdmk9w.
+monitoring.py:48 #INFO     [09.29.2025 10:19:18] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.29.2025 10:19:18] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.29.2025 10:19:18] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:19:18] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:19:18] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.29.2025 10:19:18] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:19:18] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:19:18] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:19:18] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:19:18] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:19:18] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:19:18] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:19:18] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:19:18] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:19:18] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:19:18] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.29.2025 10:19:18] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:19:18] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:19:18] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:19:18] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.29.2025 10:19:54] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:19:54] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:19:54] - core.detal - Определены границы детали: {'min_x': 501.99824691651975, 'max_x': 764.0017530834803, 'min_y': 173.14340552687648, 'max_y': 250.85659447312355}
+detal.py:1147 #INFO     [09.29.2025 10:19:54] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:19:54] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:19:54] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:19:54] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:19:54] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем точку: До x=501.99824691651975, y=250.85659447312355
+detal.py:1201 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабировали точку: После x=521.151511133907, y=260.42778852435833
+detal.py:1198 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем точку: До x=537.3049557935026, y=203.4375930280691
+detal.py:1201 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабировали точку: После x=557.8053138063781, y=211.19956031570362
+detal.py:1198 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем точку: До x=737.0516445407786, y=226.79718787329773
+detal.py:1201 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабировали точку: После x=765.1731469094849, y=235.45041821778548
+detal.py:1198 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем точку: До x=764.0017530834803, y=173.14340552687648
+detal.py:1201 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабировали точку: После x=793.151511133907, y=179.74952699029657
+detal.py:1204 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:19:54] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:19:54] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:19:54] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:19:54] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:19:54] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:19:54] - core.detal - Смещения для центрирования: x=-487.151511133907, y=62.744685748531936
+detal.py:1239 #INFO     [09.29.2025 10:19:54] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:19:54] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:19:54] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:19:54] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.29.2025 10:20:00] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:20:00] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:20:00] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.29.2025 10:20:00] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:20:00] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:20:00] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:20:00] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:20:00] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:00] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:20:00] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:20:00] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:20:00] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:20:00] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:20:00] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.29.2025 10:20:00] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:20:00] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:20:00] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:20:00] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.29.2025 10:20:02] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:20:02] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:20:02] - core.detal - Определены границы детали: {'min_x': 501.99824691651975, 'max_x': 764.0017530834803, 'min_y': 173.14340552687648, 'max_y': 250.85659447312355}
+detal.py:1147 #INFO     [09.29.2025 10:20:02] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:20:02] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:20:02] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:20:02] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:20:02] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем точку: До x=501.99824691651975, y=250.85659447312355
+detal.py:1201 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабировали точку: После x=521.151511133907, y=260.42778852435833
+detal.py:1198 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем точку: До x=537.3049557935026, y=203.4375930280691
+detal.py:1201 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабировали точку: После x=557.8053138063781, y=211.19956031570362
+detal.py:1198 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем точку: До x=737.0516445407786, y=226.79718787329773
+detal.py:1201 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабировали точку: После x=765.1731469094849, y=235.45041821778548
+detal.py:1198 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем точку: До x=764.0017530834803, y=173.14340552687648
+detal.py:1201 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабировали точку: После x=793.151511133907, y=179.74952699029657
+detal.py:1204 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:02] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:20:02] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:20:02] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:20:02] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:20:02] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:20:02] - core.detal - Смещения для центрирования: x=-487.151511133907, y=62.744685748531936
+detal.py:1239 #INFO     [09.29.2025 10:20:02] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:20:02] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:20:02] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:20:02] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.29.2025 10:20:11] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:20:11] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:20:11] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.29.2025 10:20:11] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:20:11] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:20:11] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:20:11] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:20:11] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:11] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:20:11] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:20:11] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:20:11] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:20:11] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:20:11] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.29.2025 10:20:11] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:20:11] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:20:11] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:20:11] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.29.2025 10:20:13] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:20:13] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:20:13] - core.detal - Определены границы детали: {'min_x': 501.99824691651975, 'max_x': 764.0017530834803, 'min_y': 173.14340552687648, 'max_y': 250.85659447312355}
+detal.py:1147 #INFO     [09.29.2025 10:20:13] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:20:13] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:20:13] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:20:13] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:20:13] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем точку: До x=501.99824691651975, y=250.85659447312355
+detal.py:1201 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабировали точку: После x=521.151511133907, y=260.42778852435833
+detal.py:1198 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем точку: До x=537.3049557935026, y=203.4375930280691
+detal.py:1201 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабировали точку: После x=557.8053138063781, y=211.19956031570362
+detal.py:1198 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем точку: До x=737.0516445407786, y=226.79718787329773
+detal.py:1201 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабировали точку: После x=765.1731469094849, y=235.45041821778548
+detal.py:1198 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем точку: До x=764.0017530834803, y=173.14340552687648
+detal.py:1201 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабировали точку: После x=793.151511133907, y=179.74952699029657
+detal.py:1204 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:20:13] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:20:13] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:20:13] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:20:13] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:20:13] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:20:13] - core.detal - Смещения для центрирования: x=-487.151511133907, y=62.744685748531936
+detal.py:1239 #INFO     [09.29.2025 10:20:13] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:20:13] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:20:13] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:20:13] - core.detal - Перерисована деталь после всех преобразований.
+monitoring.py:48 #INFO     [09.29.2025 10:21:46] - utils.monitoring - Размер окна изменился: 751.6666870117188.
+monitoring.py:51 #INFO     [09.29.2025 10:21:46] - utils.monitoring - narrow_screen: False
+flet_app_manager.py:102 #INFO     [09.29.2025 10:21:51] - flet_web.fastapi - Session disconnected: _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+monitoring.py:17 #INFO     [09.29.2025 10:21:51] - utils.monitoring - Остановка мониторинга для session_id: iZ5C5PpHodvdmk9w
+kulman.py:205 #INFO     [09.29.2025 10:21:51] - views.kulman - Session disconnected: iZ5C5PpHodvdmk9w
+monitoring.py:38 #INFO     [09.29.2025 10:21:51] - utils.monitoring - Мониторинг прекращён для session_id: iZ5C5PpHodvdmk9w.
+flet_app.py:58 #INFO     [09.29.2025 10:21:52] - flet_web.fastapi - New FletApp: 1QpiFIxU
+flet_app.py:219 #INFO     [09.29.2025 10:21:53] - flet_web.fastapi - Existing session requested: iZ5C5PpHodvdmk9w
+flet_app_manager.py:92 #INFO     [09.29.2025 10:21:53] - flet_web.fastapi - Session reconnected: _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:429 #INFO     [09.29.2025 10:21:53] - flet_web.fastapi - Disposing FletApp: pfMdUlre
+flet_app_manager.py:102 #INFO     [09.29.2025 10:22:00] - flet_web.fastapi - Session disconnected: _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+monitoring.py:17 #INFO     [09.29.2025 10:22:00] - utils.monitoring - Остановка мониторинга для session_id: iZ5C5PpHodvdmk9w
+kulman.py:205 #INFO     [09.29.2025 10:22:00] - views.kulman - Session disconnected: iZ5C5PpHodvdmk9w
+flet_app.py:58 #INFO     [09.29.2025 10:22:01] - flet_web.fastapi - New FletApp: sLtpR5pW
+flet_app.py:219 #INFO     [09.29.2025 10:22:01] - flet_web.fastapi - Existing session requested: iZ5C5PpHodvdmk9w
+flet_app_manager.py:92 #INFO     [09.29.2025 10:22:01] - flet_web.fastapi - Session reconnected: _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:429 #INFO     [09.29.2025 10:22:01] - flet_web.fastapi - Disposing FletApp: 1QpiFIxU
+flet_app_manager.py:102 #INFO     [09.29.2025 10:22:05] - flet_web.fastapi - Session disconnected: _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+monitoring.py:17 #INFO     [09.29.2025 10:22:05] - utils.monitoring - Остановка мониторинга для session_id: iZ5C5PpHodvdmk9w
+kulman.py:205 #INFO     [09.29.2025 10:22:05] - views.kulman - Session disconnected: iZ5C5PpHodvdmk9w
+flet_app.py:58 #INFO     [09.29.2025 10:22:07] - flet_web.fastapi - New FletApp: R174QFoR
+flet_app_manager.py:87 #INFO     [09.29.2025 10:22:07] - flet_web.fastapi - New session created (3 total): _W302tUD8DxsictwQ_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:133 #INFO     [09.29.2025 10:22:07] - flet_web.fastapi - Start session: W302tUD8DxsictwQ
+monitoring.py:30 #INFO     [09.29.2025 10:22:07] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: W302tUD8DxsictwQ.
+monitoring.py:48 #INFO     [09.29.2025 10:22:07] - utils.monitoring - Размер окна изменился: 751.6666870117188.
+monitoring.py:51 #INFO     [09.29.2025 10:22:07] - utils.monitoring - narrow_screen: False
+monitoring.py:48 #INFO     [09.29.2025 10:22:57] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.29.2025 10:22:57] - utils.monitoring - narrow_screen: True
+flet_app_manager.py:102 #INFO     [09.29.2025 10:24:33] - flet_web.fastapi - Session disconnected: _W302tUD8DxsictwQ_aca43ddb134b979f22be4936649f7ac75356e60c
+monitoring.py:17 #INFO     [09.29.2025 10:24:33] - utils.monitoring - Остановка мониторинга для session_id: W302tUD8DxsictwQ
+kulman.py:205 #INFO     [09.29.2025 10:24:33] - views.kulman - Session disconnected: W302tUD8DxsictwQ
+monitoring.py:38 #INFO     [09.29.2025 10:24:33] - utils.monitoring - Мониторинг прекращён для session_id: W302tUD8DxsictwQ.
+flet_app.py:58 #INFO     [09.29.2025 10:24:40] - flet_web.fastapi - New FletApp: 1pvgzuGs
+flet_app_manager.py:87 #INFO     [09.29.2025 10:24:40] - flet_web.fastapi - New session created (4 total): _wwJUNGfx2U4j4ePQ_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:133 #INFO     [09.29.2025 10:24:40] - flet_web.fastapi - Start session: wwJUNGfx2U4j4ePQ
+monitoring.py:30 #INFO     [09.29.2025 10:24:40] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: wwJUNGfx2U4j4ePQ.
+monitoring.py:48 #INFO     [09.29.2025 10:24:40] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.29.2025 10:24:40] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.29.2025 10:24:40] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 10:24:40] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 10:24:40] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.29.2025 10:24:40] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 10:24:40] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 10:24:40] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 10:24:40] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 10:24:40] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 10:24:40] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 10:24:40] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 10:24:40] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 10:24:40] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 10:24:40] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 10:24:40] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.29.2025 10:24:40] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 10:24:40] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 10:24:40] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 10:24:40] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.29.2025 10:25:40] - flet_web.fastapi - Session disconnected: _wwJUNGfx2U4j4ePQ_aca43ddb134b979f22be4936649f7ac75356e60c
+monitoring.py:17 #INFO     [09.29.2025 10:25:40] - utils.monitoring - Остановка мониторинга для session_id: wwJUNGfx2U4j4ePQ
+kulman.py:205 #INFO     [09.29.2025 10:25:40] - views.kulman - Session disconnected: wwJUNGfx2U4j4ePQ
+monitoring.py:38 #INFO     [09.29.2025 10:25:40] - utils.monitoring - Мониторинг прекращён для session_id: wwJUNGfx2U4j4ePQ.
+flet_app_manager.py:112 #INFO     [09.29.2025 11:22:12] - flet_web.fastapi - Delete session (3 left): _iZ5C5PpHodvdmk9w_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:429 #INFO     [09.29.2025 11:22:12] - flet_web.fastapi - Disposing FletApp: sLtpR5pW
+flet_app_manager.py:112 #INFO     [09.29.2025 11:24:42] - flet_web.fastapi - Delete session (2 left): _W302tUD8DxsictwQ_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:429 #INFO     [09.29.2025 11:24:42] - flet_web.fastapi - Disposing FletApp: R174QFoR
+flet_app_manager.py:112 #INFO     [09.29.2025 11:25:42] - flet_web.fastapi - Delete session (1 left): _wwJUNGfx2U4j4ePQ_aca43ddb134b979f22be4936649f7ac75356e60c
+flet_app.py:429 #INFO     [09.29.2025 11:25:42] - flet_web.fastapi - Disposing FletApp: 1pvgzuGs
+flet_app_manager.py:102 #INFO     [09.29.2025 12:10:41] - flet_web.fastapi - Session disconnected: _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+monitoring.py:17 #INFO     [09.29.2025 12:10:42] - utils.monitoring - Остановка мониторинга для session_id: W2hLRXD87d37tBim
+kulman.py:205 #INFO     [09.29.2025 12:10:42] - views.kulman - Session disconnected: W2hLRXD87d37tBim
+monitoring.py:38 #INFO     [09.29.2025 12:10:42] - utils.monitoring - Мониторинг прекращён для session_id: W2hLRXD87d37tBim.
+flet_app.py:58 #INFO     [09.29.2025 12:44:26] - flet_web.fastapi - New FletApp: pr7E5kUw
+flet_app.py:219 #INFO     [09.29.2025 12:44:26] - flet_web.fastapi - Existing session requested: W2hLRXD87d37tBim
+flet_app_manager.py:92 #INFO     [09.29.2025 12:44:26] - flet_web.fastapi - Session reconnected: _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+flet_app.py:429 #INFO     [09.29.2025 12:44:26] - flet_web.fastapi - Disposing FletApp: w4BPs5gV
+flet_app.py:58 #INFO     [09.29.2025 14:21:13] - flet_web.fastapi - New FletApp: 4nP10H8k
+flet_app_manager.py:87 #INFO     [09.29.2025 14:21:13] - flet_web.fastapi - New session created (2 total): _hr8iU6fuefyrRZMk_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+flet_app.py:133 #INFO     [09.29.2025 14:21:13] - flet_web.fastapi - Start session: hr8iU6fuefyrRZMk
+monitoring.py:30 #INFO     [09.29.2025 14:21:13] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: hr8iU6fuefyrRZMk.
+monitoring.py:48 #INFO     [09.29.2025 14:21:13] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.29.2025 14:21:13] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.29.2025 14:21:28] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 14:21:28] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 14:21:28] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.29.2025 14:21:28] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 14:21:28] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 14:21:28] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 14:21:28] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 14:21:28] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 14:21:28] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 14:21:28] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 14:21:28] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 14:21:28] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 14:21:28] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 14:21:28] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.29.2025 14:21:28] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 14:21:28] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 14:21:28] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 14:21:28] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.29.2025 14:21:29] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.29.2025 14:21:29] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.29.2025 14:21:29] - core.detal - Определены границы детали: {'min_x': 501.99824691651975, 'max_x': 764.0017530834803, 'min_y': 173.14340552687648, 'max_y': 250.85659447312355}
+detal.py:1147 #INFO     [09.29.2025 14:21:29] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.29.2025 14:21:29] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.29.2025 14:21:29] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.29.2025 14:21:29] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.29.2025 14:21:29] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем точку: До x=501.99824691651975, y=250.85659447312355
+detal.py:1201 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабировали точку: После x=521.151511133907, y=260.42778852435833
+detal.py:1198 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем точку: До x=537.3049557935026, y=203.4375930280691
+detal.py:1201 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабировали точку: После x=557.8053138063781, y=211.19956031570362
+detal.py:1198 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем точку: До x=737.0516445407786, y=226.79718787329773
+detal.py:1201 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабировали точку: После x=765.1731469094849, y=235.45041821778548
+detal.py:1198 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем точку: До x=764.0017530834803, y=173.14340552687648
+detal.py:1201 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабировали точку: После x=793.151511133907, y=179.74952699029657
+detal.py:1204 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.29.2025 14:21:29] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.29.2025 14:21:29] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.29.2025 14:21:29] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.29.2025 14:21:29] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.29.2025 14:21:29] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.29.2025 14:21:29] - core.detal - Смещения для центрирования: x=-487.151511133907, y=62.744685748531936
+detal.py:1239 #INFO     [09.29.2025 14:21:29] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.29.2025 14:21:29] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.29.2025 14:21:29] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.29.2025 14:21:29] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.29.2025 14:21:35] - flet_web.fastapi - Session disconnected: _hr8iU6fuefyrRZMk_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+monitoring.py:17 #INFO     [09.29.2025 14:21:35] - utils.monitoring - Остановка мониторинга для session_id: hr8iU6fuefyrRZMk
+kulman.py:205 #INFO     [09.29.2025 14:21:35] - views.kulman - Session disconnected: hr8iU6fuefyrRZMk
+monitoring.py:38 #INFO     [09.29.2025 14:21:35] - utils.monitoring - Мониторинг прекращён для session_id: hr8iU6fuefyrRZMk.
+flet_app_manager.py:112 #INFO     [09.29.2025 15:21:44] - flet_web.fastapi - Delete session (1 left): _hr8iU6fuefyrRZMk_520dd202c078e8fc6b2d15b9d2e6dd46ac80af89
+flet_app.py:429 #INFO     [09.29.2025 15:21:44] - flet_web.fastapi - Disposing FletApp: 4nP10H8k
+flet_app_manager.py:102 #INFO     [09.29.2025 17:16:08] - flet_web.fastapi - Session disconnected: _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+monitoring.py:17 #INFO     [09.29.2025 17:16:08] - utils.monitoring - Остановка мониторинга для session_id: W2hLRXD87d37tBim
+kulman.py:205 #INFO     [09.29.2025 17:16:08] - views.kulman - Session disconnected: W2hLRXD87d37tBim
+flet_app.py:58 #INFO     [09.29.2025 17:44:37] - flet_web.fastapi - New FletApp: 2dJ0rpr7
+flet_app.py:219 #INFO     [09.29.2025 17:44:37] - flet_web.fastapi - Existing session requested: W2hLRXD87d37tBim
+flet_app_manager.py:92 #INFO     [09.29.2025 17:44:37] - flet_web.fastapi - Session reconnected: _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+flet_app.py:429 #INFO     [09.29.2025 17:44:37] - flet_web.fastapi - Disposing FletApp: pr7E5kUw
+flet_app_manager.py:102 #INFO     [09.29.2025 17:48:54] - flet_web.fastapi - Session disconnected: _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+monitoring.py:17 #INFO     [09.29.2025 17:48:54] - utils.monitoring - Остановка мониторинга для session_id: W2hLRXD87d37tBim
+kulman.py:205 #INFO     [09.29.2025 17:48:54] - views.kulman - Session disconnected: W2hLRXD87d37tBim
+flet_app_manager.py:112 #INFO     [09.29.2025 18:48:55] - flet_web.fastapi - Delete session (0 left): _W2hLRXD87d37tBim_9a733d9649e8e8814d01bef41cdad1cf4e8c906b
+flet_app.py:429 #INFO     [09.29.2025 18:48:55] - flet_web.fastapi - Disposing FletApp: 2dJ0rpr7
+flet_app.py:58 #INFO     [09.30.2025 10:20:11] - flet_web.fastapi - New FletApp: zy2biwuO
+flet_app_manager.py:87 #INFO     [09.30.2025 10:20:12] - flet_web.fastapi - New session created (1 total): _2tvak2nqGnbRodJR_75af6533849c3e1dd75afdb0877787321842f4f4
+flet_app.py:133 #INFO     [09.30.2025 10:20:12] - flet_web.fastapi - Start session: 2tvak2nqGnbRodJR
+monitoring.py:30 #INFO     [09.30.2025 10:20:12] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: 2tvak2nqGnbRodJR.
+monitoring.py:48 #INFO     [09.30.2025 10:20:12] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [09.30.2025 10:20:12] - utils.monitoring - narrow_screen: True
+detal.py:1140 #INFO     [09.30.2025 10:20:33] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.30.2025 10:20:33] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.30.2025 10:20:33] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.30.2025 10:20:33] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.30.2025 10:20:33] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.30.2025 10:20:33] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.30.2025 10:20:33] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.30.2025 10:20:33] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.30.2025 10:20:33] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.30.2025 10:20:33] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.30.2025 10:20:33] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.30.2025 10:20:33] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.30.2025 10:20:33] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.30.2025 10:20:33] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.30.2025 10:20:33] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.30.2025 10:20:33] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.30.2025 10:20:33] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.30.2025 10:20:33] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.30.2025 10:20:34] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.30.2025 10:20:34] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.30.2025 10:20:34] - core.detal - Определены границы детали: {'min_x': 501.99824691651975, 'max_x': 764.0017530834803, 'min_y': 173.14340552687648, 'max_y': 250.85659447312355}
+detal.py:1147 #INFO     [09.30.2025 10:20:34] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.30.2025 10:20:34] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.30.2025 10:20:34] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.30.2025 10:20:34] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.30.2025 10:20:34] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем точку: До x=501.99824691651975, y=250.85659447312355
+detal.py:1201 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабировали точку: После x=521.151511133907, y=260.42778852435833
+detal.py:1198 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем точку: До x=537.3049557935026, y=203.4375930280691
+detal.py:1201 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабировали точку: После x=557.8053138063781, y=211.19956031570362
+detal.py:1198 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем точку: До x=737.0516445407786, y=226.79718787329773
+detal.py:1201 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабировали точку: После x=765.1731469094849, y=235.45041821778548
+detal.py:1198 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем точку: До x=764.0017530834803, y=173.14340552687648
+detal.py:1201 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабировали точку: После x=793.151511133907, y=179.74952699029657
+detal.py:1204 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.30.2025 10:20:34] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.30.2025 10:20:34] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.30.2025 10:20:34] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.30.2025 10:20:34] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.30.2025 10:20:34] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.30.2025 10:20:34] - core.detal - Смещения для центрирования: x=-487.151511133907, y=62.744685748531936
+detal.py:1239 #INFO     [09.30.2025 10:20:34] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.30.2025 10:20:34] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.30.2025 10:20:34] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.30.2025 10:20:34] - core.detal - Перерисована деталь после всех преобразований.
+detal.py:1140 #INFO     [09.30.2025 10:20:36] - core.detal - Входим в функцию авто-масштабирования и центрирования.
+detal.py:1171 #INFO     [09.30.2025 10:20:36] - core.detal - Рассчитываем границы детали.
+detal.py:1143 #INFO     [09.30.2025 10:20:36] - core.detal - Определены границы детали: {'min_x': 440.42683578370725, 'max_x': 702.4303419506678, 'min_y': 134.00055274367335, 'max_y': 211.71374168992043}
+detal.py:1147 #INFO     [09.30.2025 10:20:36] - core.detal - Размеры холста: 340.0x565.6666870117188
+detal.py:1180 #INFO     [09.30.2025 10:20:36] - core.detal - Рассчитываем коэффициент масштабирования на основе границ детали и размеров холста.
+detal.py:1191 #INFO     [09.30.2025 10:20:36] - core.detal - Конечный коэффициент масштабирования после поправок: 1.0381540460251295
+detal.py:1151 #INFO     [09.30.2025 10:20:36] - core.detal - Рассчитанный коэффициент масштабирования: 1.0381540460251295
+detal.py:1196 #INFO     [09.30.2025 10:20:36] - core.detal - Применяем коэффициент масштабирования 1.0381540460251295 к элементам детали.
+detal.py:1198 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем точку: До x=440.42683578370725, y=211.71374168992043
+detal.py:1201 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабировали точку: После x=457.23090154690095, y=219.79147753451002
+detal.py:1198 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем точку: До x=475.73354466069003, y=164.29474024486598
+detal.py:1201 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабировали точку: После x=493.884704219372, y=170.56324932585528
+detal.py:1198 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем точку: До x=675.4802334079661, y=187.6543350900946
+detal.py:1201 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабировали точку: После x=701.2525373224789, y=194.81410722793714
+detal.py:1198 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем точку: До x=702.4303419506678, y=134.00055274367335
+detal.py:1201 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабировали точку: После x=729.230901546901, y=139.11321600044826
+detal.py:1204 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1204 #INFO     [09.30.2025 10:20:36] - core.detal - Масштабируем координаты линии с коэффициентом 1.0381540460251295.
+detal.py:1211 #INFO     [09.30.2025 10:20:36] - core.detal - Процесс масштабирования завершён.
+detal.py:1155 #INFO     [09.30.2025 10:20:36] - core.detal - Применено масштабирование к элементам детали.
+detal.py:1215 #INFO     [09.30.2025 10:20:36] - core.detal - Располагаем деталь в центре холста.
+detal.py:1171 #INFO     [09.30.2025 10:20:36] - core.detal - Рассчитываем границы детали.
+detal.py:1227 #INFO     [09.30.2025 10:20:36] - core.detal - Смещения для центрирования: x=-423.230901546901, y=103.38099673838025
+detal.py:1239 #INFO     [09.30.2025 10:20:36] - core.detal - Деталь успешно расположена в центре холста.
+detal.py:1159 #INFO     [09.30.2025 10:20:36] - core.detal - Деталь размещена в центре холста.
+detal.py:1163 #INFO     [09.30.2025 10:20:36] - core.detal - Пересчитаны углы после масштабирования и центрирования.
+detal.py:1167 #INFO     [09.30.2025 10:20:36] - core.detal - Перерисована деталь после всех преобразований.
+flet_app_manager.py:102 #INFO     [09.30.2025 10:20:43] - flet_web.fastapi - Session disconnected: _2tvak2nqGnbRodJR_75af6533849c3e1dd75afdb0877787321842f4f4
+monitoring.py:17 #INFO     [09.30.2025 10:20:43] - utils.monitoring - Остановка мониторинга для session_id: 2tvak2nqGnbRodJR
+kulman.py:205 #INFO     [09.30.2025 10:20:43] - views.kulman - Session disconnected: 2tvak2nqGnbRodJR
+monitoring.py:38 #INFO     [09.30.2025 10:20:43] - utils.monitoring - Мониторинг прекращён для session_id: 2tvak2nqGnbRodJR.
+flet_app_manager.py:112 #INFO     [09.30.2025 11:20:50] - flet_web.fastapi - Delete session (0 left): _2tvak2nqGnbRodJR_75af6533849c3e1dd75afdb0877787321842f4f4
+flet_app.py:429 #INFO     [09.30.2025 11:20:50] - flet_web.fastapi - Disposing FletApp: zy2biwuO
+flet_app_manager.py:73 #INFO     [10.01.2025 11:39:00] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:163 #INFO     [10.01.2025 11:39:00] - flet_web.fastapi - Deleting temp dir: /tmp/tmp7m9n_jfi
+app.py:171 #INFO     [10.01.2025 11:39:00] - flet - Flet app has started...
+serve_fastapi_web_app.py:20 #INFO     [10.01.2025 11:39:00] - flet_web.fastapi - Closing Flet web server...
+app.py:371 #INFO     [10.12.2025 20:21:28] - flet - Assets path configured: /home/deviking/develop/zavod/kulman/assets
+app.py:292 #INFO     [10.12.2025 20:21:28] - flet - Starting Flet web server on port 8550...
+flet_static_files.py:73 #INFO     [10.12.2025 20:21:28] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [10.12.2025 20:21:28] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [10.12.2025 20:21:28] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [10.12.2025 20:21:28] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [10.12.2025 20:21:28] - flet - App URL: http://127.0.0.1:8550
+flet_static_files.py:108 #INFO     [10.12.2025 20:21:49] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmp2uboa1s1
+flet_static_files.py:112 #INFO     [10.12.2025 20:21:49] - flet_web.fastapi - Web root: /home/deviking/develop/zavod/.venv/lib/python3.12/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [10.12.2025 20:21:49] - flet_web.fastapi - Assets dir: /home/deviking/develop/zavod/kulman/assets
+flet_app.py:58 #INFO     [10.12.2025 20:21:50] - flet_web.fastapi - New FletApp: 3dFKazzG
+flet_app_manager.py:87 #INFO     [10.12.2025 20:21:50] - flet_web.fastapi - New session created (1 total): _1Hdvwv1PskoATcdD_884e1a7d3dcc1e88d60f06f9c38ae2c0b03168a9
+flet_app.py:133 #INFO     [10.12.2025 20:21:50] - flet_web.fastapi - Start session: 1Hdvwv1PskoATcdD
+monitoring.py:30 #INFO     [10.12.2025 20:21:50] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: 1Hdvwv1PskoATcdD.
+monitoring.py:48 #INFO     [10.12.2025 20:21:50] - utils.monitoring - Размер окна изменился: 1280.0.
+monitoring.py:51 #INFO     [10.12.2025 20:21:50] - utils.monitoring - narrow_screen: False
+flet_app_manager.py:102 #INFO     [10.12.2025 20:22:04] - flet_web.fastapi - Session disconnected: _1Hdvwv1PskoATcdD_884e1a7d3dcc1e88d60f06f9c38ae2c0b03168a9
+monitoring.py:17 #INFO     [10.12.2025 20:22:04] - utils.monitoring - Остановка мониторинга для session_id: 1Hdvwv1PskoATcdD
+kulman.py:202 #INFO     [10.12.2025 20:22:04] - views.kulman - Session disconnected: 1Hdvwv1PskoATcdD
+monitoring.py:38 #INFO     [10.12.2025 20:22:04] - utils.monitoring - Мониторинг прекращён для session_id: 1Hdvwv1PskoATcdD.
+flet_app.py:58 #INFO     [10.12.2025 20:22:20] - flet_web.fastapi - New FletApp: 6B3Hnej1
+flet_app_manager.py:87 #INFO     [10.12.2025 20:22:20] - flet_web.fastapi - New session created (2 total): _OPfoyCsODvfrBCw1_884e1a7d3dcc1e88d60f06f9c38ae2c0b03168a9
+flet_app.py:133 #INFO     [10.12.2025 20:22:20] - flet_web.fastapi - Start session: OPfoyCsODvfrBCw1
+monitoring.py:30 #INFO     [10.12.2025 20:22:20] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: OPfoyCsODvfrBCw1.
+monitoring.py:48 #INFO     [10.12.2025 20:22:20] - utils.monitoring - Размер окна изменился: 1280.0.
+monitoring.py:51 #INFO     [10.12.2025 20:22:20] - utils.monitoring - narrow_screen: False
+flet_app_manager.py:102 #INFO     [10.12.2025 20:22:24] - flet_web.fastapi - Session disconnected: _OPfoyCsODvfrBCw1_884e1a7d3dcc1e88d60f06f9c38ae2c0b03168a9
+monitoring.py:17 #INFO     [10.12.2025 20:22:24] - utils.monitoring - Остановка мониторинга для session_id: OPfoyCsODvfrBCw1
+kulman.py:202 #INFO     [10.12.2025 20:22:24] - views.kulman - Session disconnected: OPfoyCsODvfrBCw1
+monitoring.py:38 #INFO     [10.12.2025 20:22:24] - utils.monitoring - Мониторинг прекращён для session_id: OPfoyCsODvfrBCw1.
+flet_app.py:58 #INFO     [10.12.2025 20:22:29] - flet_web.fastapi - New FletApp: C1ZgbKD4
+flet_app.py:219 #INFO     [10.12.2025 20:22:29] - flet_web.fastapi - Existing session requested: OPfoyCsODvfrBCw1
+flet_app_manager.py:92 #INFO     [10.12.2025 20:22:29] - flet_web.fastapi - Session reconnected: _OPfoyCsODvfrBCw1_884e1a7d3dcc1e88d60f06f9c38ae2c0b03168a9
+flet_app.py:429 #INFO     [10.12.2025 20:22:29] - flet_web.fastapi - Disposing FletApp: 6B3Hnej1
+flet_app_manager.py:102 #INFO     [10.12.2025 20:23:55] - flet_web.fastapi - Session disconnected: _OPfoyCsODvfrBCw1_884e1a7d3dcc1e88d60f06f9c38ae2c0b03168a9
+monitoring.py:17 #INFO     [10.12.2025 20:23:55] - utils.monitoring - Остановка мониторинга для session_id: OPfoyCsODvfrBCw1
+kulman.py:202 #INFO     [10.12.2025 20:23:55] - views.kulman - Session disconnected: OPfoyCsODvfrBCw1
+flet_app_manager.py:73 #INFO     [10.12.2025 20:23:55] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:163 #INFO     [10.12.2025 20:23:55] - flet_web.fastapi - Deleting temp dir: /tmp/tmp2uboa1s1
+app.py:171 #INFO     [10.12.2025 20:23:55] - flet - Flet app has started...
+serve_fastapi_web_app.py:20 #INFO     [10.12.2025 20:23:55] - flet_web.fastapi - Closing Flet web server...
+app.py:371 #INFO     [11.05.2025 14:35:36] - flet - Assets path configured: /home/deviking/develop/zavod/kulman/assets
+app.py:292 #INFO     [11.05.2025 14:35:36] - flet - Starting Flet web server on port 8550...
+flet_static_files.py:73 #INFO     [11.05.2025 14:35:36] - flet_web.fastapi - Web renderer configured: WebRenderer.CANVAS_KIT
+flet_static_files.py:74 #INFO     [11.05.2025 14:35:36] - flet_web.fastapi - Use color emoji: False
+flet_static_files.py:75 #INFO     [11.05.2025 14:35:36] - flet_web.fastapi - Route URL strategy configured: path
+flet_app_manager.py:61 #INFO     [11.05.2025 14:35:36] - flet_web.fastapi - Starting up Flet App Manager
+app.py:131 #INFO     [11.05.2025 14:35:36] - flet - App URL: http://127.0.0.1:8550
+flet_static_files.py:108 #INFO     [11.05.2025 14:37:25] - flet_web.fastapi - Temp dir created for patched index and manifest: /tmp/tmp27v5yt07
+flet_static_files.py:112 #INFO     [11.05.2025 14:37:25] - flet_web.fastapi - Web root: /home/deviking/develop/zavod/.venv/lib/python3.12/site-packages/flet_web/web
+flet_static_files.py:126 #INFO     [11.05.2025 14:37:25] - flet_web.fastapi - Assets dir: /home/deviking/develop/zavod/kulman/assets
+flet_app.py:58 #INFO     [11.05.2025 14:37:27] - flet_web.fastapi - New FletApp: DS4Ao0D7
+flet_app_manager.py:87 #INFO     [11.05.2025 14:37:27] - flet_web.fastapi - New session created (1 total): _xO0WBPHTwJ5fGwe0_48541f707328842207334aed81a939a77805ec7d
+flet_app.py:133 #INFO     [11.05.2025 14:37:27] - flet_web.fastapi - Start session: xO0WBPHTwJ5fGwe0
+monitoring.py:30 #INFO     [11.05.2025 14:37:27] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: xO0WBPHTwJ5fGwe0.
+monitoring.py:48 #INFO     [11.05.2025 14:37:27] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [11.05.2025 14:37:27] - utils.monitoring - narrow_screen: True
+flet_app_manager.py:102 #INFO     [11.05.2025 14:37:52] - flet_web.fastapi - Session disconnected: _xO0WBPHTwJ5fGwe0_48541f707328842207334aed81a939a77805ec7d
+monitoring.py:17 #INFO     [11.05.2025 14:37:52] - utils.monitoring - Остановка мониторинга для session_id: xO0WBPHTwJ5fGwe0
+kulman.py:213 #INFO     [11.05.2025 14:37:52] - views.kulman - Session disconnected: xO0WBPHTwJ5fGwe0
+monitoring.py:38 #INFO     [11.05.2025 14:37:52] - utils.monitoring - Мониторинг прекращён для session_id: xO0WBPHTwJ5fGwe0.
+flet_app.py:58 #INFO     [11.05.2025 14:38:16] - flet_web.fastapi - New FletApp: gaUXt0vw
+flet_app_manager.py:87 #INFO     [11.05.2025 14:38:16] - flet_web.fastapi - New session created (2 total): _cMAEClD11K3RQlTa_48541f707328842207334aed81a939a77805ec7d
+flet_app.py:133 #INFO     [11.05.2025 14:38:16] - flet_web.fastapi - Start session: cMAEClD11K3RQlTa
+monitoring.py:30 #INFO     [11.05.2025 14:38:16] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: cMAEClD11K3RQlTa.
+monitoring.py:48 #INFO     [11.05.2025 14:38:16] - utils.monitoring - Размер окна изменился: 360.0.
+monitoring.py:51 #INFO     [11.05.2025 14:38:16] - utils.monitoring - narrow_screen: True
+flet_app_manager.py:102 #INFO     [11.05.2025 14:38:20] - flet_web.fastapi - Session disconnected: _cMAEClD11K3RQlTa_48541f707328842207334aed81a939a77805ec7d
+monitoring.py:17 #INFO     [11.05.2025 14:38:20] - utils.monitoring - Остановка мониторинга для session_id: cMAEClD11K3RQlTa
+kulman.py:213 #INFO     [11.05.2025 14:38:20] - views.kulman - Session disconnected: cMAEClD11K3RQlTa
+monitoring.py:38 #INFO     [11.05.2025 14:38:20] - utils.monitoring - Мониторинг прекращён для session_id: cMAEClD11K3RQlTa.
+flet_app.py:58 #INFO     [11.05.2025 14:45:44] - flet_web.fastapi - New FletApp: Gfwbyhxo
+flet_app_manager.py:87 #INFO     [11.05.2025 14:45:44] - flet_web.fastapi - New session created (3 total): _mfAvhgxDgoTSEUhb_1a62d27ada74d024aab3b5bf9a6fcbae8b04d8b2
+flet_app.py:133 #INFO     [11.05.2025 14:45:44] - flet_web.fastapi - Start session: mfAvhgxDgoTSEUhb
+monitoring.py:30 #INFO     [11.05.2025 14:45:44] - utils.monitoring - Запущен мониторинг изменения размеров окна для session_id: mfAvhgxDgoTSEUhb.
+monitoring.py:48 #INFO     [11.05.2025 14:45:44] - utils.monitoring - Размер окна изменился: 1536.0.
+monitoring.py:51 #INFO     [11.05.2025 14:45:44] - utils.monitoring - narrow_screen: False
+flet_app_manager.py:102 #INFO     [11.05.2025 14:46:07] - flet_web.fastapi - Session disconnected: _mfAvhgxDgoTSEUhb_1a62d27ada74d024aab3b5bf9a6fcbae8b04d8b2
+monitoring.py:17 #INFO     [11.05.2025 14:46:07] - utils.monitoring - Остановка мониторинга для session_id: mfAvhgxDgoTSEUhb
+kulman.py:213 #INFO     [11.05.2025 14:46:07] - views.kulman - Session disconnected: mfAvhgxDgoTSEUhb
+monitoring.py:38 #INFO     [11.05.2025 14:46:07] - utils.monitoring - Мониторинг прекращён для session_id: mfAvhgxDgoTSEUhb.
+flet_app_manager.py:73 #INFO     [11.05.2025 14:46:49] - flet_web.fastapi - Shutting down Flet App Manager
+flet_app_manager.py:163 #INFO     [11.05.2025 14:46:49] - flet_web.fastapi - Deleting temp dir: /tmp/tmp27v5yt07
+app.py:171 #INFO     [11.05.2025 14:46:49] - flet - Flet app has started...
+serve_fastapi_web_app.py:20 #INFO     [11.05.2025 14:46:49] - flet_web.fastapi - Closing Flet web server...

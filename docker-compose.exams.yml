@@ -1,0 +1,26 @@
+services:
+  exams:
+    build:
+      context: .
+      dockerfile: flet_exams/Dockerfile
+    expose:
+      - "7770"
+    environment:
+      - VIRTUAL_HOST=deviklab.ru
+      - FLET_ROUTE_URL_STRATEGY=path
+      - FLET_WEBSOCKET_PATH=/exams/ws
+      - FLET_ROUTE_PREFIX=/exams/app      
+      - API_ENDPOINTS_URL=${API_ENDPOINTS_URL}
+      - DATABASE_USER=${DATABASE_USER}
+      - DATABASE_PASSWORD=${DATABASE_PASSWORD}
+      - API_DATABASE_CONNECT=postgresql://${DATABASE_USER}:${DATABASE_PASSWORD}@host.docker.internal:5432/${DATABASE_NAME}
+      - SECRET_KEY=${SECRET_KEY}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped      
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    external: true
